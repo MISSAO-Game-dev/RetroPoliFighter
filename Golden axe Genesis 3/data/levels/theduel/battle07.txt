@@ -1,0 +1,44 @@
+#The Duel: Hammer Brothers#
+
+
+music		data/music/boss.bor
+background	data/bgs/TheDuel/Battle7/normal.gif  
+panel    	data/bgs/TheDuel/Battle7/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+
+
+spawn    Bad
+Alias    Bad-Brother
+health   400
+coords	 540 190
+at	 0
+
+
+
+spawn    Bad
+Alias    Bad-Brother
+health   400
+map      1
+coords	 470 235
+at	 0
+
+
+
+
+
+
+

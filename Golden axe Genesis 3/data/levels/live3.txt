@@ -1,0 +1,210 @@
+#La caverna dei fantasmi#
+
+bossmusic	data/music/boss.bor
+music		data/music/GATD_1.bor
+background	data/bgs/live3/normal.gif  
+panel		data/bgs/live3/normal.gif  
+frontpanel		data/bgs/live3/front.gif 
+
+
+
+
+order	a
+
+
+
+
+
+wall    -624 244 85 215 1065 965 170 40
+ 
+wall    522 244 85 215 1065 965 170 40
+
+
+spawn   luce
+coords	400 250
+at 0
+
+spawn   luce
+coords	900 250
+at 0
+
+spawn   luce
+coords	1400 250
+at 0
+
+spawn   luce
+coords	1900 250
+at 0
+
+spawn   luce
+coords	2400 250
+at 0
+
+
+
+spawn Skeleton 
+coords	300 133
+health  66
+at 0
+
+spawn Skeleton 
+map   3
+coords	300 240
+health  66
+at 0
+
+spawn   Hening2
+alias Heninger
+map     2
+item  sword
+coords	-100 133
+health  66
+at 0
+
+
+wait
+at 0
+
+
+spawn   vanity
+health 100
+map 3
+coords	600 180
+at 150
+
+spawn Amaz
+alias Storchinaya
+map   2
+coords	600 180
+at 150
+
+
+wait
+at 160
+
+
+spawn Skeleton 
+map   2
+coords 220 220
+at 180
+
+
+
+spawn Skeleton 
+map   1
+coords 220 180
+at 180
+
+
+
+wait
+at 200
+
+
+spawn   Hening
+alias Heninger
+map    3
+coords	520 200
+health  52
+at 350
+
+spawn   Moan
+alias Long-Moan
+map    3
+coords	520 240
+health  60
+at 350
+
+wait
+at 440
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 240
+at 780
+
+spawn   lizard
+coords	208 125
+coords 500 175
+at 770
+
+spawn   wizard
+health 50
+coords 520 170
+at 770
+
+wait
+at 800
+
+
+
+spawn   vanity
+health 60
+coords 520 130
+at 864
+
+spawn   Poncho
+alias Pancho
+map    3
+coords 520 130 
+at 864
+
+spawn Skeleton 
+map   3
+coords 220 220 
+health 90
+at 864
+
+
+wait
+at 1200
+
+
+
+spawn	Saxon
+aggression 23
+health 300
+coords	500 160
+at	1430
+
+
+
+spawn	Saxon
+map     2
+aggression 33
+health 350
+coords	520 180
+at	1433
+
+
+
+spawn   lizard
+coords 200 222
+health 70
+at 1434
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

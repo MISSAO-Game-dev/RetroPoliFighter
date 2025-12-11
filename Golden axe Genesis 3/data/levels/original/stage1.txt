@@ -1,0 +1,119 @@
+# Wilderness
+music		data/music/stage1.bor
+bossmusic       data/music/VsBoss.bor
+
+background	data/bgs/wilder/stg1_bg.gif
+# water		data/bgs/grid/water.gif		15
+
+panel		data/bgs/wilder/stg1.gif none none
+# panel		data/bgs/grid/normal02.gif none none
+
+order	a
+
+settime 0
+notime  1
+
+
+
+
+# player1 spawn position
+spawn1  64 60
+spawn2  64 80
+spawn3  64 100
+spawn4  64 115
+
+# walls/platforms 
+wall    1164 90 0 0 1400 1400 80 400
+wall    664 112 0 0 512 498 44 400
+wall    -936 140 0 0 1606 1616 100 400
+wall    726 160 0 28 394 364 64 50
+
+spawn amaz
+alias Storchinaya
+coords	580 160
+at	254
+
+spawn   Moan
+alias Long-Moan
+map   2
+coords	480 200
+at	354
+
+spawn   Moan
+alias Long-Moan
+coords	500 200
+at	354
+
+spawn   knife2
+coords	500 200
+at	411
+
+wait
+at 441
+
+spawn Thief
+alias Blue-Thief
+item potion
+coords -80 210
+at 600
+
+
+spawn Thief
+alias Blue-Thief
+item potion
+coords 510 130 
+at 600
+
+wait
+at 660
+
+spawn	Spear
+alias Spear-Man
+coords 500 210
+at 800
+
+spawn   Hening
+alias Heninger
+coords 520 130
+at 820
+
+wait
+at 820
+
+
+spawn   lizard
+coords	490 200
+at	950
+
+spawn   wizard
+coords	480 180
+at	950
+
+spawn   Moan
+alias Long-Moan
+coords	500 180
+at	950
+
+
+wait
+at 970
+
+spawn amaz
+alias Storchinaya
+coords	580 160
+at	990
+
+spawn dogbeast
+boss 1
+coords	530 160
+at	1010
+
+
+spawn	Bad
+alias Bad-Brother
+boss 1
+coords	530 180
+at	1010
+
+
+

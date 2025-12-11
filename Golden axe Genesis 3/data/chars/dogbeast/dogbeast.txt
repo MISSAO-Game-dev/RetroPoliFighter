@@ -1,0 +1,205 @@
+name	dogbeast
+health	300
+speed	3
+type	enemy
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+running 23	3.9	2.80	1	1
+icon	data/chars/dogbeast/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 65
+
+remap	data/chars/dogbeast/idle0.gif   data/chars/dogbeast/alter1.gif
+remap	data/chars/dogbeast/idle0.gif   data/chars/dogbeast/alter2.gif
+remap	data/chars/dogbeast/idle0.gif   data/chars/dogbeast/alter3.gif
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	66 88 55 91
+	delay	14
+	frame	data/chars/dogbeast/idle0.gif
+	frame	data/chars/dogbeast/idle1.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	66 88 55 91
+	delay   18
+	frame	data/chars/dogbeast/wk0.gif
+	frame	data/chars/dogbeast/wk1.gif
+	frame	data/chars/dogbeast/wk2.gif
+	frame	data/chars/dogbeast/wk3.gif
+
+anim RUN
+	loop	1
+	offset	92 172
+	bbox	66 88 55 91
+	delay   13
+                  frame	data/chars/dogbeast/wk0.gif
+	frame	data/chars/dogbeast/wk1.gif
+	frame	data/chars/dogbeast/wk2.gif
+	frame	data/chars/dogbeast/wk3.gif
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	66 88 55 91
+	frame	data/chars/dogbeast/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/dogbeast/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/dogbeast/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/dogbeast/rise.gif
+
+
+
+
+	
+
+anim attack1
+	sound   data/sounds/punch.wav
+                  hitfx      data/sounds/GAmartel.wav
+	loop	0
+	offset	88 172
+	bbox	0 0 0 0
+                 delay   15
+	frame	data/chars/dogbeast/a101.gif
+	frame	data/chars/dogbeast/a102.gif
+	blast 91 63 82 114 20
+	frame	data/chars/dogbeast/a201.gif
+	delay   19
+	frame	data/chars/dogbeast/a202.gif
+
+
+
+anim runattack
+loop	0
+	delay   3
+	offset	88 169
+	bbox	66 88 55 91
+        move   5
+	frame	data/chars/dogbeast/spalla.gif
+        move   6
+	offset	88 170
+	attack  119 94 19 58 5 1 1 0 18
+	frame	data/chars/dogbeast/spalla.gif
+        move   7
+	offset	88 171
+	frame	data/chars/dogbeast/spalla.gif
+        move   8
+	offset	88 172
+	frame	data/chars/dogbeast/spalla.gif
+        move   8
+	frame	data/chars/dogbeast/spalla.gif
+        move   8
+	frame	data/chars/dogbeast/spalla.gif
+        move   7
+	frame	data/chars/dogbeast/spalla.gif
+        move   6
+	frame	data/chars/dogbeast/spalla.gif
+        move   5
+	frame	data/chars/dogbeast/spalla.gif
+        move   4
+	frame	data/chars/dogbeast/spalla.gif
+        move   4
+	offset	88 172
+	frame	data/chars/dogbeast/spalla.gif
+        move   3
+	offset	88 171
+	frame	data/chars/dogbeast/spalla.gif
+        delay  5
+	offset	88 170
+	frame	data/chars/dogbeast/spalla.gif
+	offset	88 169
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/dogbeast/spalla.gif
+
+
+anim bdie
+     sound       data/sounds/GAdogdie.wav
+	loop	0
+	offset	92 172
+	bbox	66 88 55 91
+	delay	13
+	frame	data/chars/dogbeast/muti1.gif
+	frame	data/chars/dogbeast/muti2.gif
+	frame	data/chars/dogbeast/muti3.gif
+	frame	data/chars/dogbeast/muti4.gif
+	frame	data/chars/dogbeast/muti5.gif
+	frame	data/chars/dogbeast/muti6.gif
+	frame	data/chars/dogbeast/muti7.gif
+	frame	data/chars/dogbeast/muti8.gif
+	frame	data/chars/dogbeast/muti9.gif
+	frame	data/chars/dogbeast/muti10.gif
+	frame	data/chars/dogbeast/muti9.gif
+	frame	data/chars/dogbeast/muti10.gif
+	frame	data/chars/dogbeast/muti9.gif
+	frame	data/chars/dogbeast/muti10.gif
+	frame	data/chars/dogbeast/muti9.gif
+	frame	data/chars/dogbeast/muti10.gif
+	frame	data/chars/dogbeast/muti11.gif
+                  delay   20
+	frame	data/chars/dogbeast/muti12.gif
+	frame	data/chars/dogbeast/muti13.gif
+	frame	data/chars/dogbeast/muti12.gif
+	frame	data/chars/dogbeast/muti13.gif
+	frame	data/chars/dogbeast/muti12.gif
+	frame	data/chars/dogbeast/muti13.gif
+	frame	data/chars/dogbeast/muti12.gif
+	frame	data/chars/dogbeast/muti13.gif
+	frame	data/chars/dogbeast/muti12.gif
+	frame	data/chars/dogbeast/muti13.gif
+subentity gold
+summonframe  1 1 1 0 
+
+anim death
+        sound       data/sounds/GAbeast.wav
+                  loop	0
+	delay	36
+	offset	92 172
+	frame	data/chars/dogbeast/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/dogbeast/fall2.gif
+	frame	data/chars/dogbeast/fall3.gif
+	frame	data/chars/dogbeast/fall2.gif
+	frame	data/chars/dogbeast/fall3.gif
+	frame	data/chars/dogbeast/fall2.gif
+	frame	data/chars/dogbeast/fall3.gif
+	frame	data/chars/dogbeast/fall2.gif
+	frame	data/chars/dogbeast/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+

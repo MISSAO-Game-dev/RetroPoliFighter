@@ -1,0 +1,426 @@
+name	   Cronus
+health	   120
+speed     10
+type	   player
+shadow	   0
+mp         200
+falldie 1
+smartbomb 230 0 20 6
+nodieblink  2
+noquake    1
+makeinv    5
+jumpheight  3.44
+running 19	3.44	2	1	1
+dust    dust
+playshotno sp
+atchain    1 1 2 3 0 
+weapons    Cronus1 Cronus2 Cronus3
+icon	   data/chars/Cronus/icon.gif
+iconw	   data/chars/Cronus/icon.gif
+icondie    data/chars/Cronus/icond.gif
+iconpain    data/chars/Cronus/icond.gif
+com            d d a   freespecial
+com            d f s   freespecial2
+com            b b a   freespecial3
+gfxshadow 1
+
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+remap data/chars/Cronus/idle.gif data/chars/Cronus/alter2.gif
+
+#-------Select screen!
+
+anim waiting
+	sound   data/sounds/beep2.wav
+	 loop       0
+	 delay      1
+	 offset     100 250
+         frame      data/chars/Cronus/sel01.gif
+
+anim select
+	 loop       0
+	 delay      33
+	 offset     100 250
+         sound  data/sounds/beep2.wav
+	 delay      5
+         frame      data/chars/Cronus/sel01.gif
+	 delay      5
+         frame      data/chars/Cronus/sel02.gif
+	 delay      33
+         frame      data/chars/Cronus/sel03.gif
+	 delay      33
+         
+
+
+#-------Moves
+
+anim idle
+	loop	1
+	delay	17
+	offset	92 172
+	bbox	70 119 47 58
+	frame	data/chars/Cronus/idle.gif
+	
+
+anim walk
+	loop	1
+	delay	14
+	offset	92 172
+	bbox	70 119 47 58
+	frame	data/chars/Cronus/wk01.gif
+	frame	data/chars/Cronus/wk02.gif
+	frame	data/chars/Cronus/wk03.gif
+	frame	data/chars/Cronus/wk04.gif
+
+
+
+
+anim run
+
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	70 119 47 58
+	frame	data/chars/Cronus/run1.gif
+	frame	data/chars/Cronus/run2.gif
+	frame	data/chars/Cronus/run3.gif
+
+
+
+
+anim RUNATTACK
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/graffio.wav
+	loop	0
+	delay   3
+	offset	92 172
+	bbox	70 119 47 58
+        move   5
+	jumpframe	data/chars/Cronus/spalla.gif 1 1 0
+        move   6
+	offset	88 170
+	attack  99 128 43 28 5 1 1 0 18
+	frame	data/chars/Cronus/spalla.gif
+        move   7
+	offset	92 172
+	frame	data/chars/Cronus/spalla.gif
+        move   8
+	offset	92 172
+	frame	data/chars/Cronus/spalla.gif
+        move   8
+	frame	data/chars/Cronus/spalla.gif
+        move   8
+	frame	data/chars/Cronus/spalla.gif
+        move   7
+	frame	data/chars/Cronus/spalla.gif
+        move   6
+	frame	data/chars/Cronus/spalla.gif
+        move   5
+	frame	data/chars/Cronus/spalla.gif
+        move   4
+	frame	data/chars/Cronus/spalla.gif
+        move   4
+	offset	92 172
+	frame	data/chars/Cronus/spalla.gif
+        move   3
+	offset	92 172
+	frame	data/chars/Cronus/spalla.gif
+        delay  5
+	offset	88 170
+	frame	data/chars/Cronus/spalla.gif
+	offset	92 172
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Cronus/spalla.gif
+
+anim get
+	loop	0
+	offset	92 172
+	delay  13
+	frame	data/chars/Cronus/rise.gif
+
+
+anim attack1 
+	hitflash Flash3
+	hitfx   data/sounds/graffio.wav
+	loop	0
+	delay	7
+	offset	92 172
+	bbox	70 119 47 58
+	frame	data/chars/Cronus/a101.gif 
+	frame	data/chars/Cronus/a102.gif
+	attack  112 104 36 56 8 0 0 0 12
+	frame	data/chars/Cronus/a103.gif
+	frame	data/chars/Cronus/a104.gif
+	attack  0 0 0 0 0 0 0 0 0 
+
+anim attack2
+                  hitflash Flash3
+	hitfx   data/sounds/graffio.wav
+	loop	0
+	delay	7
+	offset	92 172
+	frame	data/chars/Cronus/a201.gif
+	bbox	70 119 47 58 
+	hitfx   data/sounds/graffio.wav
+	frame	data/chars/Cronus/a202.gif
+	attack  117 123 24 18 7 0 0 0 15
+	delay   10
+	frame	data/chars/Cronus/a202.gif
+	attack  0 0 0 0 0 0 0 0 0 0  
+	
+
+
+anim attack3
+        hitflash Flash3
+	hitfx   data/sounds/graffio.wav
+	loop	0
+	delay	7
+	offset	92 172
+	bbox	70 119 47 58
+	offset	92 172
+	attack  97 97 48 52 7 0 0 0 15
+	delay   10
+	attack  0 0 0 0 0 0 0 0 0 0 
+	frame	data/chars/Cronus/a401.gif
+	attack  97 97 48 52 18 1 
+	offset	92 172
+	frame	data/chars/Cronus/a402.gif
+	frame	data/chars/Cronus/a402.gif
+	frame	data/chars/Cronus/a403.gif
+
+
+anim special
+energycost 199 1 0
+	loop	0
+	offset	92 172
+	sound   data/sounds/cronus4.wav
+	delay   10
+	frame	data/chars/Cronus/mg01.gif
+	frame	data/chars/Cronus/mg02.gif
+	frame	data/chars/Cronus/mg03.gif
+	frame	data/chars/Cronus/mg04.gif
+	frame	data/chars/Cronus/mg05.gif
+	frame	data/chars/Cronus/mg06.gif
+	frame	data/chars/Cronus/mg05.gif
+	frame	data/chars/Cronus/mg06.gif
+	frame	data/chars/Cronus/mg05.gif
+	frame	data/chars/Cronus/mg06.gif
+	frame	data/chars/Cronus/mg05.gif
+	frame	data/chars/Cronus/mg06.gif
+	frame	data/chars/Cronus/mg07.gif
+	frame	data/chars/Cronus/mg08.gif
+	frame	data/chars/Cronus/mg09.gif
+	frame	data/chars/Cronus/mg10.gif
+	frame	data/chars/Cronus/mg11.gif
+	frame	data/chars/Cronus/mg08.gif
+	frame	data/chars/Cronus/mg09.gif
+	frame	data/chars/Cronus/mg10.gif
+	frame	data/chars/Cronus/mg11.gif
+	frame	data/chars/Cronus/mg08.gif
+	frame	data/chars/Cronus/mg09.gif
+	frame	data/chars/Cronus/mg10.gif
+	frame	data/chars/Cronus/mg11.gif
+	frame	data/chars/Cronus/mg10.gif
+	frame	data/chars/Cronus/mg09.gif
+	frame	data/chars/Cronus/mg08.gif
+
+
+
+anim freespecial
+              sound   data/sounds/Cronus3.wav
+energycost 9 2 0
+	hitflash Flash3
+	hitfx   data/sounds/graffio.wav
+	loop	0
+	delay	10
+	offset	92 172
+	bbox	0 0 0 0
+	delay   7
+        frame	data/chars/Cronus/fr02.gif
+	burn 97 131 45 26 11 0 0 0 18
+        frame	data/chars/Cronus/fr03.gif
+	burn 0 0 0 0 0 0 0 0 0
+        frame	data/chars/Cronus/fr02.gif
+	burn 97 131 45 26 11 0 0 0 18
+        frame	data/chars/Cronus/fr03.gif
+	burn 0 0 0 0 0 0 0 0 0
+        frame	data/chars/Cronus/fr02.gif
+	burn 97 131 45 26 11 1 1 1 18
+        frame	data/chars/Cronus/fr03.gif
+
+
+
+
+
+anim freespecial2
+
+energycost 14 1 0
+        loop	0
+	offset	92 172
+	hitflash Flash2
+	bbox	0 0 0 0
+	delay   16
+	sound   data/sounds/cronus2.wav 
+	jumpframe	data/chars/Cronus/mgc01.gif 2 0 0
+	attack 70 111 73 62 33 1 
+	frame	data/chars/Cronus/mgc02.gif
+	frame	data/chars/Cronus/mgc03.gif
+	frame	data/chars/Cronus/mgc04.gif
+	frame	data/chars/Cronus/mgc05.gif
+
+
+
+	
+
+
+anim freespecial3
+energycost 5 2 0
+hitflash Flash3
+	hitfx   data/sounds/graffio.wav
+              sound   data/sounds/Cronus3.wav
+	loop	0
+	offset	92 172
+	bbox	70 119 47 58
+	delay   11
+	jumpframe	data/chars/Cronus/mgb01.gif 2 2
+	burn  86 116 49 42 23 1 
+	delay   7
+                  move 5
+	frame	data/chars/Cronus/mgb02.gif
+	frame	data/chars/Cronus/mgb02.gif
+                  move 0
+	delay   18
+	frame	data/chars/Cronus/mgb03.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+
+	
+
+
+
+
+anim jump
+	loop	0
+	delay	8
+	offset	92 172
+	frame	data/chars/Cronus/ju1.gif
+	frame	data/chars/Cronus/ju1.gif
+	frame	data/chars/Cronus/ju1.gif
+	bbox	70 119 47 58
+
+
+
+
+
+
+anim jumpattack
+	sound   data/sounds/punch.wav
+	hitflash Flash2
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	63 99 41 79
+	frame	data/chars/Cronus/ak1.gif
+	delay   10
+	attack  92 123 36 42  10 1 0 0 25
+        frame	data/chars/Cronus/ak3.gif
+	frame	data/chars/Cronus/ak2.gif	
+	attack  0 0 0 0 0 0 0 0 0 0
+
+anim jumpattack2
+	sound   data/sounds/punch.wav
+	hitflash Flash2
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	70 119 47 58
+	frame	data/chars/Cronus/ak1.gif
+	delay   10
+	attack  92 123 36 42 10 1 0 0 25
+        frame	data/chars/Cronus/ak3.gif
+	frame	data/chars/Cronus/ak2.gif	
+	attack  0 0 0 0 0 0 0 0 0 0
+
+
+anim pain
+	loop	0
+	delay   5
+	offset	92 172
+	bbox	70 119 47 58
+	frame	data/chars/Cronus/pain.gif
+	offset	87 172
+	frame	data/chars/Cronus/pain2.gif
+	offset	92 172
+	delay   30
+	frame	data/chars/Cronus/pain.gif
+
+
+anim fall
+	loop	0
+	offset	92 172
+	delay  10
+
+	frame	data/chars/Cronus/fall1.gif
+	delay   20
+	frame	data/chars/Cronus/fall2.gif
+
+
+anim burn
+	loop	0
+	offset	82 177
+	delay   4
+	sound   data/sounds/pain1.wav
+	frame	data/chars/misc/fire01.gif
+	frame	data/chars/misc/fire02.gif
+	frame	data/chars/misc/fire03.gif
+	frame	data/chars/misc/fire02.gif
+	frame	data/chars/misc/fire01.gif
+	frame	data/chars/misc/fire02.gif
+	frame	data/chars/misc/fire03.gif
+	frame	data/chars/misc/fire02.gif
+	frame	data/chars/misc/fire01.gif
+	frame	data/chars/misc/fire02.gif
+	frame	data/chars/misc/fire03.gif
+	frame	data/chars/misc/fire02.gif
+	frame	data/chars/misc/fire01.gif
+	frame	data/chars/misc/fire02.gif
+	frame	data/chars/misc/fire03.gif
+	delay   20
+	frame	data/chars/Cronus/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay   20
+	frame	data/chars/Cronus/fall2.gif
+	delay	12
+	frame	data/chars/Cronus/rise.gif
+
+
+anim death
+	sound   data/sounds/Cronus1.wav
+	loop	0
+	offset	92 172
+	bbox	70 119 47 58
+	delay	34
+	frame	data/chars/Cronus/rise.gif
+	frame	data/chars/Cronus/fall2.gif
+
+
+
+
+
+

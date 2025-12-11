@@ -1,0 +1,185 @@
+name	ClawMan
+health	100
+speed	3
+type	enemy
+
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+icon	data/chars/clawman/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 15
+
+remap	data/chars/clawman/wk0.gif   data/chars/clawman/alter1.gif
+remap	data/chars/clawman/wk0.gif   data/chars/clawman/alter2.gif
+remap	data/chars/clawman/wk0.gif   data/chars/clawman/alter3.gif
+remap	data/chars/clawman/wk0.gif   data/chars/clawman/alter4.gif
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	81 123 48 55
+	delay	16
+	frame	data/chars/clawman/idle0.gif
+
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	81 123 48 55
+	delay   18
+	frame	data/chars/clawman/wk0.gif
+	frame	data/chars/clawman/wk1.gif
+	frame	data/chars/clawman/wk2.gif
+	frame	data/chars/clawman/wk3.gif
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	81 123 48 55
+	frame	data/chars/clawman/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/clawman/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/clawman/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/clawman/rise.gif
+
+anim attack1
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	attack  96 111 44 47 9 1 1 0 18
+                  range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	81 123 48 55
+	delay   12
+	frame	data/chars/clawman/colpo1.gif
+	delay  12
+	frame	data/chars/clawman/colpo2.gif
+	attack  96 111 44 47 10
+	delay   12
+	frame	data/chars/clawman/a101.gif
+	delay   10	
+	attack  0 0 0 0 0
+
+anim attack2
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	81 123 48 55
+	delay   12
+	frame	data/chars/clawman/a101.gif
+	delay  12
+	frame	data/chars/clawman/a102.gif
+	attack  90 92 48 41 10
+	delay   12
+	frame	data/chars/clawman/a201.gif
+	delay   10
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+
+
+
+
+anim jumpattack
+	bbox	0 0 0 0
+	sound   data/sounds/punch.wav
+	loop	0
+	delay	18
+	offset	92 172
+	delay   15
+	frame	data/chars/clawman/jump1.gif
+	attack  97 120 23 16 9 1 1 0 18
+	delay  25
+	delay   10	
+
+
+
+anim bdie
+     sound       data/sounds/GAgrido6.wav
+	loop	0
+	offset	92 172
+	bbox	81 123 48 55
+	delay	13
+	frame	data/chars/clawman/muti1.gif
+	frame	data/chars/clawman/muti2.gif
+	frame	data/chars/clawman/muti1.gif
+	frame	data/chars/clawman/muti2.gif
+	frame	data/chars/clawman/muti3.gif
+	frame	data/chars/clawman/muti4.gif
+	frame	data/chars/clawman/muti3.gif
+	frame	data/chars/clawman/muti4.gif
+	frame	data/chars/clawman/muti5.gif
+	frame	data/chars/clawman/muti6.gif
+	frame	data/chars/clawman/muti5.gif
+	frame	data/chars/clawman/muti6.gif
+	frame	data/chars/clawman/muti7.gif
+                  delay   20
+	frame	data/chars/clawman/muti8.gif
+	frame	data/chars/clawman/muti9.gif
+	frame	data/chars/clawman/muti8.gif
+	frame	data/chars/clawman/muti9.gif
+	frame	data/chars/clawman/muti8.gif
+	frame	data/chars/clawman/muti9.gif
+	frame	data/chars/clawman/muti8.gif
+	frame	data/chars/clawman/muti9.gif
+	frame	data/chars/clawman/muti8.gif
+	frame	data/chars/clawman/muti9.gif
+subentity bronze
+summonframe  1 1 1 0 
+
+
+anim death
+        sound       data/sounds/GAgrido7.wav
+                  loop	0
+	delay	111
+	offset	92 172
+	frame	data/chars/clawman/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/clawman/fall2.gif
+	frame	data/chars/clawman/fall3.gif
+	frame	data/chars/clawman/fall2.gif
+	frame	data/chars/clawman/fall3.gif
+	frame	data/chars/clawman/fall2.gif
+	frame	data/chars/clawman/fall3.gif
+	frame	data/chars/clawman/fall2.gif
+	frame	data/chars/clawman/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+

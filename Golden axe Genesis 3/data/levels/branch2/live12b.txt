@@ -1,0 +1,110 @@
+#Stanza Finale di Dark Prince#
+
+
+music		data/music/GA3Princ.bor
+background	data/bgs/live12b/normal.gif  
+panel		data/bgs/live12b/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+
+
+
+spawn Prince
+alias Dark-Prince
+boss    1
+coords	400 150
+at 0
+
+# Rinforzi
+
+group	2 2
+at	0
+
+
+spawn       Poncho
+map          1
+alias       Pancho
+coords	-229 200
+at	0
+
+spawn	Spear
+Alias   Spear-Man
+map     1
+coords	-229 200
+at	0
+
+
+spawn	Spear
+Alias   Spear-Man
+map     3
+coords	-229 200
+at	0
+
+spawn       Poncho
+alias       Pancho
+coords	-229 240
+at	0
+
+
+spawn	Knight
+map          2
+health  150
+coords	-229 200
+at	0
+
+
+spawn	Saxon
+health  1
+coords	-229 200
+at	0
+
+
+spawn	Spear
+Alias   Spear-Man
+coords	-229 200
+2pspawn 1
+at	0
+
+
+spawn       Poncho
+map          2
+alias       Pancho
+coords	-229 200
+at	0
+
+
+spawn	Spear
+Alias   Spear-Man
+map     2
+coords	-229 200
+at	0
+
+
+spawn       Poncho
+map          3
+alias       Pancho
+coords	-229 200
+at	0
+
+
+
+
+
+
+
+
+
+

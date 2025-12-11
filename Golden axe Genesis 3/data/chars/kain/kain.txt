@@ -1,0 +1,400 @@
+name	   Kain
+health	   180
+speed     6
+type	   player
+shadow	   0
+mp         120
+falldie 1
+smartbomb 180 0 20 6
+nodieblink  2
+noquake    1
+makeinv    5
+jumpheight  3.44
+running 19	3.44	2	1	1
+dust    dust
+playshotno sp
+atchain    1 1 2 3 0 
+weapons    kain1 kain2 kain3
+icon	   data/chars/kain/icon.gif
+iconw	   data/chars/kain/icon.gif
+icondie    data/chars/kain/icond.gif
+iconpain    data/chars/kain/icond.gif
+com            b b a   freespecial
+com            d f s   freespecial2
+com            d d a   freespecial3
+gfxshadow 1
+
+
+
+
+#-------Select screen!
+
+anim waiting
+	sound   data/sounds/beep2.wav
+	 loop       0
+	 delay      1
+	 offset     100 250
+         frame      data/chars/kain/sel01.gif
+
+anim select
+	 loop       0
+	 delay      33
+	 offset     100 250
+         sound  data/sounds/beep2.wav
+	 delay      5
+         frame      data/chars/kain/sel01.gif
+	 delay      5
+         frame      data/chars/kain/sel02.gif
+	 delay      33
+         frame      data/chars/kain/sel03.gif
+	 delay      33
+         
+
+
+#-------Moves
+
+anim idle
+	loop	1
+	delay	17
+	offset	92 172
+        bbox	80 112 29 61
+	frame	data/chars/kain/idle.gif
+	
+
+anim walk
+	loop	1
+	delay	16
+	offset	92 172
+		bbox	80 112 29 61
+	frame	data/chars/kain/wk01.gif
+	frame	data/chars/kain/wk02.gif
+	frame	data/chars/kain/wk03.gif
+	frame	data/chars/kain/wk04.gif
+
+
+
+
+anim run
+
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	80 112 29 61
+	frame	data/chars/kain/run1.gif
+	frame	data/chars/kain/run2.gif
+	frame	data/chars/kain/run3.gif
+
+
+
+
+anim RUNATTACK
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay   3
+	offset	92 172
+	bbox	80 112 29 61
+        move   5
+	jumpframe	data/chars/kain/spalla.gif 1 0 0
+        move   6
+	attack  109 125 27 39 5 1 1 0 18
+	frame	data/chars/kain/spalla.gif
+        move   7
+	frame	data/chars/kain/spalla.gif
+        move   8
+	frame	data/chars/kain/spalla.gif
+        move   8
+	frame	data/chars/kain/spalla.gif
+        move   8
+	frame	data/chars/kain/spalla.gif
+        move   7
+	frame	data/chars/kain/spalla.gif
+        move   6
+	frame	data/chars/kain/spalla.gif
+        move   5
+	frame	data/chars/kain/spalla.gif
+        move   4
+	frame	data/chars/kain/spalla.gif
+        move   4
+	frame	data/chars/kain/spalla.gif
+        move   3
+	frame	data/chars/kain/spalla.gif
+        delay  5
+	frame	data/chars/kain/spalla.gif
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/kain/spalla.gif
+
+anim get
+	loop	0
+	offset	92 172
+	delay  13
+	frame	data/chars/kain/rise.gif
+
+
+anim attack1 
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	7
+	offset	92 172
+	bbox	80 112 29 61
+	frame	data/chars/kain/a101.gif
+	attack  97 98 43 44 8 0 0 0 12
+	frame	data/chars/kain/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 
+	frame	data/chars/kain/a102.gif
+	frame	data/chars/kain/a103.gif
+
+anim attack2
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	9
+	offset	92 172
+	frame	data/chars/kain/a201.gif
+	bbox	80 112 29 61
+	hitfx   data/sounds/kni2.wav
+	attack  99 114 42 55 8 0 0 0 15
+	frame	data/chars/kain/a202.gif
+	delay   10
+	frame	data/chars/kain/a301.gif
+	attack  0 0 0 0 0 0 0 0 0 0  
+	
+
+
+anim attack3
+        hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	9
+	offset	92 172
+	bbox	80 112 29 61
+	offset	80 172
+	attack  108 86 51 82 7 0 0 0 15
+	delay   10
+	attack  0 0 0 0 0 0 0 0 0 0 
+	frame	data/chars/kain/a401.gif
+	attack  108 86 51 82 18 1 1 0 18
+	frame	data/chars/kain/a402.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/kain/a402.gif
+	frame	data/chars/kain/a403.gif
+
+
+anim special
+energycost 119 1 0
+	loop	0
+	offset	92 172
+	sound   data/sounds/kain6.wav
+	delay   10
+	frame	data/chars/kain/mg01.gif
+	frame	data/chars/kain/mg02.gif
+	frame	data/chars/kain/mg03.gif
+	frame	data/chars/kain/mg04.gif
+	frame	data/chars/kain/mg05.gif
+	frame	data/chars/kain/mg06.gif
+	frame	data/chars/kain/mg05.gif
+	frame	data/chars/kain/mg06.gif
+	frame	data/chars/kain/mg05.gif
+	frame	data/chars/kain/mg06.gif
+	frame	data/chars/kain/mg05.gif
+	frame	data/chars/kain/mg06.gif
+	frame	data/chars/kain/mg07.gif
+	frame	data/chars/kain/mg08.gif
+	frame	data/chars/kain/mg09.gif
+	frame	data/chars/kain/mg10.gif
+	frame	data/chars/kain/mg09.gif
+	frame	data/chars/kain/mg10.gif
+	frame	data/chars/kain/mg09.gif
+	frame	data/chars/kain/mg10.gif
+	frame	data/chars/kain/mg09.gif
+	frame	data/chars/kain/mg10.gif
+	frame	data/chars/kain/mg09.gif
+	frame	data/chars/kain/mg10.gif
+	frame	data/chars/kain/mg11.gif
+	frame	data/chars/kain/mg01.gif
+
+
+anim freespecial
+              sound   data/sounds/kain5.wav
+energycost 5 2 0
+	hitflash Flash3
+	hitfx   data/sounds/kni1.wav
+	loop	0
+	delay	10
+	offset	92 172
+	bbox	0 0 0 0
+	delay   7
+	burn  45 85 92 88 3 0 1 0 20
+	frame	data/chars/kain/fr01.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/kain/fr02.gif
+	burn  45 85 92 88 3 0 1 0 20
+	frame	data/chars/kain/fr03.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/kain/fr04.gif
+	burn  45 85 92 88 3 0 1 0 20
+	frame	data/chars/kain/fr01.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/kain/fr02.gif
+	burn  45 85 92 88 3 0 1 0 20
+	frame	data/chars/kain/fr03.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/kain/fr04.gif
+	burn  45 85 92 88 3 0 1 0 20
+	frame	data/chars/kain/fr01.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/kain/fr02.gif
+	burn  45 85 92 88 18 1 1 0 18
+	frame	data/chars/kain/fr03.gif
+	frame	data/chars/kain/fr04.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+
+
+
+anim freespecial2
+
+energycost 19 1 0
+        loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay   16
+	hitfx   data/sounds/GAfire.wav
+	hitflash Flash2
+	sound   data/sounds/kain4.wav
+	frame	data/chars/kain/a301.gif
+	frame	data/chars/kain/a201.gif
+	frame	data/chars/kain/a201.gif
+	attack 142 157 49 49 25 1 
+	delay   12
+	frame	data/chars/kain/mgc01.gif
+	frame	data/chars/kain/mgc02.gif
+	frame	data/chars/kain/mgc03.gif
+	frame	data/chars/kain/mgc04.gif
+	frame	data/chars/kain/mgc05.gif
+	frame	data/chars/kain/mgc06.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+	
+
+
+anim freespecial3
+energycost 5 2 0
+hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	sound   data/sounds/kain2.wav
+	loop	0
+	offset	92 172
+	bbox	80 112 29 61
+	delay   11
+	frame	data/chars/kain/mgb01.gif
+	burn  101 109 35 49 26 1 1 0 18
+	delay   7
+                  move 5
+	frame	data/chars/kain/mgb02.gif
+	frame	data/chars/kain/mgb02.gif
+                  move 0
+	delay   18
+	frame	data/chars/kain/mgb03.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+
+	
+
+
+
+
+anim jump
+	loop	0
+	delay	8
+	offset	92 172
+	frame	data/chars/kain/ju1.gif
+	frame	data/chars/kain/ju1.gif
+	frame	data/chars/kain/ju1.gif
+	bbox	80 112 29 61
+
+
+
+
+
+
+
+anim jumpattack
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	80 112 29 61
+	frame	data/chars/kain/ak1.gif
+	delay   10
+	attack  92 77 36 95 10 1 0 0 25
+	frame	data/chars/kain/ak2.gif	
+                  frame	data/chars/kain/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+anim jumpattack2
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	80 112 29 61
+	frame	data/chars/kain/ak1.gif
+	delay   10
+	attack  106 85 46 83 10 1 0 0 25
+	frame	data/chars/kain/ak2.gif	
+                  frame	data/chars/kain/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+
+anim pain
+	loop	0
+	delay   5
+	offset	92 172
+	bbox	80 112 29 61
+	frame	data/chars/kain/pain.gif
+	offset	87 172
+	frame	data/chars/kain/pain2.gif
+	offset	92 172
+	delay   30
+	frame	data/chars/kain/pain.gif
+
+
+anim fall
+	loop	0
+	offset	92 172
+	delay  10
+
+	frame	data/chars/kain/fall1.gif
+	delay   20
+	frame	data/chars/kain/fall2.gif
+
+
+
+anim rise
+	loop	0
+	offset	92 172
+	delay   20
+	frame	data/chars/kain/fall2.gif
+	delay	12
+	frame	data/chars/kain/rise.gif
+
+
+anim death
+	sound   data/sounds/kain3.wav
+	loop	0
+	offset	92 172
+	bbox	80 112 29 61
+	delay	34
+	frame	data/chars/kain/rise.gif
+	frame	data/chars/kain/fall2.gif
+
+
+
+
+
+

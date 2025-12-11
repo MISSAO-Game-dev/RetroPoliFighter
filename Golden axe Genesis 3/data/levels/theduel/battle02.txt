@@ -1,0 +1,55 @@
+#The Duel: Second Battle#
+
+
+music		data/music/GA2Castl.bor
+background	data/bgs/TheDuel/Battle2/normal.gif  
+panel    	data/bgs/TheDuel/Battle2/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+
+
+
+
+spawn    Clawman
+Alias    Claw-man
+Aggression 40
+health   300
+coords	530 180
+at	0
+
+
+
+spawn    orc
+Aggression 40
+health   300
+coords	500 190
+at	0
+
+spawn    Wizard
+Aggression 40
+health   300
+coords	470 200
+at	0
+
+
+
+
+
+
+
+
+
+

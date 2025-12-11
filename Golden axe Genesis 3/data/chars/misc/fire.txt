@@ -1,0 +1,17 @@
+name	Fire
+health	0
+Mp	50
+type	none
+nolife  1
+shadow	0
+
+
+anim idle
+	loop	1
+	delay	7
+	offset	85 172
+	bbox	80 161 28 21
+	frame	data/chars/misc/fuoco1.gif
+	frame	data/chars/misc/fuoco2.gif
+	frame	data/chars/misc/fuoco3.gif
+

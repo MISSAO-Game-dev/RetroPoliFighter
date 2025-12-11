@@ -1,0 +1,455 @@
+name	   Death
+health	   200
+speed 4
+type	   player
+shadow	   0
+mp         100
+falldie 1
+smartbomb 180 0 20 6
+nodieblink  2
+noquake    1
+makeinv    5
+jumpheight  3.44
+running 19	3.44	2	1	1
+dust    dust
+playshotno sp
+atchain    1 1 2 3 0 
+weapons    Adder1 Adder2 Adder3
+icon	   data/chars/Adder/icon.gif
+iconw	   data/chars/Adder/icon.gif
+icondie    data/chars/Adder/icond.gif
+iconpain    data/chars/Adder/icond.gif
+com            d f a   freespecial
+com            d f s   freespecial2
+com            d d s   freespecial3
+remap	 data/chars/adder/idle.gif data/chars/adder/adder.gif 
+remap	 data/chars/adder/idle.gif data/chars/adder/adder.gif 
+remap	 data/chars/adder/idle.gif data/chars/adder/adder.gif 
+remap	 data/chars/adder/idle.gif data/chars/adder/adder.gif 
+remap	 data/chars/adder/idle.gif data/chars/adder/junior.gif 
+remap	 data/chars/adder/idle.gif data/chars/adder/bringer.gif 
+remap	 data/chars/adder/idle.gif data/chars/adder/adder.gif 
+remap	 data/chars/adder/idle.gif data/chars/adder/adder.gif 
+remap	 data/chars/adder/idle.gif data/chars/adder/adder.gif 
+remap	 data/chars/adder/idle.gif data/chars/adder/adder.gif 
+gfxshadow 1
+load effect
+
+
+
+
+
+
+
+
+#-------Select screen!
+
+anim waiting
+	sound   data/sounds/beep2.wav
+	 loop       0
+	 delay      1
+	 offset     100 250
+         frame      data/chars/Adder/sel01.gif
+
+anim select
+	 loop       0
+	 delay      33
+	 offset     100 250
+         sound  data/sounds/beep2.wav
+	 delay      5
+         frame      data/chars/Adder/sel01.gif
+	 delay      5
+         frame      data/chars/Adder/sel02.gif
+	 delay      33
+         frame      data/chars/Adder/sel03.gif
+	 delay      33
+         
+
+
+#-------Moves
+
+anim idle
+	loop	1
+	delay	17
+	offset	92 172
+	bbox	65 88 44 89
+	frame	data/chars/Adder/idle.gif
+	
+
+anim walk
+	loop	1
+	delay	21
+	offset	92 172
+	bbox	65 88 44 89
+	frame	data/chars/Adder/wk01.gif
+	frame	data/chars/Adder/wk02.gif
+	frame	data/chars/Adder/wk03.gif
+	frame	data/chars/Adder/wk04.gif
+
+
+
+
+anim run
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	65 88 44 89
+	frame	data/chars/Adder/wk01.gif
+	frame	data/chars/Adder/wk02.gif
+	frame	data/chars/Adder/wk03.gif
+	frame	data/chars/Adder/wk04.gif
+
+
+
+anim RUNATTACK
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   3
+	offset	88 169
+	bbox	65 88 44 89
+        move   5
+	frame	data/chars/Adder/spalla.gif
+        move   6
+	offset	88 170
+	attack  85 102 39 60 9 1 1 0 18
+	frame	data/chars/Adder/spalla.gif
+        move   7
+	offset	88 171
+	frame	data/chars/Adder/spalla.gif
+        move   8
+	offset	88 172
+	frame	data/chars/Adder/spalla.gif
+        move   8
+	frame	data/chars/Adder/spalla.gif
+        move   8
+	frame	data/chars/Adder/spalla.gif
+        move   7
+	frame	data/chars/Adder/spalla.gif
+        move   6
+	frame	data/chars/Adder/spalla.gif
+        move   5
+	frame	data/chars/Adder/spalla.gif
+        move   4
+	frame	data/chars/Adder/spalla.gif
+        move   4
+	offset	88 172
+	frame	data/chars/Adder/spalla.gif
+        move   3
+	offset	88 171
+	frame	data/chars/Adder/spalla.gif
+        delay  5
+	offset	88 170
+	frame	data/chars/Adder/spalla.gif
+	offset	88 169
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Adder/spalla.gif
+
+anim get
+	loop	0
+	offset	92 172
+	delay  13
+	frame	data/chars/Adder/rise.gif
+
+
+anim attack1 
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	65 88 44 89
+	frame	data/chars/Adder/a104.gif
+	frame	data/chars/Adder/a103.gif
+	delay   7
+	attack  88 115 61 36 11 0 0 0 12
+	frame	data/chars/Adder/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 
+	frame	data/chars/Adder/a101.gif
+	frame	data/chars/Adder/a101.gif
+
+anim attack2
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	frame	data/chars/Adder/a201.gif
+	bbox	65 88 44 89
+	frame	data/chars/Adder/a201.gif
+	frame	data/chars/Adder/a202.gif
+	attack  123 130 58 24 11 0 0 0 12
+	frame	data/chars/Adder/a202.gif
+	attack  0 0 0 0 0 0 0 0 0 
+
+anim attack3
+	loop	0
+	delay	7
+	offset	92 172
+	bbox	65 88 44 89
+	hitflash Flash2
+	offset	80 172
+	delay   11
+	attack  0 0 0 0 0 0 0 0 0 0 
+	frame	data/chars/Adder/a105.gif
+	attack  98 132 36 38 18 1 1 0 18
+	offset	79 172
+	frame	data/chars/Adder/a106.gif
+	frame	data/chars/Adder/a106.gif
+	frame	data/chars/Adder/a105.gif
+
+
+anim special
+energycost 99 1 0
+	loop	0
+	offset	92 172
+	sound   data/sounds/Adder3.wav
+	delay   22
+	frame	data/chars/Adder/mg01.gif
+	frame	data/chars/Adder/mg01.gif
+	frame	data/chars/Adder/mg01.gif
+	frame	data/chars/Adder/mg01.gif
+	delay   10
+	frame	data/chars/Adder/mg02.gif
+	frame	data/chars/Adder/mg03.gif
+	frame	data/chars/Adder/mg04.gif
+	frame	data/chars/Adder/mg05.gif
+	frame	data/chars/Adder/mg06.gif
+	frame	data/chars/Adder/mg05.gif
+	frame	data/chars/Adder/mg06.gif
+	frame	data/chars/Adder/mg05.gif
+	frame	data/chars/Adder/mg06.gif
+	frame	data/chars/Adder/mg05.gif
+	frame	data/chars/Adder/mg06.gif
+	frame	data/chars/Adder/mg05.gif
+	frame	data/chars/Adder/mg06.gif
+	frame	data/chars/Adder/mg05.gif
+	frame	data/chars/Adder/mg06.gif
+	frame	data/chars/Adder/mg05.gif
+	frame	data/chars/Adder/mg06.gif
+	frame	data/chars/Adder/mg05.gif
+	frame	data/chars/Adder/mg06.gif
+        delay 8
+	frame	data/chars/Adder/mg07.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg08.gif
+	frame	data/chars/Adder/mg09.gif
+	frame	data/chars/Adder/mg10.gif
+	frame	data/chars/Adder/mg07.gif
+
+
+anim freespecial
+ 
+energycost 6 2 0
+             sound   data/sounds/Adder4.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni1.wav
+	loop	0
+	delay	12
+	offset	92 172
+	bbox	0 0 0 0
+	frame	data/chars/adder/fr01.gif
+	delay   9
+	burn  129 107 70 70 2 0 1 0 20
+	frame	data/chars/adder/fr02.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/adder/fr03.gif
+	burn  129 107 70 70 2 0 1 0 20
+	frame	data/chars/adder/fr04.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/adder/fr05.gif
+	burn  129 107 70 70 2 0 1 0 20
+	frame	data/chars/adder/fr02.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/adder/fr02.gif
+	burn  129 107 70 70 2 0 1 0 20
+	frame	data/chars/adder/fr03.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/adder/fr04.gif
+	burn  129 107 70 70 2 0 1 0 20
+	frame	data/chars/adder/fr05.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/adder/fr02.gif
+	burn 129 107 70 70 18 1 1 0 18
+	frame	data/chars/adder/fr03.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+	delay	12
+	frame	data/chars/adder/fr01.gif
+
+
+
+
+anim freespecial2
+energycost 18 1 0
+                   loop	0
+	delay	11
+	offset	92 172
+	bbox	0 0 0 0
+	delay   7
+	range	180 300
+	sound   data/sounds/Adder2.wav
+	frame	data/chars/Adder/mgc01.gif
+	frame	data/chars/Adder/mgc02.gif
+	frame	data/chars/Adder/mgc01.gif
+	frame	data/chars/Adder/mgc02.gif
+	frame	data/chars/Adder/mgc01.gif
+	frame	data/chars/Adder/mgc02.gif
+	frame	data/chars/Adder/mgc03.gif
+	frame	data/chars/Adder/mgc03.gif
+	frame	data/chars/Adder/mgc03.gif
+	frame	data/chars/Adder/mgc03.gif
+	custknife effect
+	throwframe 8 1
+
+
+
+	
+
+
+anim freespecial3
+energycost 11 1 0
+        hitflash Flash2
+	hitfx   data/sounds/GAfire.wav
+	sound   data/sounds/Adder5.wav
+	loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay   11
+	frame	data/chars/Adder/mgc01.gif
+	frame	data/chars/Adder/mgc02.gif
+	frame	data/chars/Adder/mgc01.gif
+	frame	data/chars/Adder/mgc02.gif
+	frame	data/chars/Adder/mgc01.gif
+	frame	data/chars/Adder/mgc02.gif
+	blast  96 103 63 74 23 1 
+	frame	data/chars/Adder/mgb01.gif
+	frame	data/chars/Adder/mgb02.gif
+	frame	data/chars/Adder/mgb03.gif
+	frame	data/chars/Adder/mgb04.gif
+	blast  0 0 0 0 0 0 0 0 0 0 0
+
+	
+
+
+
+
+anim jump
+	loop	0
+	delay	8
+	offset	92 172
+	frame	data/chars/Adder/ju1.gif
+	frame	data/chars/Adder/ju1.gif
+	frame	data/chars/Adder/ju1.gif
+	bbox	65 88 44 89
+	delay   12
+
+
+
+
+
+
+anim jumpattack
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	65 88 44 89
+	frame	data/chars/Adder/ak1.gif
+	delay   10
+	attack  60 121 90 43 10 1 0 0 25
+	frame	data/chars/Adder/ak2.gif	
+                  frame	data/chars/Adder/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+
+anim pain
+	loop	0
+	delay   5
+	offset	92 172
+	bbox	65 88 44 89
+	frame	data/chars/Adder/pain.gif
+	delay   30
+	frame	data/chars/Adder/pain.gif
+
+
+anim fall
+	loop	0
+	offset	92 172
+	delay  10
+
+	frame	data/chars/Adder/fall1.gif
+	delay   20
+	frame	data/chars/Adder/fall2.gif
+
+
+
+
+anim rise
+	loop	0
+	offset	92 172
+	delay   20
+	frame	data/chars/Adder/fall2.gif
+	delay	12
+	frame	data/chars/Adder/rise.gif
+
+
+anim death
+	sound   data/sounds/adder1.wav
+	loop	0
+	offset	92 172
+	bbox	65 88 44 89
+	delay	34
+	frame	data/chars/Adder/rise.gif
+	frame	data/chars/Adder/fall2.gif
+
+
+
+
+
+

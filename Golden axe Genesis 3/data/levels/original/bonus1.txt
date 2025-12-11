@@ -1,0 +1,43 @@
+
+type    1 0 0
+music		data/music/thief.bor
+
+background	data/bgs/wilder/bonus_bg.gif
+
+panel		data/bgs/wilder/bonus.gif none none
+
+order	a
+
+settime 12
+notime  1
+
+# player1 spawn position
+spawn1  159 100
+spawn2  159 120
+spawn3  159 140
+spawn4  159 160
+
+
+
+
+wall    -422 112 0 0 512 498 44 400
+wall    -360 160 0 28 394 364 64 50
+
+spawn   fire
+coords  155 173
+at      0
+
+spawn   Thief
+alias   BlueThief
+item    Potion
+health  39
+coords  180 178
+at      0
+
+spawn   Thief
+alias   Blue-Thief
+item    Potion
+health  39
+coords  580 178
+at      0
+

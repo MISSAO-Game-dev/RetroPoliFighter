@@ -1,0 +1,162 @@
+name	Thief
+health	10
+speed	8
+type	enemy
+nomove flip
+shadow 0
+noquake 1
+nodieblink  2
+dust    dust
+falldie 1
+icon	data/chars/Thief/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+
+
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	64 131 40 49
+	delay	16
+	frame	data/chars/Thief/idle0.gif
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	64 131 40 49
+	delay   16
+	frame	data/chars/Thief/wk0.gif
+	frame	data/chars/Thief/wk1.gif
+	frame	data/chars/Thief/wk2.gif
+	frame	data/chars/Thief/wk3.gif
+	frame	data/chars/Thief/wk4.gif
+	frame	data/chars/Thief/wk5.gif
+
+
+anim pain
+                   sound       data/sounds/GAthief1.wav
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	64 131 40 49
+	frame	data/chars/Thief/pain1.gif
+	offset  92 174
+	frame	data/chars/Thief/pain1.gif
+	offset  87 174
+	delay   35
+	frame	data/chars/Thief/pain1.gif
+subentity potion
+summonframe  1 1 1 0
+
+anim fall
+                   sound       data/sounds/GAthief1.wav
+                   loop	0
+	delay	16
+	offset	92 172
+	frame	data/chars/Thief/pain1.gif
+      delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/thief/fall.gif
+subentity potion
+summonframe  1 1 1 0        	
+
+
+anim rise
+loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/thief/idle0.gif
+	
+
+
+anim death
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	64 131 40 49
+	frame	data/chars/Thief/pain1.gif
+	frame	data/chars/Thief/pain1.gif
+	frame	data/chars/Thief/pain1.gif
+                   sound       data/sounds/GAthief2.wav
+	delay   2
+	frame	data/chars/Thief/wk0.gif
+                  move       11
+	frame	data/chars/Thief/wk1.gif
+	frame	data/chars/Thief/wk2.gif
+	frame	data/chars/Thief/wk3.gif
+	frame	data/chars/Thief/wk4.gif
+	frame	data/chars/Thief/wk5.gif
+	delay   2
+	frame	data/chars/Thief/wk0.gif
+                  move       11
+	frame	data/chars/Thief/wk1.gif
+	frame	data/chars/Thief/wk2.gif
+	frame	data/chars/Thief/wk3.gif
+	frame	data/chars/Thief/wk4.gif
+	frame	data/chars/Thief/wk5.gif
+	delay   2
+	frame	data/chars/Thief/wk0.gif
+        move       11
+	frame	data/chars/Thief/wk1.gif
+	frame	data/chars/Thief/wk2.gif
+	frame	data/chars/Thief/wk3.gif
+	frame	data/chars/Thief/wk4.gif
+	frame	data/chars/Thief/wk5.gif
+	delay   2
+	frame	data/chars/Thief/wk0.gif
+                  move       11
+	frame	data/chars/Thief/wk1.gif
+	frame	data/chars/Thief/wk2.gif
+	offset	92 172
+	frame	data/chars/Thief/wk3.gif
+	frame	data/chars/Thief/wk4.gif
+	frame	data/chars/Thief/wk5.gif
+delay   2
+	frame	data/chars/Thief/wk0.gif
+                  move       11
+	frame	data/chars/Thief/wk1.gif
+	frame	data/chars/Thief/wk2.gif
+	offset	92 172
+	frame	data/chars/Thief/wk3.gif
+	frame	data/chars/Thief/wk4.gif
+	frame	data/chars/Thief/wk5.gif
+
+	
+delay   2
+	frame	data/chars/Thief/wk0.gif
+                  move       11
+	frame	data/chars/Thief/wk1.gif
+	frame	data/chars/Thief/wk2.gif
+	offset	92 172
+	frame	data/chars/Thief/wk3.gif
+	frame	data/chars/Thief/wk4.gif
+	frame	data/chars/Thief/wk5.gif
+
+	
+delay   2
+	frame	data/chars/Thief/wk0.gif
+                  move       11
+	frame	data/chars/Thief/wk1.gif
+	frame	data/chars/Thief/wk2.gif
+	offset	92 172
+	frame	data/chars/Thief/wk3.gif
+	frame	data/chars/Thief/wk4.gif
+	frame	data/chars/Thief/wk5.gif
+
+	
+delay   2
+	frame	data/chars/Thief/wk0.gif
+                  move       11
+	frame	data/chars/Thief/wk1.gif
+	frame	data/chars/Thief/wk2.gif
+	offset	92 172
+	frame	data/chars/Thief/wk3.gif
+	frame	data/chars/Thief/wk4.gif
+	frame	data/chars/Thief/wk5.gif
+
+	
+
+	

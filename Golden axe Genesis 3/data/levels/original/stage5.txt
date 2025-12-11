@@ -1,0 +1,254 @@
+# Death Adder's Castle
+music       data/music/boss.bor
+bossmusic   data/music/d_adder.bor
+
+background  data/bgs/castle/stg5bg.gif
+
+panel       data/bgs/castle/stg5.gif none none
+
+order	a
+
+settime 0
+notime  1
+
+
+
+# player1 spawn position
+spawn1  159 100
+spawn2  139 100
+spawn3  159 100
+spawn3  159 100
+
+
+# walls/platforms 
+wall -1000 229 0 0 2000 2000 250 5000
+wall -1000 252 0 0 1348 1361 24 116
+wall -1000 290 0 0 1361 1361 38 116
+wall -1000 344 0 0 1361 1321 58 116
+wall -1000 362 0 0 1321 1321 18 5000
+
+wall 348 242 0 0 800 800 250 5000
+wall 496 312 0 48 382 336 72 5000
+wall -1000 312 0 0 1497 1544 72 58
+wall -1000 240 0 0 2200 2200 1000 5000
+wall 416 338 0 16 386 368 29 1
+
+wall 840 288 0 0 444 385 85 5000
+
+wall 1680 1000 0 0 2000 2000 2000 2000
+
+hole -1000 440 0 0 1720 1818 155
+
+
+
+
+scrollz 0 0
+at 0
+
+spawn skeleton
+coords 130 306 116
+at 10
+
+spawn skeleton
+health 48
+map   2
+coords 220 276 116
+at 20
+
+
+scrollz 0 160
+at 199
+
+
+spawn orc
+health 48
+coords 512 330
+at 432
+
+spawn   vanity
+aggression 30
+coords 520 320
+at 530
+
+wait
+at 540
+
+
+scrollz 0 120
+at 700
+
+spawn Clawman
+Alias Claw-man
+map 1
+aggression 50
+coords 500 300
+at 740
+
+spawn Spear
+Alias Spearman
+map 1
+aggression 50
+coords 600 300
+at 740
+
+spawn orc
+map 3
+aggression 50
+coords 680 340
+at 740
+
+spawn Poncho
+Alias Panchos
+aggression 20
+health  60
+coords 600 300
+at 740
+
+wait
+at 740
+
+group 2 2
+at 740
+
+spawn Armor
+Alias Bitter-Knight
+aggression 35
+coords 540 340
+at 740
+
+spawn Head
+Alias Headless
+aggression 35
+coords 580 300
+at 740
+
+wait
+at 740
+
+group 100 100
+at 744
+
+
+spawn thief
+alias Blue-Thief
+health 10
+item  Potion
+coords 500 230
+at 780
+
+spawn thief
+alias Blue-Thief
+health 10
+item Potion
+coords 500 260
+at 780
+
+scrollz 0 100
+at 790
+
+spawn thief
+alias Blue-Thief
+health 10
+item Potion
+coords 510 280
+at 790
+
+
+
+spawn Orc
+coords 670 226
+at 798
+
+
+spawn Hening
+alias Heninger
+map   1
+aggression 50
+coords 615 255
+at 1000
+
+spawn Spear
+map 3
+alias Spear-Man
+aggression 50
+coords 615 325
+at 1000
+
+
+group 4 4
+at 1192
+
+spawn Bringer
+alias Death-Adder-Junior
+map 2
+boss 1
+coords -250 333
+at 1222
+
+# Rinforzi
+
+group	2 2
+at	1192
+
+
+spawn skeleton
+coords 250 255
+at 1222
+
+spawn skeleton
+map 1
+coords 220 330
+at 1222
+
+
+spawn skeleton
+map   2
+coords 250 255
+at 1222
+
+spawn skeleton
+map 3
+coords 220 330
+at 1222
+
+spawn skeleton
+coords 250 255
+at 1222
+
+spawn skeleton
+map 1
+coords 220 330
+at 1222
+
+
+spawn skeleton
+map   2
+coords 250 255
+at 1222
+
+spawn skeleton
+map 3
+coords 220 330
+at 1222
+
+spawn skeleton
+coords 250 255
+at 1222
+
+spawn skeleton
+map 1
+coords 220 330
+at 1222
+
+
+spawn skeleton
+map   2
+coords 250 255
+at 1192
+
+spawn skeleton
+map 3
+coords 220 330
+at 1192
+
+

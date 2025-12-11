@@ -1,0 +1,106 @@
+#Battle 18 vs Dark Huld#
+
+
+music		data/music/GA2Guld.bor
+background	data/bgs/live11/normal.gif  
+panel		data/bgs/live11/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+
+
+
+
+spawn   DarkGuld
+alias Dark-Guld
+health  400
+boss    1
+coords	-200 150
+at 0
+
+
+
+# Rinforzi
+
+group	2 2
+at	0
+
+
+spawn       Orc
+map          1
+coords	-229 200
+at	0
+
+spawn	Clawman
+Alias   Claw-man
+map     2
+coords	-229 200
+at	0
+
+
+spawn	Wizard
+map     3
+coords	-229 200
+at	0
+
+spawn      head
+alias     headless
+coords	-229 240
+at	0
+
+spawn	Dogbeast
+map     3
+health  100
+coords	-229 200
+at	0
+
+spawn       Orc
+coords	-229 200
+at	0
+
+spawn	Clawman
+Alias   Claw-man
+coords	-229 200
+at	0
+
+
+spawn	Wizard
+map     1
+coords	-229 200
+at	0
+
+spawn       Orc
+map          3
+coords	-229 200
+at	0
+
+spawn	Clawman
+Alias   Claw-man
+map     3
+coords	-229 200
+at	0
+
+
+spawn	Wizard
+map     2
+coords	-229 200
+at	0
+
+
+
+
+
+
+
+
+
+

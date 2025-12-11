@@ -1,0 +1,426 @@
+name	   Sarah
+health	   120
+speed   10
+type	   player
+shadow	   0
+mp         200
+falldie 1
+smartbomb 180 0 20 6
+nodieblink  2
+noquake    1
+makeinv    5
+jumpheight  3.44
+running 19	3.44	2	1	1
+dust    dust
+playshotno sp
+atchain    1 1 2 3 0 
+weapons    Sarah1 Sarah2 Sarah3
+icon	   data/chars/Sarah/icon.gif
+iconw	   data/chars/Sarah/icon.gif
+icondie    data/chars/Sarah/icond.gif
+iconpain    data/chars/Sarah/icond.gif
+com            b b a   freespecial
+com            d f a  freespecial2
+com            d d s   freespecial3
+gfxshadow 1
+
+
+
+
+#-------Select screen!
+
+anim waiting
+	sound   data/sounds/beep2.wav
+	 loop       0
+	 delay      1
+	 offset     100 250
+         frame      data/chars/Sarah/sel01.gif
+
+anim select
+	 loop       0
+	 delay      33
+	 offset     100 250
+         sound  data/sounds/beep2.wav
+	 delay      5
+         frame      data/chars/Sarah/sel01.gif
+	 delay      5
+         frame      data/chars/Sarah/sel02.gif
+	 delay      33
+         frame      data/chars/Sarah/sel03.gif
+	 delay      33
+         
+
+
+#-------Moves
+
+anim idle
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Sarah/idle.gif
+	
+
+anim walk
+	loop	1
+	delay	14
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Sarah/wk01.gif
+	frame	data/chars/Sarah/wk02.gif
+	frame	data/chars/Sarah/wk03.gif
+	frame	data/chars/Sarah/wk04.gif
+
+
+
+
+anim run
+
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Sarah/run1.gif
+	frame	data/chars/Sarah/run2.gif
+	frame	data/chars/Sarah/run3.gif
+
+
+
+
+anim RUNATTACK
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   3
+	offset	92 172
+	bbox	73 119 42 58
+        move   5
+	frame	data/chars/Sarah/spalla.gif
+        move   6
+	offset	92 172
+	attack  90 131 38 32 5 1 1 0 18
+	frame	data/chars/Sarah/spalla.gif
+        move   7
+	offset	92 172
+	frame	data/chars/Sarah/spalla.gif
+        move   8
+	offset	92 172
+	frame	data/chars/Sarah/spalla.gif
+        move   8
+	frame	data/chars/Sarah/spalla.gif
+        move   8
+	frame	data/chars/Sarah/spalla.gif
+        move   7
+	frame	data/chars/Sarah/spalla.gif
+        move   6
+	frame	data/chars/Sarah/spalla.gif
+        move   5
+	frame	data/chars/Sarah/spalla.gif
+        move   4
+	frame	data/chars/Sarah/spalla.gif
+        move   4
+	offset	92 172
+	frame	data/chars/Sarah/spalla.gif
+        move   3
+	offset	92 172
+	frame	data/chars/Sarah/spalla.gif
+        delay  5
+	offset	92 172
+	frame	data/chars/Sarah/spalla.gif
+	offset	92 172
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Sarah/spalla.gif
+
+anim get
+	loop	0
+        offset	82 172
+	delay  13
+	frame	data/chars/Sarah/rise.gif
+
+
+anim attack1 
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	5
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Sarah/a101.gif
+	frame	data/chars/Sarah/a102.gif
+	frame	data/chars/Sarah/a102.gif
+	frame	data/chars/Sarah/a103.gif
+	attack  110 120 26 31 6 0 0 0 12
+	frame	data/chars/Sarah/a104.gif
+	attack  0 0 0 0 0 0 0 0 0 
+
+anim attack2
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	frame	data/chars/Sarah/a201.gif
+	bbox	73 119 42 58
+	frame	data/chars/Sarah/a202.gif
+	attack  70 137 57 16 7 0 0 0 15
+	delay   10
+	frame	data/chars/Sarah/a203.gif
+	attack  0 0 0 0 0 0 0 0 0 0  
+	
+
+
+anim attack3
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	73 119 42 58
+	hitflash Flash2
+	offset	80 172
+	frame	data/chars/Sarah/a301.gif
+	frame	data/chars/Sarah/a401.gif
+	frame	data/chars/Sarah/a402.gif
+	attack  97 129 38 25 16 1 1 0 18
+	offset	79 172
+	frame	data/chars/Sarah/a403.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	offset	80 172
+	frame	data/chars/Sarah/a404.gif
+	offset	81 172
+	frame	data/chars/Sarah/a404.gif
+
+
+anim special
+energycost 199 1 0
+	loop	0
+	offset	92 172
+	sound   data/sounds/sarah4.wav
+	delay   10
+	frame	data/chars/Sarah/mg01.gif
+	frame	data/chars/Sarah/mg02.gif
+	frame	data/chars/Sarah/mg03.gif
+	frame	data/chars/Sarah/mg04.gif
+	frame	data/chars/Sarah/mg05.gif
+	frame	data/chars/Sarah/mg06.gif
+	frame	data/chars/Sarah/mg07.gif
+	frame	data/chars/Sarah/mg08.gif
+	frame	data/chars/Sarah/mg09.gif
+	frame	data/chars/Sarah/mg10.gif
+	frame	data/chars/Sarah/mg11.gif
+	frame	data/chars/Sarah/mg12.gif
+	frame	data/chars/Sarah/mg09.gif
+	frame	data/chars/Sarah/mg10.gif
+	frame	data/chars/Sarah/mg11.gif
+	frame	data/chars/Sarah/mg12.gif
+	frame	data/chars/Sarah/mg09.gif
+	frame	data/chars/Sarah/mg10.gif
+	frame	data/chars/Sarah/mg11.gif
+	frame	data/chars/Sarah/mg12.gif
+	frame	data/chars/Sarah/mg08.gif
+	frame	data/chars/Sarah/mg07.gif
+	frame	data/chars/Sarah/mg07.gif
+	frame	data/chars/Sarah/mg13.gif
+	frame	data/chars/Sarah/mg14.gif
+	frame	data/chars/Sarah/mg15.gif
+	frame	data/chars/Sarah/mg16.gif
+	frame	data/chars/Sarah/mg17.gif
+	frame	data/chars/Sarah/mg18.gif
+	frame	data/chars/Sarah/mg19.gif
+	frame	data/chars/Sarah/mg20.gif
+	frame	data/chars/Sarah/mg21.gif
+	frame	data/chars/Sarah/mg22.gif
+	frame	data/chars/Sarah/mg22.gif
+	frame	data/chars/Sarah/mg23.gif
+
+	
+
+anim freespecial
+              sound   data/sounds/sarah1.wav
+energycost 7 2 0
+	loop	0
+	delay	11
+	offset	92 172
+	bbox	73 119 42 58
+	delay   13
+	burn  81 88 68 89 4 0 1 0 20
+jumpframe   data/chars/Sarah/fr01.gif   2 2 0
+	offset	92 172
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Sarah/fr02.gif
+	hitflash Flash3
+	hitfx   data/sounds/kni1.wav
+        delay 7
+	burn  81 88 68 89 4 0 1 0 20
+	frame	data/chars/Sarah/fr02.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Sarah/fr03.gif
+	burn  81 88 68 89 17 1 1 0 18
+	frame	data/chars/Sarah/fr03.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+delay 13
+	frame	data/chars/Sarah/fr04.gif
+
+
+
+anim freespecial2
+energycost 5 2 0
+	hitfx   data/sounds/kni2.wav
+                   loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay   9
+	sound   data/sounds/sarah3.wav
+	frame	data/chars/Sarah/mgc01.gif
+	frame	data/chars/Sarah/mgc02.gif
+	frame	data/chars/Sarah/mgc03.gif
+	burn  111 130 76 31 22 1 1 0 18
+	frame	data/chars/Sarah/mgc04.gif
+	frame	data/chars/Sarah/mgc05.gif
+	frame	data/chars/Sarah/mgc06.gif
+	frame	data/chars/Sarah/mgc07.gif
+	frame	data/chars/Sarah/mgc08.gif
+	frame	data/chars/Sarah/mgc09.gif
+	frame	data/chars/Sarah/mgc10.gif
+	frame	data/chars/Sarah/mgc07.gif
+	frame	data/chars/Sarah/mgc08.gif
+	frame	data/chars/Sarah/mgc09.gif
+	frame	data/chars/Sarah/mgc10.gif
+	burn   0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Sarah/mgc06.gif
+	frame	data/chars/Sarah/mgc05.gif
+	frame	data/chars/Sarah/mgc04.gif
+	frame	data/chars/Sarah/mgc03.gif
+	frame	data/chars/Sarah/mgc02.gif
+	frame	data/chars/Sarah/mgc01.gif
+
+
+
+	
+
+
+anim freespecial3
+energycost 11 1 0
+	hitfx   data/sounds/GAfire.wav
+	sound   data/sounds/sarah5.wav
+	loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay   9
+	frame	data/chars/Sarah/mgb01.gif
+	frame	data/chars/Sarah/mgb02.gif
+	frame	data/chars/Sarah/mgb03.gif
+	frame	data/chars/Sarah/mgb04.gif
+	frame	data/chars/Sarah/mgb01.gif
+	frame	data/chars/Sarah/mgb02.gif
+	frame	data/chars/Sarah/mgb03.gif
+	frame	data/chars/Sarah/mgb04.gif
+	frame	data/chars/Sarah/mgb05.gif
+	frame	data/chars/Sarah/mgb06.gif
+	frame	data/chars/Sarah/mgb07.gif
+	frame	data/chars/Sarah/mgb08.gif
+	frame	data/chars/Sarah/mgb09.gif
+	frame	data/chars/Sarah/mgb10.gif
+	frame	data/chars/Sarah/mgb11.gif
+	blast  51 58 102 110 23 1 0 0 18
+	frame	data/chars/Sarah/mgb12.gif
+	frame	data/chars/Sarah/mgb13.gif
+	frame	data/chars/Sarah/mgb12.gif
+	frame	data/chars/Sarah/mgb13.gif
+	frame	data/chars/Sarah/mgb12.gif
+	frame	data/chars/Sarah/mgb13.gif
+
+
+
+	
+
+
+
+
+anim jump
+	loop	0
+	delay	8
+	offset	92 172
+	frame	data/chars/Sarah/ju1.gif
+	frame	data/chars/Sarah/ju1.gif
+	frame	data/chars/Sarah/ju1.gif
+	bbox	73 119 42 58
+
+
+
+
+
+
+anim jumpattack
+	sound   data/sounds/punch.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Sarah/ak1.gif
+	frame	data/chars/Sarah/ak1.gif
+	delay   10
+	attack  107 110 25 54 7 1 0 0 25	
+        frame	data/chars/Sarah/ak2.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+anim jumpattack2
+	sound   data/sounds/punch.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Sarah/ak1.gif
+	frame	data/chars/Sarah/ak1.gif
+	delay   10
+	attack  92 77 36 95 7 1 0 0 25	
+        frame	data/chars/Sarah/ak2.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+
+anim pain
+	loop	0
+	delay   5
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Sarah/pain.gif
+	offset	87 172
+	frame	data/chars/Sarah/pain2.gif
+	offset	92 172
+	delay   30
+	frame	data/chars/Sarah/pain.gif
+
+
+anim fall
+	loop	0
+	offset	92 172
+	delay  20
+
+	frame	data/chars/Sarah/fall1.gif
+	delay   33
+	frame	data/chars/Sarah/fall2.gif
+
+
+
+
+anim rise
+	loop	0
+	offset	92 172
+	delay   20
+	frame	data/chars/Sarah/fall2.gif
+	delay	12
+	frame	data/chars/Sarah/rise.gif
+
+
+anim death
+	sound   data/sounds/sarah2.wav
+	loop	0
+	offset	92 172
+	bbox	73 119 42 58
+	delay	34
+	frame	data/chars/Sarah/rise.gif
+	frame	data/chars/Sarah/fall2.gif
+
+
+
+
+
+

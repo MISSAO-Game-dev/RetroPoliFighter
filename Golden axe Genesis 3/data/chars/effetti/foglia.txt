@@ -1,0 +1,56 @@
+name	foglia
+type    none
+health  1
+shadow	0
+
+
+
+
+anim idle
+	loop	1
+	delay	12
+	offset	180 200
+        move    0
+	frame	data/chars/effetti/foglia1.gif
+	frame	data/chars/effetti/foglia2.gif
+        frame	data/chars/effetti/foglia3.gif
+	frame	data/chars/effetti/foglia4.gif
+	frame	data/chars/effetti/foglia5.gif
+	frame	data/chars/effetti/foglia6.gif
+	frame	data/chars/effetti/foglia7.gif
+	frame	data/chars/effetti/foglia8.gif
+	frame	data/chars/effetti/foglia9.gif
+	frame	data/chars/effetti/foglia10.gif
+	frame	data/chars/effetti/foglia11.gif
+	frame	data/chars/effetti/foglia12.gif
+        frame	data/chars/effetti/foglia13.gif
+	frame	data/chars/effetti/foglia14.gif
+	frame	data/chars/effetti/foglia15.gif
+	frame	data/chars/effetti/foglia16.gif
+	frame	data/chars/effetti/foglia17.gif
+	frame	data/chars/effetti/foglia18.gif
+	frame	data/chars/effetti/foglia19.gif
+	frame	data/chars/effetti/foglia20.gif
+	frame	data/chars/effetti/foglia21.gif
+	frame	data/chars/effetti/foglia22.gif
+        frame	data/chars/effetti/foglia23.gif
+	frame	data/chars/effetti/foglia24.gif
+	frame	data/chars/effetti/foglia25.gif
+	frame	data/chars/effetti/foglia26.gif
+	frame	data/chars/effetti/foglia27.gif
+	frame	data/chars/effetti/foglia28.gif
+	frame	data/chars/effetti/foglia29.gif
+	frame	data/chars/effetti/foglia30.gif
+	frame	data/chars/effetti/foglia31.gif
+	frame	data/chars/effetti/foglia32.gif
+        frame	data/chars/effetti/foglia33.gif
+	frame	data/chars/effetti/foglia34.gif
+	frame	data/chars/effetti/foglia35.gif
+	frame	data/chars/effetti/foglia36.gif
+	frame	data/chars/effetti/foglia37.gif
+	frame	data/chars/effetti/foglia38.gif
+	frame	data/chars/effetti/foglia39.gif
+	frame	data/chars/effetti/foglia40.gif
+
+
+

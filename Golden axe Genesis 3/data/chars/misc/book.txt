@@ -1,0 +1,15 @@
+name	book
+health	0
+Mp	100
+type	item
+nolife  1
+shadow	0
+
+
+anim idle
+	loop	1
+	delay	30
+	offset	85 172
+	bbox	80 161 28 21
+	frame	data/chars/misc/book.gif
+

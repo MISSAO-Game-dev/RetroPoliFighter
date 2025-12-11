@@ -1,0 +1,21 @@
+name	sfog
+type	none
+shadow	0
+alpha   4
+speed   10
+setlayer 900
+
+
+
+
+anim idle
+	 loop      1
+	 delay     11
+	 offset    0 276
+	 frame     data/chars/effetti/sfog01.gif
+	 frame     data/chars/effetti/sfog02.gif
+	 frame     data/chars/effetti/sfog03.gif
+	 frame     data/chars/effetti/sfog04.gif
+
+
+

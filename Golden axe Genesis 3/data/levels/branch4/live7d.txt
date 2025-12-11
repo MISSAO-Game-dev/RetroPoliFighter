@@ -1,0 +1,208 @@
+#Citta'Sommersa#
+#Quarto Branch#
+
+bossmusic	data/music/boss.bor
+music		data/music/turtle.bor
+background	data/bgs/live7d/back.gif  
+panel    	data/bgs/live7d/normal.gif  
+water		data/bgs/live7d/back2.gif   1
+frontpanel    	data/bgs/live7d/front.gif  
+
+
+
+
+order	a
+
+
+spawn1  64 60
+spawn2  64 80
+spawn3  64 80
+spawn4  64 60
+
+
+
+spawn   Spear
+alias Spear-Man
+health 90
+map 2
+coords	600 180
+at 150
+
+spawn   Spear
+alias Spear-Man
+health 60
+map 1 
+coords	600 180
+at 150
+
+
+wait
+at 160
+
+
+spawn   Hening
+alias Heninger
+health 50
+coords -111 175
+at 180
+
+
+
+spawn   Moan
+alias Long-Moan
+map    3
+coords 520 180 
+at 180
+
+
+
+wait
+at 200
+
+
+spawn   Hening
+alias Heninger
+coords	520 200
+health  52
+at 350
+
+spawn amaz2
+alias Storchinaya
+item   Knife2
+health 60
+coords	-200 240
+health  60
+at 350
+
+spawn   Poncho
+alias Pancho
+coords	508 185
+health  66
+at 370
+
+wait
+at 440
+
+spawn amaz
+alias Storchinaya
+health 90
+map    2
+coords 500 275
+at 770
+
+
+spawn   lizard
+coords 500 175
+at 780
+
+spawn Moan 
+alias Long-Moan
+map   3
+coords	-208 185
+health  66
+at 780
+
+
+
+wait
+at 800
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 180
+at 864
+
+spawn   Poncho
+alias Pancho
+map    3
+coords 520 180 
+at 864
+
+spawn   Hening
+alias Heninger
+map    2
+coords	520 200
+health  72
+at 864
+
+
+wait
+at 901
+
+
+
+spawn	Head
+alias   Headless
+map     2
+health  350
+aggression 33
+coords	500 170
+at	970
+
+
+
+spawn	knight
+aggression 33
+health   300
+coords	520 180
+at	990
+
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 20
+coords -200 240
+at 990
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 20
+coords 700 210
+at 990
+
+spawn ThiefG
+alias Green-Thief
+item Meat
+health 10
+coords -220 180
+at 990
+
+wait
+at 1100
+
+
+
+spawn   vanity
+coords	-326 188
+health  66
+at 1400
+
+wait
+at 1440
+
+
+
+spawn   lizard
+coords	-280 188
+health  66
+at 1410
+
+wait
+at 1425
+
+spawn   Armor
+alias  Bitter-Knight
+map  3
+coords	566 188
+health  300
+at 1475
+
+wait
+at 1485
+
+
+

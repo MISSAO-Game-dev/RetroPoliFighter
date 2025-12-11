@@ -1,0 +1,443 @@
+name	   Tyris&
+health	   80
+speed     12
+type	   player
+shadow	   0
+mp         250
+falldie 1
+smartbomb 280 0 20 6
+nodieblink  2
+noquake    1
+makeinv    5
+jumpheight  3.44
+running 19	3.44	2	1	1
+dust    dust
+playshotno sp
+atchain    1 1 2 3 0 
+weapons    Tyrisa1 Tyrisa2 Tyrisa3
+icon	   data/chars/Tyrisa/icon.gif
+iconw	   data/chars/Tyrisa/icon.gif
+icondie    data/chars/Tyrisa/icond.gif
+iconpain    data/chars/Tyrisa/icond.gif
+com            d d a   freespecial
+com            d f s   freespecial2
+com            d d s   freespecial3
+gfxshadow 1
+
+
+
+
+#-------Select screen!
+
+anim waiting
+	sound   data/sounds/beep2.wav
+	 loop       0
+	 delay      1
+	 offset     100 250
+         frame      data/chars/Tyrisa/sel01.gif
+
+anim select
+	 loop       0
+	 delay      33
+	 offset     100 250
+         sound  data/sounds/beep2.wav
+	 delay      5
+         frame      data/chars/Tyrisa/sel01.gif
+	 delay      5
+         frame      data/chars/Tyrisa/sel02.gif
+	 delay      33
+         frame      data/chars/Tyrisa/sel03.gif
+	 delay      33
+         
+
+
+#-------Moves
+
+anim idle
+	loop	1
+	delay	17
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Tyrisa/idle.gif
+	
+
+anim walk
+	loop	1
+	delay	16
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Tyrisa/wk01.gif
+	frame	data/chars/Tyrisa/wk02.gif
+	frame	data/chars/Tyrisa/wk03.gif
+	frame	data/chars/Tyrisa/wk04.gif
+
+
+
+
+anim run
+
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Tyrisa/run1.gif
+	frame	data/chars/Tyrisa/run2.gif
+	frame	data/chars/Tyrisa/run3.gif
+	frame	data/chars/Tyrisa/run4.gif
+
+
+
+anim RUNATTACK
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   3
+	offset	92 172
+	bbox	73 119 42 58
+        move   5
+	jumpframe	data/chars/Tyrisa/spalla.gif 1 0 0
+        move   6
+
+	attack  87 147 38 27 5 1 1 0 18
+	frame	data/chars/Tyrisa/spalla.gif
+        move   7
+
+	frame	data/chars/Tyrisa/spalla.gif
+        move   8
+
+	frame	data/chars/Tyrisa/spalla.gif
+        move   8
+	frame	data/chars/Tyrisa/spalla.gif
+        move   8
+	frame	data/chars/Tyrisa/spalla.gif
+        move   7
+	frame	data/chars/Tyrisa/spalla.gif
+        move   6
+	frame	data/chars/Tyrisa/spalla.gif
+        move   5
+	frame	data/chars/Tyrisa/spalla.gif
+        move   4
+	frame	data/chars/Tyrisa/spalla.gif
+        move   4
+
+	frame	data/chars/Tyrisa/spalla.gif
+        move   3
+
+	frame	data/chars/Tyrisa/spalla.gif
+        delay  5
+
+	frame	data/chars/Tyrisa/spalla.gif
+
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Tyrisa/spalla.gif
+
+anim get
+	loop	0
+	offset	92 172
+	delay  13
+	frame	data/chars/Tyrisa/rise.gif
+
+
+anim attack1 
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	7
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Tyrisa/a101.gif
+	attack  97 112 39 34 3 0 0 0 12
+	frame	data/chars/Tyrisa/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 
+	frame	data/chars/Tyrisa/a102.gif
+	frame	data/chars/Tyrisa/a103.gif
+
+anim attack2
+
+	loop	0
+	delay	5
+	offset	92 172
+	frame	data/chars/Tyrisa/a201.gif
+	bbox	73 119 42 58 
+	frame	data/chars/Tyrisa/a202.gif
+	attack  97 112 39 34 3 0 0 0 15
+	delay   10
+	frame	data/chars/Tyrisa/a301.gif
+	attack  0 0 0 0 0 0 0 0 0 0  
+	
+
+
+anim attack3
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	74 124 41 54
+	hitflash Flash2
+	attack  94 135 31 16 7 0 0 0 15
+	delay   10
+	attack  0 0 0 0 0 0 0 0 0 0 
+	frame	data/chars/Tyrisa/a401.gif
+	attack  94 135 31 16 10 1 1 0 18
+	frame	data/chars/Tyrisa/a402.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Tyrisa/a402.gif
+	frame	data/chars/Tyrisa/a401.gif
+
+
+anim special
+energycost 249 1 0
+	loop	0
+	offset	92 172
+	sound   data/sounds/tymana.wav
+	delay   10
+	frame	data/chars/Tyrisa/mg01.gif
+	frame	data/chars/Tyrisa/mg02.gif
+	frame	data/chars/Tyrisa/mg03.gif
+	frame	data/chars/Tyrisa/mg04.gif
+	frame	data/chars/Tyrisa/mg05.gif
+	frame	data/chars/Tyrisa/mg06.gif
+	frame	data/chars/Tyrisa/mg05.gif
+	frame	data/chars/Tyrisa/mg06.gif
+	frame	data/chars/Tyrisa/mg05.gif
+	frame	data/chars/Tyrisa/mg06.gif
+	frame	data/chars/Tyrisa/mg05.gif
+delay 6
+	frame	data/chars/Tyrisa/mg06.gif
+	frame	data/chars/Tyrisa/mg07.gif
+	frame	data/chars/Tyrisa/mg08.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg09.gif
+	frame	data/chars/Tyrisa/mg10.gif
+	frame	data/chars/Tyrisa/mg11.gif
+	frame	data/chars/Tyrisa/mg08.gif
+	frame	data/chars/Tyrisa/mg07.gif
+	frame	data/chars/Tyrisa/mg02.gif
+	
+
+anim freespecial
+              sound   data/sounds/tySp.wav
+energycost 5 2 0
+	loop	0
+	delay	11
+	offset	92 172
+	bbox	73 119 42 58
+	delay   13
+	burn  96 97 43 48 2 0 1 0 20
+jumpframe   data/chars/Tyrisa/fr01.gif   2 0 0
+
+	burn  0 0 0 0 0 0 0 0 0 0
+                  offset	80 172
+	frame	data/chars/Tyrisa/fr02.gif
+	hitflash Flash3
+	hitfx   data/sounds/kni1.wav
+                  delay 7
+	burn  96 97 43 48 2 0 1 0 20
+	frame	data/chars/Tyrisa/fr02.gif
+	burn  0 0 0 0 0 0 0 0 0 0
+                  seta    1
+	frame	data/chars/Tyrisa/fr03.gif
+	burn  96 97 43 48 12 1 1 0 18
+	frame	data/chars/Tyrisa/fr03.gif 
+	burn  0 0 0 0 0 0 0 0 0 0 0
+delay 13
+	frame	data/chars/Tyrisa/fr04.gif
+
+
+
+anim freespecial2
+energycost 11 1 0
+	hitfx   data/sounds/GAfire.wav
+                   loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay   9
+	sound   data/sounds/tymag1.wav
+	frame	data/chars/Tyrisa/mgc01.gif
+	frame	data/chars/Tyrisa/mgc02.gif
+	frame	data/chars/Tyrisa/mgc03.gif
+	attack 42 127 141 29 18 1 
+	frame	data/chars/Tyrisa/mgc04.gif
+	frame	data/chars/Tyrisa/mgc05.gif
+	frame	data/chars/Tyrisa/mgc06.gif
+	frame	data/chars/Tyrisa/mgc07.gif
+	frame	data/chars/Tyrisa/mgc08.gif
+	delay	9
+	offset	36 172
+	frame	data/chars/Tyrisa/mgc09.gif
+	frame	data/chars/Tyrisa/mgc10.gif
+	frame	data/chars/Tyrisa/mgc11.gif
+	frame	data/chars/Tyrisa/mgc12.gif
+	frame	data/chars/Tyrisa/mgc13.gif
+	frame	data/chars/Tyrisa/mgc14.gif
+	frame	data/chars/Tyrisa/mgc15.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+
+
+
+	
+
+
+anim freespecial3
+energycost 9 1 0
+	hitfx   data/sounds/GAfire.wav
+	sound   data/sounds/tymag2.wav
+	loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay   13
+	jumpframe	data/chars/Tyrisa/mgb01.gif 2 1 0
+	frame	data/chars/Tyrisa/mgb02.gif
+	frame	data/chars/Tyrisa/mgb03.gif
+	blast  93 150 57 40 15 1 
+	delay   9
+	frame	data/chars/Tyrisa/mgb04.gif
+	frame	data/chars/Tyrisa/mgb05.gif
+	frame	data/chars/Tyrisa/mgb06.gif
+	frame	data/chars/Tyrisa/mgb04.gif
+	frame	data/chars/Tyrisa/mgb05.gif
+	frame	data/chars/Tyrisa/mgb06.gif
+	frame	data/chars/Tyrisa/mgb05.gif
+	frame	data/chars/Tyrisa/mgb04.gif
+	delay   13
+	frame	data/chars/Tyrisa/mgb02.gif
+	frame	data/chars/Tyrisa/mgb01.gif
+
+	
+
+
+
+
+anim jump
+	loop	0
+	delay	8
+	offset	92 172
+	frame	data/chars/Tyrisa/ju1.gif
+	frame	data/chars/Tyrisa/ju1.gif
+	frame	data/chars/Tyrisa/ju1.gif
+	bbox	73 119 42 58
+
+
+
+
+
+
+anim jumpattack
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Tyrisa/ak1.gif
+	delay   10
+	attack  92 77 36 95 7 1 0 0 25
+	frame	data/chars/Tyrisa/ak2.gif	
+                  frame	data/chars/Tyrisa/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+anim jumpattack2
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Tyrisa/ak1.gif
+	delay   10
+	attack  97 108 34 64 7 1 0 0 25
+	frame	data/chars/Tyrisa/ak2.gif	
+                  frame	data/chars/Tyrisa/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+
+
+anim pain
+	loop	0
+	delay   5
+	offset	92 172
+	bbox	73 119 42 58
+	frame	data/chars/Tyrisa/pain.gif
+	frame	data/chars/Tyrisa/pain2.gif
+	delay   30
+	frame	data/chars/Tyrisa/pain.gif
+
+
+anim fall
+	loop	0
+	offset	92 172
+	delay  20
+
+	frame	data/chars/Tyrisa/fall1.gif
+	delay   33
+	frame	data/chars/Tyrisa/fall2.gif
+
+
+
+
+anim rise
+	loop	0
+	offset	92 172
+	delay   20
+	frame	data/chars/Tyrisa/fall2.gif
+	delay	12
+	frame	data/chars/Tyrisa/rise.gif
+
+
+anim death
+	sound   data/sounds/GAtydie.wav
+	loop	0
+	offset	92 172
+	bbox	73 119 42 58
+	delay	34
+	frame	data/chars/Tyrisa/rise.gif
+	frame	data/chars/Tyrisa/fall2.gif
+
+
+
+
+
+

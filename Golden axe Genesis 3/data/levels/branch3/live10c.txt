@@ -1,0 +1,281 @@
+#Castello Dark Genesis#
+#Quarto Branch#
+
+bossmusic	data/music/boss.bor
+music		data/music/GATD_4.bor
+background	data/bgs/live10c/back.gif  
+panel		data/bgs/live10c/normal.gif  
+frontpanel	data/bgs/live10c/front.gif 
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+
+spawn   luce
+coords	400 250
+at 0
+
+spawn   luce
+coords	900 250
+at 0
+
+spawn   luce
+coords	1400 250
+at 0
+
+spawn   luce
+coords	1900 250
+at 0
+
+spawn   luce
+coords	2400 250
+at 0
+
+
+
+
+spawn   Spear
+alias Spear-Man
+map 1
+coords	-210 170
+health  80
+at 10
+
+
+spawn   vanity
+health 100
+coords	810 170
+health  100
+at 10
+
+
+wait
+at 22
+
+
+
+spawn   Hening
+alias Heninger
+map     2
+health 50
+coords -33 175
+at 66
+
+
+spawn   lizard
+coords	666 175
+health  100
+at 70
+
+spawn orc
+map  3
+health 100
+coords 520 180 
+at 70
+
+
+
+wait
+at 80
+
+
+spawn   Spear
+alias Spear-Man
+map 3
+coords	520 200
+health  52
+at 90
+
+spawn   Spear
+alias Spear-Man
+map 3
+coords	520 240
+health  50
+at 90
+
+wait
+at 120
+
+spawn wizard
+health 100
+coords 500 240
+at 780
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 175
+at 770
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords -200 175
+at 770
+
+wait
+at 800
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 130 80
+at 864
+
+
+wait
+at 901
+
+
+
+spawn	Poncho
+alias Pancho
+map    3
+health 100
+aggression 33
+coords	500 160
+at	970
+
+
+
+spawn   lizard
+aggression 33
+coords	520 180
+at	990
+
+spawn amaz
+map 3
+alias Storchinaya
+health 60
+coords 520 130 80
+at 990
+
+wait
+at 1110
+
+
+spawn orc
+health 100
+aggression 11
+coords	-220 160
+at	1200
+
+
+spawn orc
+map  3
+health 100
+aggression 33
+coords	-110 180
+at	1200
+
+spawn amaz
+map 1
+alias Storchinaya
+health 60
+coords 620 180 
+at 1200
+
+
+spawn	Spear
+health 100 
+aggression 33
+alias Spear-Man
+coords	520 180
+at	1200
+
+
+
+
+wait
+at 1300
+
+spawn	clawman
+alias Claw-Man
+map    3
+health 100
+aggression 11
+coords	-220 160
+at	1450
+
+spawn	Poncho
+alias Pancho
+map    3
+health 100
+aggression 33
+coords	500 160
+at	1450
+
+spawn   Hening
+alias Heninger
+map     1
+health 100
+coords -330 175
+at 1450
+
+wait
+at 1500
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 175
+at 1555
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords -200 175
+at 1555
+
+wait
+at 1700
+
+
+spawn   Moan
+alias Long-Moan
+map     1
+health 50
+coords -33 175
+at 1935
+
+
+
+
+
+spawn   lizard
+coords 520 130 
+at 1966
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,386 @@
+name	   Alex
+health	   170
+speed   8
+type	   player
+shadow	   0
+mp         150
+falldie 1
+smartbomb 180 0 20 6
+nodieblink  2
+noquake    1
+makeinv    5
+jumpheight  3.44
+running 19	3.44	2	1	1
+dust    dust
+playshotno sp
+atchain    1 1 2 3 0 
+weapons    alex1 alex2 alex3
+icon	   data/chars/alex/icon.gif
+iconw	   data/chars/alex/icon.gif
+icondie    data/chars/alex/icond.gif
+iconpain    data/chars/alex/icond.gif
+com            d f a   freespecial
+com            d d s   freespecial2
+com            b b a   freespecial3
+gfxshadow 1
+
+
+#-------Select screen!
+
+anim waiting
+	sound   data/sounds/beep2.wav
+	 loop       0
+	 delay      1
+	 offset     100 250
+         frame      data/chars/alex/sel01.gif
+
+anim select
+	 loop       0
+	 delay      33
+	 offset     100 250
+         sound  data/sounds/beep2.wav
+	 delay      5
+         frame      data/chars/alex/sel01.gif
+	 delay      5
+         frame      data/chars/alex/sel02.gif
+	 delay      33
+         frame      data/chars/alex/sel03.gif
+	 delay      33
+         
+
+
+#-------Moves
+
+anim idle
+	loop	1
+	delay	17
+	offset	92 172
+	bbox	78 119 35 58
+	frame	data/chars/alex/idle.gif
+	
+
+anim walk
+	loop	1
+	delay	16
+	offset	92 172
+	bbox	78 119 35 58
+	frame	data/chars/alex/wk01.gif
+	frame	data/chars/alex/wk02.gif
+	frame	data/chars/alex/wk03.gif
+	frame	data/chars/alex/wk04.gif
+
+
+
+
+anim run
+
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	78 119 35 58
+	frame	data/chars/alex/run1.gif
+	frame	data/chars/alex/run2.gif
+	frame	data/chars/alex/run3.gif
+	frame	data/chars/alex/run4.gif
+
+
+
+anim RUNATTACK
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   3
+	offset	92 172
+	bbox	78 119 35 58
+        move   5
+	frame	data/chars/alex/spalla.gif
+        move   6
+	offset	92 172
+	attack  119 128 14 28 5 1 1 0 18
+	frame	data/chars/alex/spalla.gif
+        move   7
+	offset	92 172
+	frame	data/chars/alex/spalla.gif
+        move   8
+	offset	92 172
+	frame	data/chars/alex/spalla.gif
+        move   8
+	frame	data/chars/alex/spalla.gif
+        move   8
+	frame	data/chars/alex/spalla.gif
+        move   7
+	frame	data/chars/alex/spalla.gif
+        move   6
+	frame	data/chars/alex/spalla.gif
+        move   5
+	frame	data/chars/alex/spalla.gif
+        move   4
+	frame	data/chars/alex/spalla.gif
+        move   4
+	offset	92 172
+	frame	data/chars/alex/spalla.gif
+        move   3
+	offset	92 172
+	frame	data/chars/alex/spalla.gif
+        delay  5
+	offset	92 172
+	frame	data/chars/alex/spalla.gif
+	offset	92 172
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/alex/spalla.gif
+
+anim get
+	loop	0
+	offset	92 172
+	delay  13
+	frame	data/chars/alex/rise.gif
+	frame	data/chars/alex/rise2.gif
+
+anim attack1 
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	7
+	offset	92 172
+	bbox	78 119 35 58
+	frame	data/chars/alex/a101.gif
+	delay   8
+	attack  82 101 53 40 8 0 0 0 12
+	frame	data/chars/alex/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 
+	frame	data/chars/alex/a102.gif
+	frame	data/chars/alex/a103.gif
+
+anim attack2
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	9
+	offset	92 172
+	frame	data/chars/alex/a201.gif
+	bbox	78 119 35 58
+	hitfx   data/sounds/kni2.wav
+	frame	data/chars/alex/a202.gif
+	attack  141 126 40 21 7 0 0 0 15
+	delay   10
+	frame	data/chars/alex/a301.gif
+	attack  0 0 0 0 0 0 0 0 0 0  
+	
+
+
+anim attack3
+	loop	0
+	delay	9
+	offset	92 172
+	bbox	78 119 35 58
+	hitflash Flash2
+	offset	80 172
+	frame	data/chars/alex/a401.gif
+	attack  120 136 39 39 18 1 1 0 18
+	frame	data/chars/alex/a402.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/alex/a402.gif
+	frame	data/chars/alex/a401.gif
+
+
+anim special
+energycost 149 1 0
+	loop	0
+	offset	92 172
+	sound   data/sounds/alex5.wav
+	delay   10
+	frame	data/chars/alex/mg01.gif
+	frame	data/chars/alex/mg02.gif
+	frame	data/chars/alex/mg03.gif
+	frame	data/chars/alex/mg04.gif
+	frame	data/chars/alex/mg05.gif
+	frame	data/chars/alex/mg06.gif
+	frame	data/chars/alex/mg05.gif
+	frame	data/chars/alex/mg06.gif
+	frame	data/chars/alex/mg05.gif
+	frame	data/chars/alex/mg06.gif
+	frame	data/chars/alex/mg05.gif
+	frame	data/chars/alex/mg06.gif
+	delay   5
+        frame	data/chars/alex/mgsp01.gif
+        frame	data/chars/alex/mgsp02.gif
+        frame	data/chars/alex/mgsp03.gif
+        frame	data/chars/alex/mgsp04.gif
+        frame	data/chars/alex/mgsp05.gif
+        frame	data/chars/alex/mgsp06.gif
+        frame	data/chars/alex/mgsp02.gif
+        frame	data/chars/alex/mgsp04.gif
+        frame	data/chars/alex/mgsp03.gif
+        frame	data/chars/alex/mgsp06.gif
+        frame	data/chars/alex/mgsp01.gif
+        frame	data/chars/alex/mgsp05.gif
+        frame	data/chars/alex/mgsp02.gif
+        frame	data/chars/alex/mgsp03.gif
+        frame	data/chars/alex/mgsp04.gif
+        frame	data/chars/alex/mgsp05.gif
+        frame	data/chars/alex/mgsp06.gif
+        frame	data/chars/alex/mgsp01.gif
+        frame	data/chars/alex/mgsp04.gif
+        frame	data/chars/alex/mgsp02.gif
+        frame	data/chars/alex/mgsp03.gif
+        frame	data/chars/alex/mgsp06.gif
+        frame	data/chars/alex/mgsp01.gif
+        frame	data/chars/alex/mgsp05.gif
+        frame	data/chars/alex/mgsp01.gif
+        frame	data/chars/alex/mgsp02.gif
+        frame	data/chars/alex/mgsp03.gif
+        frame	data/chars/alex/mgsp04.gif
+        frame	data/chars/alex/mgsp05.gif
+        frame	data/chars/alex/mgsp06.gif
+	frame	data/chars/alex/mg14.gif
+
+
+anim freespecial
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+              sound   data/sounds/Alex2.wav
+energycost 4 2 0
+	loop	0
+	delay	11
+	offset	92 172
+	bbox	78 119 35 58
+	burn  111 111 22 46 2 0 1 0 20
+    jumpframe	data/chars/alex/a201.gif 1 2 0
+	burn 141 126 40 21 15 1 1 0 18
+	frame	data/chars/alex/a202.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+	hitflash Flash3
+	hitfx   data/sounds/kni1.wav
+	frame	data/chars/alex/a301.gif
+	burn 111 111 22 46 15 1 1 0 18
+	frame	data/chars/alex/ak1.gif
+	frame	data/chars/alex/ak2.gif
+	frame	data/chars/alex/ak3.gif
+
+
+anim freespecial2
+
+energycost 9 1 0
+                   loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay   10
+	sound   data/sounds/alex4.wav
+	hitfx    data/sounds/GAfire.wav
+        hitflash Flash2
+	frame	data/chars/alex/mg07.gif
+	frame	data/chars/alex/mg08.gif
+	attack  57 34 70 144 23 1 1 0 18
+	frame	data/chars/alex/mg09.gif
+	frame	data/chars/alex/mg10.gif
+	frame	data/chars/alex/mg10.gif
+	frame	data/chars/alex/mg11.gif
+	frame	data/chars/alex/mg12.gif
+	frame	data/chars/alex/mg13.gif
+	frame	data/chars/alex/mg14.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+
+	
+
+
+anim freespecial3
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+energycost 6 2 0
+	sound   data/sounds/Alex1.wav
+	loop	0
+        delay	10
+	offset	92 172
+	bbox	0 0 0 0
+	delay   9
+        move 10
+	frame	data/chars/alex/mgc01.gif
+	burn 67 121 43 56 50 1 1 0 18
+	frame	data/chars/alex/mgc02.gif
+	frame	data/chars/alex/mgc04.gif
+	frame	data/chars/alex/mgc07.gif
+	frame	data/chars/alex/mgc08.gif
+	frame	data/chars/alex/mgc09.gif
+	frame	data/chars/alex/mgc06.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+
+
+
+anim jump
+	loop	0
+	delay	8
+	offset	92 172
+	frame	data/chars/alex/ju1.gif
+	frame	data/chars/alex/ju1.gif
+	frame	data/chars/alex/ju1.gif
+	bbox	78 119 35 58
+
+
+
+
+
+anim jumpattack
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	78 119 35 58
+	frame	data/chars/alex/ak1.gif
+	delay   10
+	attack  96 105 42 74 10 1 0 0 25
+	frame	data/chars/alex/ak2.gif	
+                  frame	data/chars/alex/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+
+anim pain
+	loop	0
+	delay   5
+	offset	92 172
+	bbox	78 119 35 58
+	frame	data/chars/alex/pain.gif
+	offset	87 172
+	offset	92 172
+	delay   30
+	frame	data/chars/alex/pain.gif
+
+
+anim fall
+	loop	0
+	offset	92 172
+	delay  10
+	sound   data/sounds/pain1.wav
+	frame	data/chars/alex/fall1.gif
+	delay   20
+	frame	data/chars/alex/fall2.gif
+
+
+
+
+anim rise
+	loop	0
+	offset	92 172
+	delay   20
+	frame	data/chars/alex/fall2.gif
+	delay	12
+	frame	data/chars/alex/rise.gif
+	frame	data/chars/alex/rise2.gif
+
+anim death
+	sound   data/sounds/alex3.wav
+	loop	0
+	offset	92 172
+	bbox	78 119 35 58
+	delay	34
+	frame	data/chars/alex/rise2.gif
+	frame	data/chars/alex/rise.gif
+	frame	data/chars/alex/fall2.gif
+
+
+
+
+
+

@@ -1,0 +1,56 @@
+#The Duel: Blood in the Desert#
+
+
+music		data/music/GATD_2.bor
+background	data/bgs/TheDuel/Battle10/normal.gif  
+panel    	data/bgs/TheDuel/Battle10/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+
+
+spawn    Poncho
+Alias    Pancho
+Aggression 40
+health   300
+map          2
+coords	530 180
+at	0
+
+
+
+spawn   Spear
+Alias   Spear-Man
+Aggression 40
+map      1
+health   300
+coords	580 190
+at	0
+
+spawn    Dogbeast
+map      3
+health   300
+coords	470 200
+at	0
+
+
+
+
+
+
+
+
+
+

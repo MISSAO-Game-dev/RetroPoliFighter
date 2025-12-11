@@ -1,0 +1,209 @@
+#Montagne#
+
+bossmusic	data/music/boss.bor
+music		data/music/GA3Path.bor
+background	data/bgs/live10b/normal.gif  
+panel		data/bgs/live10b/normal.gif  
+frontpanel		data/bgs/live10b/front.gif 
+
+
+
+
+order	a
+
+
+
+
+wall    -624 244 85 215 1065 965 170 40
+ 
+wall    522 244 85 215 1065 965 170 40
+
+
+spawn   sfog
+coords	400 250
+at 0
+
+spawn   sfog
+coords	900 250
+at 0
+
+spawn   sfog
+coords	1400 250
+at 0
+
+spawn   sfog
+coords	1900 250
+at 0
+
+spawn   sfog
+coords	2400 250
+at 0
+
+spawn   sfog
+coords	900 250
+at 0
+
+spawn   sfog
+coords	1400 250
+at 0
+
+spawn   sfog
+coords	1900 250
+at 0
+
+spawn   Spear
+alias Spear-Man
+health 90
+map 2
+coords	600 180
+at 150
+
+spawn   Spear
+alias Spear-Man
+health 60
+map 1 
+coords	600 180
+at 150
+
+
+wait
+at 160
+
+
+
+spawn   lizard
+coords -111 175
+at 180
+
+
+
+spawn   Moan
+alias Long-Moan
+map    3
+coords 520 130 
+at 180
+
+
+
+wait
+at 200
+
+
+spawn   orc
+map     2
+coords	520 200
+health  52
+at 350
+
+spawn Hening2
+alias Heninger
+item  Sword
+coords	-200 240
+health  60
+at 350
+
+spawn  Orc
+map 1 
+coords	508 185
+health  66
+at 370
+
+wait
+at 440
+
+spawn amaz
+alias Storchinaya
+health 90
+map    2
+coords 500 235
+at 770
+
+spawn   Orc
+health  66
+coords 500 175
+at 780
+
+spawn Moan 
+alias Long-Moan
+map   3
+coords	508 180
+health  66
+at 780
+
+
+
+wait
+at 800
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 180
+at 864
+
+spawn   orc
+map    3
+coords 520 140 
+at 864
+
+spawn   Hening
+alias Heninger
+map    2
+coords	520 200
+health  72
+at 864
+
+
+wait
+at 870
+
+
+
+spawn woman
+map   2
+item   Book
+coords 400 220
+at 890
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 20
+coords 700 210
+at 1300
+
+spawn ThiefG
+alias Green-Thief
+item Meat
+health 10
+coords -220 180
+at 1300
+
+wait
+at 1300
+
+
+
+spawn   Saxon
+map     2
+coords	480 159
+health  400
+at 1882
+
+
+
+spawn   Saxon
+coords	-266 159
+health  300
+at 1882
+
+wait
+at 1886
+
+
+
+
+
+
+

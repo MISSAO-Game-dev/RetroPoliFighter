@@ -1,0 +1,58 @@
+#The Duel: Devil's Knights#
+
+
+music		data/music/GA2Castl.bor
+background	data/bgs/TheDuel/Battle12/normal.gif  
+panel    	data/bgs/TheDuel/Battle12/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+
+
+
+
+spawn    Armor
+Alias   Bitter-Knight
+Aggression 40
+health   200
+coords	530 180
+at	0
+
+
+
+spawn    Head
+alias    Headless
+map  3
+Aggression 40
+health   200
+coords	500 190
+at	0
+
+spawn    Knight
+Aggression 40
+map 2
+health   200
+coords	470 200
+at	0
+
+
+
+
+
+
+
+
+
+

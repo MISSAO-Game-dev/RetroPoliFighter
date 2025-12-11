@@ -1,0 +1,174 @@
+name	head
+health	440
+speed	3
+type	enemy
+
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+running 23	3.9	2.80	1	1
+icon	data/chars/head/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 55
+remap	data/chars/head/idle.gif   data/chars/head/alter1.gif
+remap	data/chars/head/idle.gif   data/chars/head/alter2.gif
+remap	data/chars/head/idle.gif   data/chars/head/alter3.gif
+flash Flash
+noatflash 1
+
+
+anim idle
+	loop	1
+	offset	82 172
+	bbox	75 100 48 77
+	delay	14
+	frame	data/chars/head/idle.gif
+
+
+
+anim walk
+	loop	1
+	offset	82 172
+	bbox	75 100 48 77
+	delay   18
+	frame	data/chars/head/wk0.gif
+	frame	data/chars/head/wk1.gif
+	frame	data/chars/head/wk2.gif
+
+
+anim RUN
+	loop	1
+	offset	82 172
+	bbox	75 100 48 77
+	delay   13
+        frame	data/chars/head/wk0.gif
+	frame	data/chars/head/wk1.gif
+	frame	data/chars/head/wk2.gif
+
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	82 172
+	bbox	75 100 48 77
+	frame	data/chars/head/rise.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	82 172
+	frame	data/chars/head/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/head/fall2.gif
+
+anim rise
+	loop	0
+	offset	82 172
+	delay	15
+	frame	data/chars/head/rise.gif
+
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	82 172
+	bbox	75 100 48 77
+	delay   20
+	frame	data/chars/head/a101.gif
+	frame	data/chars/head/a102.gif
+	frame	data/chars/head/a103.gif
+	attack  130 91 56 74 10 0 0 1
+	frame	data/chars/head/a104.gif
+
+	
+
+anim attack2
+	sound   data/sounds/punch.wav
+                  hitfx      data/sounds/GAmartel.wav
+	loop	0
+	delay   3
+	offset	88 172
+	bbox	0 0 0 0
+                 delay   22
+	frame	data/chars/head/a201.gif
+	delay   19
+	blast 119 75 38 63 20
+	frame	data/chars/head/a202.gif
+
+
+
+
+
+
+
+
+anim bdie
+     sound       data/sounds/clang.wav
+	loop	0
+	offset	82 172
+	bbox	75 100 48 77
+	delay	13
+	frame	data/chars/head/muti1.gif
+	frame	data/chars/head/muti2.gif
+	frame	data/chars/head/muti3.gif
+	frame	data/chars/head/muti4.gif
+	frame	data/chars/head/muti5.gif
+	frame	data/chars/head/muti6.gif
+	frame	data/chars/head/muti7.gif
+	frame	data/chars/head/muti8.gif
+	frame	data/chars/head/muti9.gif
+	frame	data/chars/head/muti10.gif
+	frame	data/chars/head/muti11.gif
+	frame	data/chars/head/muti10.gif
+	frame	data/chars/head/muti11.gif
+	frame	data/chars/head/muti10.gif
+	frame	data/chars/head/muti11.gif
+	frame	data/chars/head/muti10.gif
+	frame	data/chars/head/muti11.gif
+	frame	data/chars/head/muti10.gif
+	frame	data/chars/head/muti11.gif
+
+subentity gold
+summonframe  1 1 1 0 
+
+anim death
+                  loop	0
+	delay	36
+	offset	82 172
+	frame	data/chars/head/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/head/fall2.gif
+	frame	data/chars/head/fall3.gif
+	frame	data/chars/head/fall2.gif
+	frame	data/chars/head/fall3.gif
+	frame	data/chars/head/fall2.gif
+	frame	data/chars/head/fall3.gif
+	frame	data/chars/head/fall2.gif
+	frame	data/chars/head/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,30 @@
+name    tornado
+type	    pshot
+typeshot 1 				
+health	    100	        			
+speed       9
+alpha	    1					
+remove	    1
+candamage   enemy obsticle    	
+gfxshadow 1
+
+anim idle
+          
+	loop	1
+	delay	6
+	offset	90 172
+	bbox    2 3 24 10
+	attack  82 101 38 58 18 1 1 0 18
+                  sound data/sounds/GAfire.wav
+                  hitflash Flash2
+	frame	data/chars/misc/tornado1.gif
+	frame	data/chars/misc/tornado2.gif
+	frame	data/chars/misc/tornado1.gif
+	frame	data/chars/misc/tornado2.gif
+	frame	data/chars/misc/tornado1.gif
+	frame	data/chars/misc/tornado2.gif
+	frame	data/chars/misc/tornado1.gif
+	frame	data/chars/misc/tornado2.gif
+	frame	data/chars/misc/tornado1.gif
+	frame	data/chars/misc/tornado2.gif
+	

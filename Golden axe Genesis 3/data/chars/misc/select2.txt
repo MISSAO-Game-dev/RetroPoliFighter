@@ -1,0 +1,22 @@
+name	Select2
+health	0
+type	endlevel 
+branch	branch3
+shadow	0
+
+
+
+
+anim idle
+	loop	1
+	offset	82 172
+	delay	10
+	bbox	73 89 46 87
+	frame	data/chars/misc/select5.gif
+	frame	data/chars/misc/select5.gif
+	frame	data/chars/misc/select5.gif
+	frame	data/chars/misc/select5.gif
+	frame	data/chars/misc/select5.gif
+	frame	data/chars/misc/select6.gif
+
+

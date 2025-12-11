@@ -1,0 +1,159 @@
+name	vanity
+health	100
+speed	3
+type	enemy
+aggression 5
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+icon	data/chars/vanity/icon.gif
+icondie    data/chars/misc/icond.gif
+
+
+
+gfxshadow 1
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	77 123 30 52
+	delay	16
+	frame	data/chars/vanity/idle0.gif
+
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	77 123 30 52
+	delay   18
+	frame	data/chars/vanity/wk0.gif
+	frame	data/chars/vanity/wk1.gif
+	frame	data/chars/vanity/wk2.gif
+	frame	data/chars/vanity/wk3.gif
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	77 123 30 52
+	frame	data/chars/vanity/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/vanity/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/vanity/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/vanity/rise.gif
+
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	77 123 30 52
+	delay   15
+	frame	data/chars/vanity/a101.gif
+	delay  15
+	frame	data/chars/vanity/a102.gif
+	attack  102 121 29 38 15 1
+	delay   15
+	frame	data/chars/vanity/a201.gif
+	delay   10
+	attack  0 0 0 0 0
+
+
+
+
+anim jumpattack
+	sound   data/sounds/jump.wav
+	bbox	0 0 0 0
+	loop	0
+	delay	18
+	offset	92 172
+	delay   15
+	frame	data/chars/vanity/jump1.gif
+	frame	data/chars/vanity/jump2.gif
+	attack  98 127 44 29 9 1 1 0 18
+	delay  25
+	frame	data/chars/vanity/jump3.gif
+	delay   10	
+
+
+
+anim bdie
+     sound       data/sounds/vani.wav
+	loop	0
+	offset	92 172
+	bbox	77 123 30 52
+	delay	20
+	frame	data/chars/vanity/muti1.gif
+	frame	data/chars/vanity/muti2.gif
+	frame	data/chars/vanity/muti3.gif
+	frame	data/chars/vanity/muti4.gif
+	frame	data/chars/vanity/muti5.gif
+	frame	data/chars/vanity/muti6.gif
+	frame	data/chars/vanity/muti6.gif
+	frame	data/chars/vanity/muti6.gif
+        delay   20
+	frame	data/chars/vanity/muti7.gif
+	frame	data/chars/vanity/muti8.gif
+	frame	data/chars/vanity/muti7.gif
+	frame	data/chars/vanity/muti8.gif
+	frame	data/chars/vanity/muti7.gif
+	frame	data/chars/vanity/muti8.gif
+	frame	data/chars/vanity/muti7.gif
+	frame	data/chars/vanity/muti8.gif
+	frame	data/chars/vanity/muti7.gif
+	frame	data/chars/vanity/muti8.gif
+subentity bronze
+summonframe  1 1 1 0
+
+anim death
+        sound       data/sounds/GAdonna1.wav
+                  loop	0
+	delay	111
+	offset	92 172
+	frame	data/chars/vanity/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/vanity/fall2.gif
+	frame	data/chars/vanity/fall3.gif
+	frame	data/chars/vanity/fall2.gif
+	frame	data/chars/vanity/fall3.gif
+	frame	data/chars/vanity/fall2.gif
+	frame	data/chars/vanity/fall3.gif
+	frame	data/chars/vanity/fall2.gif
+	frame	data/chars/vanity/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

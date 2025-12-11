@@ -1,0 +1,19 @@
+name	 Knife2
+health   0
+type     item
+counter  4
+subtype  weapon
+weapnum  3
+nolife   1
+gfxshadow 1
+
+
+anim idle
+	loop   1
+	delay  100
+	offset 85 162
+	bbox   69 144 80 36
+	frame  data/chars/misc2/knife1.gif
+
+
+ 

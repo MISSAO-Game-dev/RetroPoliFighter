@@ -1,0 +1,153 @@
+#Passo della Montagna#
+#Branch 2#
+
+bossmusic	data/music/boss.bor
+music		data/music/GA3Path.bor
+background	data/bgs/live9b/normal.gif
+panel		data/bgs/live9b/normal.gif  
+frontpanel	data/bgs/live9b/front.gif 
+
+
+spawn1  64 60
+spawn2  64 80
+spawn3  64 40
+spawn4  64 45
+
+order	a
+
+
+
+
+
+
+
+spawn   moan
+alias Long-Moan
+coords	526 177
+health  66
+at 0
+
+spawn  Clawman
+alias  Claw-man
+coords	533 200
+health  66
+at 0
+
+
+spawn   moan
+alias Long-Moan
+map    2
+coords	-200 170
+health  66
+at 0
+
+group   2 2
+at wait
+
+spawn  Clawman
+alias  Claw-man
+map    1
+coords	501 175
+health  66
+at 11
+
+group   2 2
+at      0
+
+
+
+spawn   Hening
+alias Heninger
+health 50
+coords 500 175
+at 0
+
+
+
+
+spawn   lizard
+coords -520 170 
+at 0
+
+spawn  Clawman
+alias  Claw-man
+coords	520 173
+health  16
+at 0
+
+group   2 2
+at      0
+
+
+spawn   Hening
+alias Heninger
+map 3
+coords	-520 170
+health  52
+at 0
+
+spawn   Moan
+alias Long-Moan
+coords	-320 173
+health  50
+at 0
+
+group   2 2
+at      0
+
+spawn Wizard
+map 3
+coords -330 177
+at 0
+
+
+spawn   lizard
+coords 500 170
+at 0
+
+group   2 2
+at      0
+
+
+spawn amaz
+alias Storchinaya
+map  3
+health 60
+coords -320 170
+at 0
+
+
+group   2 2
+at      0
+
+
+
+spawn	Armor
+alias Bitter-Knight
+map 1
+health 200
+aggression 33
+coords	500 170
+at	0
+
+
+spawn	Armor
+alias Bitter-Knight
+health 200 
+aggression 73
+coords	-320 173
+at	0
+
+
+group   2 2
+at      0
+
+
+
+
+
+
+
+
+
+

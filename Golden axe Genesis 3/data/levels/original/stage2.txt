@@ -1,0 +1,193 @@
+# Turtle Village
+music		data\music\turtle.bor
+bossmusic       data\music\VsBoss.bor
+
+background	data\bgs\turtle\stg2.gif
+
+panel		data\bgs\turtle\stg2.gif none none
+
+order	a
+
+#direction both
+
+settime 0
+notime  1
+
+# player1 spawn position
+spawn1  159 100
+spawn2  159 120
+spawn3  159 140
+spawn3  159 160
+
+# walls\platforms 
+wall -1000 285 0 0 1442 1348 144 50
+wall 440 238 0 148 300 300 100 3000
+wall 616 288 0 42 298 261 60 3000
+wall 900 239 0 0 327 272 85 3000
+wall 1200 168 0 0 1000 1000 168 3000
+hole -1000 453 0 0 3000 3000 120
+hole -1000 288 0 0 1386 1438 60
+hole -1000 335 0 0 1434 1664 54
+
+
+
+scrollz 0 60
+at 0
+
+spawn   vanity
+alias   storchinaya
+coords	200 170 50
+at	0
+
+
+
+
+scrollz 0 448
+at 240
+
+wait
+at 250
+
+spawn Poncho
+alias Pancho
+map 1
+coords 510 310
+at 250
+
+spawn Moan
+alias Long-Moan
+map 1
+aggression 30
+coords 510 310
+at 480
+
+spawn   Clawman
+alias Long-Moan
+aggression 30
+coords -32 280
+at 480
+
+
+wait
+at 480
+
+scrollz 0 160
+at 600
+
+spawn   vanity
+aggression 30
+coords -32 280
+at 480
+
+spawn Moan
+alias Long-Moan
+map   1
+coords 510 250
+at 980
+
+
+scrollz 0 130
+at 720
+
+
+spawn Sword
+coords 544 245
+at 730
+
+spawn amaz
+alias Storchinaya
+health 60
+map 1
+coords 533 270
+at 730
+
+spawn amaz
+alias Storchinaya
+map 2
+coords 560 270
+at 740
+
+spawn   lizard
+coords 570 300
+at 740
+
+wait
+at 740
+
+group 3 3
+at 740
+
+spawn spear
+alias spearman
+coords -40 300
+at 740
+
+spawn Thief
+alias Blue-Thief
+health 30
+item potion
+coords 540 260
+at 840
+
+wait
+at 570
+
+
+
+
+spawn amaz
+alias Storchinaya
+map 3
+coords 510 220
+at 980
+
+
+spawn   vanity
+coords 510 250
+at 980
+
+spawn Poncho
+alias Pancho
+map   1
+coords 512 270
+at 980
+
+spawn   pipe
+health   60
+coords	80 470
+at	980
+
+wait
+at 1040
+
+#-------boss---------
+
+
+
+spawn   Orc
+health  120
+aggression 50
+coords	-80 270
+at	1050
+
+
+
+spawn   Orc
+map    1
+aggression 50
+health  120
+coords	-100 290
+at	1050
+
+
+spawn	Saxon
+aggression 33
+map 2
+health 350
+boss    1
+health  350
+coords	-120 280
+at	1050
+
+
+

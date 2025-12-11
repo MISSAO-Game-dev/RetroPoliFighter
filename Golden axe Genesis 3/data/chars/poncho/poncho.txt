@@ -1,0 +1,170 @@
+name	poncho
+health	100
+speed	3
+type	enemy
+
+shadow	0
+blockodds 1
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+running 23	3.9	2.80	1	1
+icon	data/chars/poncho/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 15
+remap	data/chars/poncho/idle0.gif   data/chars/poncho/alter1.gif
+remap	data/chars/poncho/idle0.gif   data/chars/poncho/alter2.gif
+remap	data/chars/poncho/idle0.gif   data/chars/poncho/alter3.gif
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	73 127 44 52
+	delay	14
+	frame	data/chars/poncho/idle0.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	73 127 44 52
+	delay   18
+	frame	data/chars/poncho/wk0.gif
+	frame	data/chars/poncho/wk1.gif
+	frame	data/chars/poncho/wk2.gif
+	frame	data/chars/poncho/wk3.gif
+
+
+anim RUN
+	loop	1
+	offset	92 172
+	bbox	73 127 44 52
+	delay   18
+	frame	data/chars/poncho/run1.gif
+	frame	data/chars/poncho/run2.gif
+	frame	data/chars/poncho/run3.gif
+
+anim block
+	loop    0
+	delay   2
+	offset	88 172
+	bbox	73 127 44 52
+                  delay  22
+	frame	data/chars/poncho/block.gif
+
+
+
+anim pain
+
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	73 127 44 52
+	frame	data/chars/poncho/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/poncho/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/poncho/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/poncho/rise.gif
+
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	73 127 44 52
+	delay   15
+	frame	data/chars/poncho/a101.gif
+	attack  99 127 34 41 9 1 1 0 18
+move 7
+	delay  10
+	frame	data/chars/poncho/a102.gif
+	offset	82 171
+	frame	data/chars/poncho/a102.gif
+	frame	data/chars/poncho/a102.gif
+	frame	data/chars/poncho/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+anim bdie
+
+
+     sound       data/sounds/GAgrido5.wav
+	loop	0
+	offset	92 172
+	bbox	73 127 44 52
+	delay	13
+	frame	data/chars/poncho/muti1.gif
+	frame	data/chars/poncho/muti2.gif
+	frame	data/chars/poncho/muti7.gif
+	frame	data/chars/poncho/muti2.gif
+	frame	data/chars/poncho/muti7.gif
+	frame	data/chars/poncho/muti2.gif
+	frame	data/chars/poncho/muti7.gif
+	frame	data/chars/poncho/muti2.gif
+	frame	data/chars/poncho/muti7.gif
+	frame	data/chars/poncho/muti3.gif
+	frame	data/chars/poncho/muti4.gif
+	frame	data/chars/poncho/muti5.gif
+	frame	data/chars/poncho/muti6.gif
+                  delay   20
+	frame	data/chars/poncho/muti8.gif
+	frame	data/chars/poncho/muti9.gif
+	frame	data/chars/poncho/muti8.gif
+	frame	data/chars/poncho/muti9.gif
+	frame	data/chars/poncho/muti8.gif
+	frame	data/chars/poncho/muti9.gif
+	frame	data/chars/poncho/muti8.gif
+	frame	data/chars/poncho/muti9.gif
+	frame	data/chars/poncho/muti8.gif
+	frame	data/chars/poncho/muti9.gif
+subentity silver
+summonframe  1 1 1 0 
+
+
+anim death
+        sound       data/sounds/GAaagh.wav
+                  loop	0
+	delay	36
+	offset	92 172
+	frame	data/chars/poncho/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/poncho/fall2.gif
+	frame	data/chars/poncho/fall3.gif
+	frame	data/chars/poncho/fall2.gif
+	frame	data/chars/poncho/fall3.gif
+	frame	data/chars/poncho/fall2.gif
+	frame	data/chars/poncho/fall3.gif
+	frame	data/chars/poncho/fall2.gif
+	frame	data/chars/poncho/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

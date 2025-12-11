@@ -1,0 +1,270 @@
+#Giungla#
+
+bossmusic	data/music/boss.bor
+music		data/music/GATD_2.bor
+background	data/bgs/live7c/normal.gif  
+panel		data/bgs/live7c/normal.gif  
+frontpanel	data/bgs/live7c/front.gif 
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+spawn	fog
+map 1
+coords	480 251
+at	0
+
+spawn	fog
+flip 1
+map 1
+coords	510 251
+at	0
+
+spawn	fog
+map 1
+coords	1480 251
+at	0
+
+spawn	fog
+map 1
+flip 1
+coords	1510 251
+at	0
+
+spawn	fog
+map 1
+coords	2480 251
+at	0
+
+spawn	fog
+map 1
+flip 1
+coords	2510 251
+at	0
+
+spawn	fog
+map 1
+coords	3480 251
+at	0
+
+spawn	fog
+map 1
+flip 1
+coords	3510 251
+at	0
+
+spawn   Clawman
+alias Claw-Man
+coords	-210 150
+health  80
+at 10
+
+spawn   lizard
+coords	810 150
+health  100
+at 10
+
+
+wait
+at 22
+
+
+
+spawn   lizard
+health 50
+coords -33 175
+at 66
+
+
+
+spawn   poncho2
+alias pancho
+coords	666 125
+health  55
+item    pipe
+at 66
+
+spawn amaz
+alias Storchinaya
+map  3
+health 60
+coords 520 130 
+at 70
+
+
+
+wait
+at 80
+
+
+spawn   lizard
+coords	520 200
+health  52
+at 90
+
+spawn   Moan
+alias Long-Moan
+map 2
+coords	520 240
+health  50
+at 90
+
+wait
+at 120
+
+spawn wizard
+map  3
+health 100
+coords 500 240
+at 780
+
+spawn ThiefG
+alias Green-Thief
+item Meat
+health 10
+coords 500 175
+at 770
+
+wait
+at 800
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 130 80
+at 864
+
+
+wait
+at 901
+
+
+
+
+spawn   vanity
+health 100
+aggression 33
+coords	500 160
+at	970
+
+
+spawn	Spear
+health 100 
+aggression 33
+alias Spear-Man
+coords	520 180
+at	990
+
+spawn amaz
+map 3
+alias Storchinaya
+health 60
+coords 520 130 80
+at 990
+
+wait
+at 1050
+
+
+spawn  woman
+map    2
+coords	420 191
+item Book
+at 1080
+
+
+spawn  woman
+map    1
+coords	400 142
+item Bread
+at 1080
+
+
+spawn	clawman
+alias Claw-Man
+map    1
+health 100
+aggression 11
+coords	-220 160
+at	1400
+
+
+spawn	Dogbeast
+health 200
+map   1
+aggression 33
+coords	-110 180
+at	1400
+
+spawn amaz
+map 1
+alias Storchinaya
+health 60
+coords 620 180 
+at 1400
+
+
+
+spawn   lizard
+aggression 33
+coords	520 180
+at	1400
+
+
+
+
+wait
+at 1400
+
+spawn	clawman
+alias Claw-Man
+map    3
+health 100
+aggression 11
+coords	-220 160
+at	1450
+
+
+spawn   lizard
+aggression 33
+coords	500 160
+at	1450
+
+spawn   Hening
+alias Heninger
+map     1
+health 100
+coords -330 175
+at 1450
+
+wait
+at 1500
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

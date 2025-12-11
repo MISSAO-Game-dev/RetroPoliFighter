@@ -1,0 +1,238 @@
+name	bad
+health	200
+speed	3
+type	enemy
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+running 23	3.9	2.80	1	1
+icon	data/chars/bad/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 62
+remap	data/chars/bad/idle0.gif   data/chars/bad/alter1.gif
+remap	data/chars/bad/idle0.gif   data/chars/bad/alter2.gif
+remap	data/chars/bad/idle0.gif   data/chars/bad/alter3.gif
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	71 91 42 88
+	delay	14
+	frame	data/chars/bad/wk3.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	71 91 42 88
+	delay   18
+	frame	data/chars/bad/wk0.gif
+	frame	data/chars/bad/wk1.gif
+	frame	data/chars/bad/wk2.gif
+	frame	data/chars/bad/wk3.gif
+
+anim RUN
+	loop	1
+	offset	92 172
+	bbox	71 91 42 88
+	delay   13
+                  frame	data/chars/bad/wk0.gif
+	frame	data/chars/bad/wk1.gif
+	frame	data/chars/bad/wk2.gif
+	frame	data/chars/bad/wk3.gif
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	71 91 42 88
+	frame	data/chars/bad/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/bad/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/bad/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/bad/rise.gif
+
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	71 91 42 88
+	delay   22
+	attack  94 125 34 25 10
+	frame	data/chars/bad/a101.gif
+	delay  19
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/bad/a102.gif
+
+anim freespecial
+	sound   data/sounds/punch.wav
+     sound       data/sounds/badride.wav
+                  loop	0
+	offset	92 172
+	bbox	71 91 42 88
+	delay	14
+	frame	data/chars/bad/idle0.gif
+	frame	data/chars/bad/idle1.gif
+	frame	data/chars/bad/idle0.gif
+	frame	data/chars/bad/idle1.gif
+	frame	data/chars/bad/idle0.gif
+	frame	data/chars/bad/idle1.gif
+	frame	data/chars/bad/idle0.gif
+	frame	data/chars/bad/idle1.gif
+	frame	data/chars/bad/idle0.gif
+	frame	data/chars/bad/idle1.gif
+	frame	data/chars/bad/idle0.gif
+
+anim freespecial2
+
+	sound   data/sounds/punch.wav
+                  hitfx      data/sounds/GAmartel.wav
+	loop	0
+	delay   3
+	offset	88 172
+	bbox	0 0 0 0
+                 delay   22
+	frame	data/chars/bad/a201.gif
+	delay   19
+	blast 124 130 35 22 20
+	frame	data/chars/bad/a202.gif
+
+
+
+anim runattack
+	sound   data/sounds/punch.wav
+        loop	0
+	delay   3
+	offset	88 169
+	bbox	71 91 42 88
+        move   5
+	frame	data/chars/bad/spalla.gif
+        move   6
+	offset	88 170
+	attack  124 119 11 32 5 1 1 0 18
+	frame	data/chars/bad/spalla.gif
+        move   7
+	offset	88 171
+	frame	data/chars/bad/spalla.gif
+        move   8
+	offset	88 172
+	frame	data/chars/bad/spalla.gif
+        move   8
+	frame	data/chars/bad/spalla.gif
+        move   8
+	frame	data/chars/bad/spalla.gif
+        move   7
+	frame	data/chars/bad/spalla.gif
+        move   6
+	frame	data/chars/bad/spalla.gif
+        move   5
+	frame	data/chars/bad/spalla.gif
+        move   4
+	frame	data/chars/bad/spalla.gif
+        move   4
+	offset	88 172
+	frame	data/chars/bad/spalla.gif
+        move   3
+	offset	88 171
+	frame	data/chars/bad/spalla.gif
+        delay  5
+	offset	88 170
+	frame	data/chars/bad/spalla.gif
+	offset	88 169
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/bad/spalla.gif
+
+
+anim bdie
+     sound       data/sounds/GAbaddie.wav
+	loop	0
+	offset	92 172
+	bbox	71 91 42 88
+	delay	12
+	frame	data/chars/bad/muti1.gif
+	frame	data/chars/bad/muti2.gif
+	frame	data/chars/bad/muti3.gif
+	frame	data/chars/bad/muti4.gif
+	frame	data/chars/bad/muti5.gif
+	frame	data/chars/bad/muti4.gif
+	frame	data/chars/bad/muti5.gif
+	frame	data/chars/bad/muti4.gif
+	frame	data/chars/bad/muti5.gif
+	frame	data/chars/bad/muti4.gif
+	frame	data/chars/bad/muti5.gif
+	frame	data/chars/bad/muti6.gif
+	frame	data/chars/bad/muti7.gif
+	frame	data/chars/bad/muti8.gif
+	frame	data/chars/bad/muti9.gif
+	frame	data/chars/bad/muti10.gif
+	frame	data/chars/bad/muti11.gif
+	frame	data/chars/bad/muti12.gif
+	frame	data/chars/bad/muti13.gif
+	frame	data/chars/bad/muti14.gif
+                  delay   20
+	frame	data/chars/bad/muti15.gif
+	frame	data/chars/bad/muti16.gif
+	frame	data/chars/bad/muti15.gif
+	frame	data/chars/bad/muti16.gif
+	frame	data/chars/bad/muti15.gif
+	frame	data/chars/bad/muti16.gif
+	frame	data/chars/bad/muti15.gif
+	frame	data/chars/bad/muti16.gif
+	frame	data/chars/bad/muti15.gif
+	frame	data/chars/bad/muti16.gif
+subentity gold
+summonframe  1 1 1 0 
+
+anim death
+        sound       data/sounds/GAgrido3.wav
+                  loop	0
+	delay	36
+	offset	92 172
+	frame	data/chars/bad/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/bad/fall2.gif
+	frame	data/chars/bad/fall3.gif
+	frame	data/chars/bad/fall2.gif
+	frame	data/chars/bad/fall3.gif
+	frame	data/chars/bad/fall2.gif
+	frame	data/chars/bad/fall3.gif
+	frame	data/chars/bad/fall2.gif
+	frame	data/chars/bad/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

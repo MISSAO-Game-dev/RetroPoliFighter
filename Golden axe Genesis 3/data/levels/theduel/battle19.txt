@@ -1,0 +1,104 @@
+#Battle 19 vs  Death Bringer#
+
+music		data/music/d_adder.bor
+background	data/bgs/live11d/normal.gif  
+panel		data/bgs/live11d/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+
+
+
+
+spawn   Bringer
+alias   Death-Bringer
+boss    1
+map     1
+health  400
+coords	500 150
+at 0
+
+# Rinforzi
+
+group	2 2
+at	0
+
+
+spawn       Hening
+map          1
+alias       Heninger
+coords	-229 200
+at	0
+
+spawn	Moan
+Alias   Long-Moan
+map     1
+coords	-229 200
+at	0
+
+
+spawn	Amaz
+alias Storchinaya
+map     1
+coords	-229 200
+at	0
+
+spawn       Skeleton
+map      2
+coords	-229 240
+at	0
+
+spawn	Bad
+Alias   Bad-Brother
+coords	-229 200
+at	0
+
+spawn	Armor
+alias  Bitter-Knight
+health  150
+coords	-229 200
+at	0
+
+
+spawn       Hening
+map         2
+alias       Heninger
+coords	-229 200
+at	0
+
+spawn	Moan
+Alias   Long-Moan
+map     3
+coords	-229 200
+at	0
+
+
+spawn	Amaz
+alias Storchinaya
+map     2
+coords	-229 200
+at	0
+
+spawn       Skeleton
+map      1
+coords	-229 240
+at	0
+
+
+
+
+
+
+
+
+
+

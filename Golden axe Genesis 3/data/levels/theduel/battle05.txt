@@ -1,0 +1,63 @@
+#Dragon's Snail's Attack#
+
+
+music		data/music/fiend.bor
+background	data/bgs/TheDuel/Battle5/normal.gif  
+panel    	data/bgs/TheDuel/Battle5/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+
+
+
+
+spawn    Hening2
+Alias   Heninger
+Item    Sword
+Aggression 20
+health   100
+coords	600 180
+at	0
+
+
+
+spawn    Hening2
+Alias   Heninger
+Item    Sword
+Aggression 20
+health   100
+coords	500 190
+at	0
+
+
+spawn    Hening2
+Alias   Heninger
+Item    Sword
+Aggression 20
+health   100
+coords	460 200
+at	0
+
+
+
+
+
+
+
+
+
+
+
+

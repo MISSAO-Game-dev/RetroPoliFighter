@@ -1,0 +1,7 @@
+renamekey  attack Attack
+renamekey jump Jump
+renamekey special Magic
+disablekey attack2 
+disablekey attack3 
+disablekey attack4 
+

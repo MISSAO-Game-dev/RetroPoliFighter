@@ -1,0 +1,192 @@
+#Antico rifugio dei Druidi#
+
+bossmusic	data/music/boss.bor
+music		data/music/GATD_1.bor
+background	data/bgs/live6c/inv.gif  
+panel		data/bgs/live6c/normal.gif  
+frontpanel	data/bgs/live6c/front.gif 
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+
+ 
+wall    -804 237 5 105 1935 1835 214 40
+
+
+spawn Skeleton 
+coords	200 200
+health  66
+at 0
+
+spawn Skeleton 
+map   3
+coords	190 235
+health  66
+at 0
+
+spawn   Skeleton
+map     2
+coords	-222 195
+health  80
+at 0
+
+
+wait
+at 0
+
+spawn   Spear
+alias Spear-Man
+health 100
+map 3
+coords	600 190
+at 150
+
+spawn Skeleton 
+map   3
+health 60
+coords	600 190
+at 150
+
+
+wait
+at 160
+
+
+spawn   wizard
+health 50
+coords -220 185
+at 180
+
+
+
+spawn   wizard
+map   1
+coords 200 215 
+at 180
+
+
+
+wait
+at 200
+
+
+spawn   Hening
+alias Heninger
+map    3
+coords	520 200
+health  52
+at 350
+
+
+spawn   vanity
+coords	520  235
+health  60
+at 350
+
+wait
+at 440
+
+spawn ThiefG
+alias Green-Thief
+item Meat
+health 10
+coords 500 240
+at 780
+
+spawn   wizard
+map    2
+health  66
+coords 500 185
+at 770
+
+spawn Skeleton 
+map   3
+health  80
+coords 200 215 
+at 770
+
+wait
+at 900
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 530 185
+at 933
+
+spawn   wizard
+coords 520 188 
+at 934
+
+spawn Skeleton 
+map   3
+coords 200 215 
+health 90
+at 935
+
+
+wait
+at 1200
+
+
+
+spawn	Head
+alias  Headless
+aggression 33
+health 200
+map    2
+coords	500 190
+at	1210
+
+
+
+spawn	Head
+alias  Headless
+aggression 33
+health 200
+map    3
+coords	520 190
+at	1500
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

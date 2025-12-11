@@ -1,0 +1,170 @@
+#Rovine#
+
+bossmusic	data/music/boss.bor
+music		data/music/GA2Ruin.bor
+water		data/bgs/live9/acqua.gif   1
+background	data/bgs/live9/inv.gif
+panel		data/bgs/live9/normal.gif  
+
+
+spawn1  64 22
+spawn2  50 22
+spawn3  40 22
+spawn4  30 22
+
+order	a
+
+
+wall 1430 255 100 0 849 713 170 330
+
+ 
+hole 486 258
+
+spawn   piove
+coords	1000 250
+at 0
+
+
+spawn   piove
+coords	2273 250
+at 0
+
+
+
+spawn   Orc
+coords	-300 240
+health  100
+at 0
+
+spawn Skeleton 
+map   1
+coords	200 233
+health  100
+at 0
+
+
+wait
+at 0
+
+spawn   Spear
+alias Spear-Man
+health 100
+map 3
+coords	600 233
+at 150
+
+spawn orc 
+map   1
+health 60
+coords	-300 230
+at 150
+
+
+wait
+at 160
+
+
+spawn Skeleton 
+map   2
+coords 222 222
+at 180
+
+
+
+
+spawn   vanity
+coords 100 235 
+at 180
+
+
+
+wait
+at 200
+
+
+spawn Skeleton 
+coords	80 209
+health  52
+at 350
+
+spawn   Moan
+alias Long-Moan
+map    3
+coords	520 240
+health  60
+at 350
+
+wait
+at 440
+
+spawn Skeleton 
+map   1
+coords 200 240
+at 780
+
+spawn   Orc
+map    2
+health  66
+coords 500 240
+at 770
+
+spawn   wizard
+health 50
+coords 520 222
+at 770
+
+wait
+at 800
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 222
+at 864
+
+
+spawn   lizard
+coords 520 140 
+at 864
+
+spawn Skeleton 
+map   3
+coords	200 200
+health 90
+at 864
+
+
+wait
+at 1100
+
+
+
+spawn	Armor
+alias  bitter-knight
+aggression 33
+health 200
+coords	-230 240
+at	1299
+
+
+
+spawn	Armor
+alias  bitter-knight
+aggression 33
+health 200
+map    1
+coords	-220 240
+at	1299
+
+
+
+
+
+
+
+
+
+
+
+

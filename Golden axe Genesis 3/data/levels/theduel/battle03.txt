@@ -1,0 +1,56 @@
+#The Duel: Third Strike#
+
+
+music		data/music/GA3Field.bor
+background	data/bgs/TheDuel/Battle3/normal.gif  
+panel    	data/bgs/TheDuel/Battle3/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+
+
+
+
+spawn    Spear
+Alias    Spear-man
+Aggression 40
+health   300
+coords	530 180
+at	0
+
+
+
+spawn    Poncho
+alias    Pancho
+Aggression 40
+health   300
+coords	500 190
+at	0
+
+spawn    Knight
+Aggression 40
+health   300
+coords	470 200
+at	0
+
+
+
+
+
+
+
+
+
+

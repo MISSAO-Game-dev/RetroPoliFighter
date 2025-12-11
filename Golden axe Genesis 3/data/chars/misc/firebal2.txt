@@ -1,0 +1,35 @@
+name    firebal2
+type	    pshot
+typeshot 1 				
+health	    100	        			
+speed       9
+alpha	    1					
+remove	    1
+candamage   player   	
+gfxshadow 1
+
+anim idle
+          
+	loop	1
+	delay	18
+	offset	30 172
+	bbox    2 3 24 10
+	attack  89 122 29 20 18 1 1 0 18
+                  sound data/sounds/GAfire.wav
+                  hitflash Flash2
+	frame	data/chars/misc/fire1.gif
+	frame	data/chars/misc/fire2.gif
+	frame	data/chars/misc/fire3.gif
+	frame	data/chars/misc/fire1.gif
+	frame	data/chars/misc/fire2.gif
+	frame	data/chars/misc/fire3.gif
+	frame	data/chars/misc/fire1.gif
+	frame	data/chars/misc/fire2.gif
+	frame	data/chars/misc/fire3.gif
+	frame	data/chars/misc/fire1.gif
+	frame	data/chars/misc/fire2.gif
+	frame	data/chars/misc/fire3.gif
+	frame	data/chars/misc/fire1.gif
+	frame	data/chars/misc/fire2.gif
+	frame	data/chars/misc/fire3.gif
+	

@@ -1,0 +1,57 @@
+
+type    1 0 0
+music		data/music/thief.bor
+
+background	data/bgs/fiend/bonus4bg.gif
+
+panel		data/bgs/fiend/bonus4.gif none none
+
+order	a
+
+settime 12
+notime  1
+
+# player1 spawn position
+spawn1  159 100
+spawn2  159 120
+spawn3  159 140
+spawn4  159 160
+
+
+
+wall 10 272 0 86 1000 1000 118 44
+
+spawn   fire
+coords  155 193
+at      0
+
+
+spawn   Wizard
+map     3
+item    Book
+health  10
+coords  580 228
+at      0
+
+
+spawn   Wizard
+map     1
+item    Book
+health  10
+coords 580 178
+at      0
+
+spawn   Wizard
+map     2
+item    Book
+health  10
+coords 520 200
+at      0
+
+spawn   ThiefG
+alias  Green-Thief
+item    Meat
+health  10
+coords  580 220
+at      0
+

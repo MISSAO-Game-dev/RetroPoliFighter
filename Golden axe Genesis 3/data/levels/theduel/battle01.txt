@@ -1,0 +1,56 @@
+#The Duel: Classic Battle#
+
+
+music		data/music/boss.bor
+background	data/bgs/TheDuel/Battle1/normal.gif  
+panel    	data/bgs/TheDuel/Battle1/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+
+
+spawn    Moan
+Alias    Long-Moan
+Aggression 40
+health   300
+map          1
+coords	530 180
+at	0
+
+
+
+spawn    Amaz
+Alias    Storchinaya
+Aggression 40
+health   300
+coords	500 190
+at	0
+
+spawn    Hening
+Alias    Heninger
+Aggression 40
+health   300
+coords	470 200
+at	0
+
+
+
+
+
+
+
+
+
+

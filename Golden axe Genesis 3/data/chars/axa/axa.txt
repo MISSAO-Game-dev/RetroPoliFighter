@@ -1,0 +1,400 @@
+name	   Ax&
+health	   150
+speed 8
+type	   player
+shadow	   0
+mp         150
+falldie 1
+smartbomb 180 0 20 6
+nodieblink  2
+noquake    1
+makeinv    5
+jumpheight  3.44
+running 19	3.44	2	1	1
+dust    dust
+playshotno sp
+atchain    1 1 2 3 0 
+weapons    Axa1 Axa2 Axa3
+icon	   data/chars/Axa/icon.gif
+iconw	   data/chars/Axa/icon.gif
+icondie    data/chars/Axa/icond.gif
+iconpain    data/chars/Axa/icond.gif
+com            d f a   freespecial
+com            b b s   freespecial2
+com            b b a   freespecial3
+gfxshadow 1
+
+
+
+
+
+#-------Select screen!
+
+anim waiting
+	sound   data/sounds/beep2.wav
+	 loop       0
+	 delay      1
+	 offset     100 250
+         frame      data/chars/Axa/sel01.gif
+
+anim select
+	 loop       0
+	 delay      33
+	 offset     100 250
+         sound  data/sounds/beep2.wav
+	 delay      5
+         frame      data/chars/Axa/sel01.gif
+	 delay      5
+         frame      data/chars/Axa/sel02.gif
+	 delay      33
+         frame      data/chars/Axa/sel03.gif
+	 delay      33
+         
+
+
+#-------Moves
+
+anim idle
+	loop	1
+	delay	17
+	offset	92 172
+	bbox	70 117 44 61
+	frame	data/chars/Axa/idle.gif
+	
+
+anim walk
+	loop	1
+	delay	16
+	offset	92 172
+	bbox	70 117 44 61
+	frame	data/chars/Axa/wk01.gif
+	frame	data/chars/Axa/wk02.gif
+	frame	data/chars/Axa/wk03.gif
+	frame	data/chars/Axa/wk04.gif
+
+
+
+
+anim run
+
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	70 117 44 61
+	frame	data/chars/Axa/run1.gif
+	frame	data/chars/Axa/run2.gif
+	frame	data/chars/Axa/run3.gif
+	frame	data/chars/Axa/run4.gif
+
+
+
+anim RUNATTACK
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   3
+	offset	88 169
+	bbox	70 117 44 61
+        move   5
+	frame	data/chars/Axa/spalla.gif
+        move   6
+	offset	88 170
+	attack  110 131 10 29 5 1 1 0 18
+	frame	data/chars/Axa/spalla.gif
+        move   7
+	offset	88 171
+	frame	data/chars/Axa/spalla.gif
+        move   8
+	offset	92 172
+	frame	data/chars/Axa/spalla.gif
+        move   8
+	frame	data/chars/Axa/spalla.gif
+        move   8
+	frame	data/chars/Axa/spalla.gif
+        move   7
+	frame	data/chars/Axa/spalla.gif
+        move   6
+	frame	data/chars/Axa/spalla.gif
+        move   5
+	frame	data/chars/Axa/spalla.gif
+        move   4
+	frame	data/chars/Axa/spalla.gif
+        move   4
+	offset	92 172
+	frame	data/chars/Axa/spalla.gif
+        move   3
+	offset	88 171
+	frame	data/chars/Axa/spalla.gif
+        delay  5
+	offset	88 170
+	frame	data/chars/Axa/spalla.gif
+	offset	88 169
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Axa/spalla.gif
+
+anim get
+	loop	0
+	offset	92 172
+	delay  13
+	frame	data/chars/Axa/rise2.gif
+	frame	data/chars/Axa/rise2.gif
+
+anim attack1 
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	7
+	offset	92 172
+	bbox	70 117 44 61
+	frame	data/chars/Axa/a101.gif
+	attack  97 113 37 34 8 0 0 0 12
+	frame	data/chars/Axa/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 
+	frame	data/chars/Axa/a102.gif
+	frame	data/chars/Axa/a103.gif
+
+anim attack2
+
+	loop	0
+	delay	9
+	offset	92 172
+	frame	data/chars/Axa/a201.gif
+	bbox	70 117 44 61
+	frame	data/chars/Axa/a202.gif
+	frame	data/chars/Axa/a302.gif
+	attack  109 113 34 40 7 0 0 0 15
+	delay   10
+	frame	data/chars/Axa/a302a.gif
+	attack  0 0 0 0 0 0 0 0 0 0  
+	
+
+
+anim attack3
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	9
+	offset	92 172
+	bbox	70 117 44 61
+	delay   10
+	frame	data/chars/Axa/a401.gif
+
+	attack  113 115 50 40 7 1 1 0 15
+	frame	data/chars/Axa/a402.gif
+	frame	data/chars/Axa/a403.gif
+
+
+
+anim special
+energycost 149 1 0
+	loop	0
+	offset	92 172
+	sound   data/sounds/Axmana.wav
+	delay   10
+	frame	data/chars/Axa/mg01.gif
+	frame	data/chars/Axa/mg02.gif
+	frame	data/chars/Axa/mg03.gif
+	frame	data/chars/Axa/mg04.gif
+	frame	data/chars/Axa/mg05.gif
+	frame	data/chars/Axa/mg06.gif
+	frame	data/chars/Axa/mg05.gif
+	frame	data/chars/Axa/mg06.gif
+	frame	data/chars/Axa/mg05.gif
+	frame	data/chars/Axa/mg06.gif
+	frame	data/chars/Axa/mg05.gif
+	frame	data/chars/Axa/mg06.gif
+	frame	data/chars/Axa/mg07.gif
+	frame	data/chars/Axa/mg08.gif
+	frame	data/chars/Axa/mg09.gif
+	frame	data/chars/Axa/mg10.gif
+	frame	data/chars/Axa/mg11.gif
+	frame	data/chars/Axa/mg12.gif
+	frame	data/chars/Axa/mg13.gif
+	frame	data/chars/Axa/mg14.gif
+	frame	data/chars/Axa/mg15.gif
+	frame	data/chars/Axa/mg16.gif
+	frame	data/chars/Axa/mg17.gif
+	frame	data/chars/Axa/mg18.gif
+	frame	data/chars/Axa/mg19.gif
+	frame	data/chars/Axa/mg20.gif
+	frame	data/chars/Axa/mg21.gif
+	frame	data/chars/Axa/mg22.gif
+	frame	data/chars/Axa/mg23.gif	
+	frame	data/chars/Axa/mg24.gif
+	frame	data/chars/Axa/mg25.gif
+	frame	data/chars/Axa/mg26.gif
+
+anim freespecial
+        sound   data/sounds/AxSp.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+energycost 5 2 0
+
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	70 117 44 61
+        jumpframe	data/chars/Axa/fr01.gif 2 1 0
+	frame	data/chars/Axa/fr02.gif
+	burn  109 108 32 69 22 1 
+	frame	data/chars/Axa/fr03.gif
+	frame	data/chars/Axa/fr04.gif
+	frame	data/chars/Axa/fr04.gif
+	frame	data/chars/Axa/fr05.gif
+	frame	data/chars/Axa/fr05.gif
+
+
+
+anim freespecial2
+	sound   data/sounds/AxMag2.wav
+energycost 9 1 0
+                   loop	0
+	delay	8
+	offset	92 172
+	bbox	0 0 0 0
+	delay   6
+        move 6
+	frame	data/chars/Axa/mgc01.gif
+	frame	data/chars/Axa/mgc02.gif
+	frame	data/chars/Axa/mgc03.gif
+	frame	data/chars/Axa/mgc02.gif
+	attack 85 118 38 59 30 1 1 0 18
+	frame	data/chars/Axa/mgc04.gif
+	frame	data/chars/Axa/mgc05.gif
+	frame	data/chars/Axa/mgc02.gif
+	frame	data/chars/Axa/mgc06.gif
+	frame	data/chars/Axa/mgc07.gif
+	frame	data/chars/Axa/mgc02.gif
+	frame	data/chars/Axa/mgc08.gif
+	frame	data/chars/Axa/mgc07.gif
+	frame	data/chars/Axa/mgc02.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+	
+
+
+anim freespecial3
+energycost 11 2 0
+hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	sound   data/sounds/AxMag2.wav
+	loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay   13
+	frame	data/chars/Axa/mgb01.gif
+	frame	data/chars/Axa/mgb01.gif
+	frame	data/chars/Axa/mgb01.gif
+	frame	data/chars/Axa/mgb01.gif
+	frame	data/chars/Axa/mgb01.gif
+	burn  79 120 36 57 23 1 1 0 18
+	delay   9
+                  move 20
+	frame	data/chars/Axa/mgb02.gif
+	frame	data/chars/Axa/mgb02.gif
+	frame	data/chars/Axa/mgb02.gif
+	frame	data/chars/Axa/mgb02.gif
+                  move 0
+	delay   18
+	frame	data/chars/Axa/mgb03.gif
+	frame	data/chars/Axa/mgb03.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+
+	
+
+
+
+
+anim jump
+	loop	0
+	delay	8
+	offset	92 172
+	frame	data/chars/Axa/ju1.gif
+	frame	data/chars/Axa/ju1.gif
+	frame	data/chars/Axa/ju1.gif
+	bbox	70 117 44 61
+
+
+
+
+
+anim jumpattack
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	70 117 44 61
+	frame	data/chars/Axa/ak1.gif
+	delay   10
+	attack  101 108 36 68 10 1 0 0 25
+	frame	data/chars/Axa/ak2.gif	
+                  frame	data/chars/Axa/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+anim jumpattack2
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	70 117 44 61
+	frame	data/chars/Axa/ak1.gif
+	delay   10
+	attack  101 108 36 68 10 1 0 0 25
+	frame	data/chars/Axa/ak2.gif	
+                  frame	data/chars/Axa/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+
+anim pain
+	loop	0
+	delay   5
+	offset	92 172
+	bbox	70 117 44 61
+	frame	data/chars/Axa/pain.gif
+	offset	87 172
+	frame	data/chars/Axa/pain2.gif
+	offset	92 172
+	delay   30
+	frame	data/chars/Axa/pain.gif
+
+
+anim fall
+	loop	0
+	offset	92 172
+	delay  10
+
+	frame	data/chars/Axa/fall1.gif
+	delay   20
+	frame	data/chars/Axa/fall2.gif
+
+
+
+
+anim rise
+	loop	0
+	offset	92 172
+	delay   20
+	frame	data/chars/Axa/fall2.gif
+	delay	12
+	frame	data/chars/Axa/rise.gif
+	frame	data/chars/Axa/rise2.gif
+
+anim death
+	sound   data/sounds/GAdie1.wav
+	loop	0
+	offset	92 172
+	bbox	70 117 44 61
+	delay	34
+	frame	data/chars/Axa/rise2.gif
+	frame	data/chars/Axa/rise.gif
+	frame	data/chars/Axa/fall2.gif
+
+
+
+
+
+

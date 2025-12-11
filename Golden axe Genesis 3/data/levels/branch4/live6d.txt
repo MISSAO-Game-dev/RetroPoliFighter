@@ -1,0 +1,205 @@
+#Passo Innevato#
+#Quarto Branch#
+
+bossmusic	data/music/boss.bor
+music		data/music/GA3Cave.bor
+background	data/bgs/live6d/inv.gif  
+panel		data/bgs/live6d/normal.gif  
+water    	data/bgs/live6d/acqua.gif 
+
+
+
+spawn   neve
+coords	1000 250
+at 0
+
+spawn   neve
+coords	2273 250
+at 0
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+
+ 
+wall    -750 237 5 105 1935 1835 214 40
+
+
+spawn orc
+map   2
+coords	300 173
+health  66
+at 0
+
+spawn Spear
+alias Spearman
+map   3
+coords	300 222
+health  66
+at 0
+
+spawn   Hening2
+alias Heninger
+map     2
+item  sword
+coords	-100 173
+health  66
+at 0
+
+
+wait
+at 0
+
+spawn vanity
+coords	600 180
+at 150
+
+
+spawn   lizard
+coords	600 180
+at 150
+
+
+wait
+at 160
+
+
+spawn orc
+map   2
+coords 440 220
+at 180
+
+
+
+
+spawn   lizard
+coords -200 180
+at 180
+
+
+
+wait
+at 200
+
+
+
+spawn   vanity
+coords	480 196
+health  52
+at 350
+
+spawn Spear
+alias Spearman
+map   3
+coords	530 222
+health  60
+at 350
+
+
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords -200 222
+at 660
+
+
+
+spawn  ThiefG
+alias  Green-Thief
+health 10
+item Meat
+coords -220 170
+at 660
+
+wait
+at 440
+
+spawn orc
+map   2
+health  66
+coords 500 175
+at 800
+
+wait
+at 800
+
+spawn  woman
+map    2
+coords	400 191
+item Book
+at 1100
+
+spawn orc
+map   2
+coords 520 170
+at 1444
+
+
+spawn   vanity
+coords 520 210 
+at 1444
+
+
+spawn   lizard
+coords -220 220 
+health 90
+at 1444
+
+
+wait
+at 1444
+
+
+
+spawn	Saxon
+aggression 33
+health 350
+map    1
+coords	500 180
+at	1580
+
+
+
+spawn	Saxon
+aggression 33
+health 350
+map    1
+coords	-220 180
+at	1580
+
+spawn orc
+map   2
+coords -200 222
+health 70
+at 1580
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

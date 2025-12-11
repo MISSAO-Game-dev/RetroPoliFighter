@@ -1,0 +1,219 @@
+#Fortezza Abbandonata#
+#Secondo Branch#
+
+bossmusic	data/music/boss.bor
+music		data/music/boss.bor
+background	data/bgs/live8b/normal.gif  
+panel		data/bgs/live8b/normal.gif  
+frontpanel	data/bgs/live8b/front.gif 
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+
+ 
+wall    -804 237 5 105 1935 1835 214 40
+
+
+spawn   luce
+coords	400 250
+at 0
+
+spawn   luce
+coords	900 250
+at 0
+
+spawn   luce
+coords	1400 250
+at 0
+
+spawn   luce
+coords	1900 250
+at 0
+
+spawn   luce
+coords	2400 250
+at 0
+
+
+spawn Skeleton 
+coords	300 205
+health  66
+at 0
+
+spawn Skeleton 
+map   3
+coords	300 235
+health  66
+at 0
+
+spawn   Skeleton
+map     2
+coords	-222 125
+health  80
+at 0
+
+
+wait
+at 0
+
+spawn   Spear
+alias Spear-Man
+health 100
+map 3
+coords	600 180
+at 150
+
+spawn Skeleton 
+map   3
+health 60
+coords	222 235
+at 150
+
+
+wait
+at 160
+
+
+spawn   wizard
+health 50
+coords -220 175
+at 180
+
+
+
+spawn Skeleton 
+map   1
+coords 200 215 
+at 180
+
+
+
+wait
+at 200
+
+
+spawn   Hening
+alias Heninger
+map    3
+coords	520 200
+health  52
+at 350
+
+spawn   Moan
+alias Long-Moan
+map    3
+coords	520  235
+health  60
+at 350
+
+wait
+at 440
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 240
+at 780
+
+spawn   Poncho
+alias Pancho
+map    2
+coords	208 125
+health  66
+coords 500 175
+at 770
+
+spawn Skeleton 
+map   3
+health  80
+coords 200 215 
+at 770
+
+wait
+at 900
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 180
+at 933
+
+spawn   Poncho
+alias Pancho
+map    3
+coords 520 180 
+at 934
+
+spawn Skeleton 
+map   3
+coords 200 215 
+health 90
+at 935
+
+
+wait
+at 1200
+
+
+
+spawn	Armor
+alias  bitter-knight
+aggression 33
+health 200
+map    2
+coords	500 175
+at	1550
+
+
+
+spawn	Armor
+alias  bitter-knight
+aggression 33
+health 200
+map    3
+coords	520 180
+at	1580
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

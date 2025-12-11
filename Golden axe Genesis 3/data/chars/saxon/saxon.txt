@@ -1,0 +1,236 @@
+name	Saxon
+health	300
+speed	3
+type	enemy
+
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+running 23	3.9	2.80	1	1
+icon	data/chars/Saxon/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 72
+remap	data/chars/Saxon/idle1.gif   data/chars/Saxon/alter1.gif
+remap	data/chars/Saxon/idle1.gif   data/chars/Saxon/alter2.gif
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	71 91 42 88
+	delay	14
+	frame	data/chars/Saxon/idle1.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	69 99 47 77
+	delay   18
+	frame	data/chars/Saxon/wk0.gif
+	frame	data/chars/Saxon/wk1.gif
+	frame	data/chars/Saxon/wk2.gif
+
+
+anim RUN
+	loop	1
+	offset	92 172
+	bbox	69 99 47 77
+	delay   13
+        frame	data/chars/Saxon/wk0.gif
+	frame	data/chars/Saxon/wk1.gif
+	frame	data/chars/Saxon/wk2.gif
+
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	69 99 47 77
+	frame	data/chars/Saxon/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/Saxon/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/Saxon/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/Saxon/rise.gif
+
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	bbox	69 99 47 77
+	delay   22
+	frame	data/chars/Saxon/a101.gif
+	delay  19
+	attack  116 111 43 50 10 1 1 0 18
+	frame	data/chars/Saxon/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Saxon/a103.gif
+	
+anim jumpattack
+	sound   data/sounds/jump.wav
+	bbox	0 0 0 0
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+
+	loop	0
+	delay	18
+	offset	92 172
+	delay   15
+	frame	data/chars/Saxon/jump.gif
+	attack  115 90 24 32 9 1 1 0 18
+	delay  25
+	frame	data/chars/Saxon/jump2.gif
+	frame	data/chars/Saxon/jump2.gif
+	delay   10
+	frame	data/chars/Saxon/jump.gif
+
+anim runattack
+	sound   data/sounds/punch.wav
+        loop	0
+	delay   3
+	offset	88 169
+	bbox	71 91 42 88
+        move   5
+	frame	data/chars/Saxon/spalla.gif
+        move   6
+	offset	88 170
+	attack  124 119 11 32 5 1 1 0 18
+	frame	data/chars/Saxon/spalla.gif
+        move   7
+	offset	88 171
+	frame	data/chars/Saxon/spalla.gif
+        move   8
+	offset	88 172
+	frame	data/chars/Saxon/spalla.gif
+        move   8
+	frame	data/chars/Saxon/spalla.gif
+        move   8
+	frame	data/chars/Saxon/spalla.gif
+        move   7
+	frame	data/chars/Saxon/spalla.gif
+        move   6
+	frame	data/chars/Saxon/spalla.gif
+        move   5
+	frame	data/chars/Saxon/spalla.gif
+        move   4
+	frame	data/chars/Saxon/spalla.gif
+        move   4
+	offset	88 172
+	frame	data/chars/Saxon/spalla.gif
+        move   3
+	offset	88 171
+	frame	data/chars/Saxon/spalla.gif
+        delay  5
+	offset	88 170
+	frame	data/chars/Saxon/spalla.gif
+	offset	88 169
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Saxon/spalla.gif
+
+
+anim bdie
+     sound       data/sounds/GAgrido4.wav
+	loop	0
+	offset	92 172
+	bbox	69 99 47 77
+	delay	12
+	frame	data/chars/Saxon/muti1.gif
+	frame	data/chars/Saxon/muti2.gif
+	frame	data/chars/Saxon/muti3.gif
+	frame	data/chars/Saxon/muti4.gif
+	frame	data/chars/Saxon/muti5.gif
+	frame	data/chars/Saxon/muti6.gif
+	frame	data/chars/Saxon/muti7.gif
+	frame	data/chars/Saxon/muti8.gif
+	frame	data/chars/Saxon/muti9.gif
+	frame	data/chars/Saxon/muti6.gif
+	frame	data/chars/Saxon/muti7.gif
+	frame	data/chars/Saxon/muti8.gif
+	frame	data/chars/Saxon/muti9.gif
+	frame	data/chars/Saxon/muti6.gif
+	frame	data/chars/Saxon/muti7.gif
+	frame	data/chars/Saxon/muti8.gif
+	frame	data/chars/Saxon/muti9.gif
+	frame	data/chars/Saxon/muti6.gif
+	frame	data/chars/Saxon/muti7.gif
+	frame	data/chars/Saxon/muti8.gif
+	frame	data/chars/Saxon/muti9.gif
+	frame	data/chars/Saxon/muti6.gif
+	frame	data/chars/Saxon/muti7.gif
+	frame	data/chars/Saxon/muti8.gif
+	frame	data/chars/Saxon/muti9.gif
+	frame	data/chars/Saxon/muti6.gif
+	frame	data/chars/Saxon/muti7.gif
+	frame	data/chars/Saxon/muti8.gif
+	frame	data/chars/Saxon/muti9.gif
+	frame	data/chars/Saxon/muti10.gif
+	frame	data/chars/Saxon/muti11.gif
+                  delay   20
+	frame	data/chars/Saxon/muti15.gif
+	frame	data/chars/Saxon/muti16.gif
+	frame	data/chars/Saxon/muti15.gif
+	frame	data/chars/Saxon/muti16.gif
+	frame	data/chars/Saxon/muti15.gif
+	frame	data/chars/Saxon/muti16.gif
+	frame	data/chars/Saxon/muti15.gif
+	frame	data/chars/Saxon/muti16.gif
+	frame	data/chars/Saxon/muti15.gif
+	frame	data/chars/Saxon/muti16.gif
+subentity gold
+summonframe  1 1 1 0 
+
+anim death
+        sound       data/sounds/GAgrido3.wav
+                  loop	0
+	delay	36
+	offset	92 172
+	frame	data/chars/Saxon/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/Saxon/fall2.gif
+	frame	data/chars/Saxon/fall3.gif
+	frame	data/chars/Saxon/fall2.gif
+	frame	data/chars/Saxon/fall3.gif
+	frame	data/chars/Saxon/fall2.gif
+	frame	data/chars/Saxon/fall3.gif
+	frame	data/chars/Saxon/fall2.gif
+	frame	data/chars/Saxon/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,16 @@
+# Hit flash
+
+name	Flash2
+type	none
+shadow	0
+
+
+
+anim idle
+	loop	0
+	delay	3
+	offset	71 80
+	frame	data/chars/misc/HIT01.gif
+
+
+	

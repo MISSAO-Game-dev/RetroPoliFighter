@@ -1,0 +1,178 @@
+# Path of Fiend
+music       data/music/turtle.bor
+bossmusic   data/music/boss.bor
+
+background  data/bgs/fiend/stg4bg.gif
+
+panel       data/bgs/fiend/stg4.gif none none
+
+order	a
+
+settime 0
+notime  1
+
+
+
+# player1 spawn position
+spawn1  159 100
+spawn2  159 120
+spawn3  159 140
+spawn3  139 150
+
+
+# walls/platforms 
+wall -1000 390 0 0 1572 1572 40 5000 
+
+wall 315 313 0 68 320 320 100 5000  #house
+wall 503 360 0 34 154 154 48 96 #bridge
+wall 479 360 0 34 100 100 48 48 #wood stair
+
+wall 590 290 0 0 2000 2000 600 5000
+
+wall 1068 385 0 60 1000 1000 96 178 #stair 3
+wall 882 385 0 60 1000 1000 96 138 #stair 2
+wall 593 385 0 80 1000 1000 96 96 #stair 1
+
+hole 540 1000 0 0 2000 2000 1000
+
+
+
+scrollz 104 120
+at 0
+
+spawn Orc
+Map   2
+coords 540 320
+at 0
+
+spawn hening
+Alias heninger
+map 1
+coords 328 280
+aggression 50
+at 0
+
+spawn Spear
+Alias Spear-Man
+map 1
+coords -80 340
+aggression 50
+at 100
+
+spawn moan
+alias  Long-Moan
+map 3
+coords -90 320
+aggression 40
+at 100
+
+wait
+at 100
+
+
+
+spawn skeleton
+map 2
+coords 124 324 
+at 600
+
+
+spawn skeleton
+map  3
+coords 212 344 
+at 630
+
+
+wait
+at 630
+
+scrollz 0 120
+at 700
+
+
+
+
+spawn skeleton
+coords 126 304 
+at 790
+
+
+
+
+spawn skeleton
+map   1
+coords 275 354 
+at 800
+
+
+scrollz 16 16
+at 800
+
+wait
+at 800
+
+spawn Wizard
+map   3
+coords 540 300
+at 820
+
+spawn thief
+alias Blue-Thief
+health 10
+item  potion
+coords 500 354 
+at 820
+
+wait
+at 820
+
+
+
+spawn   lizard
+coords 482 328 208
+at 1000
+
+spawn Orc
+map  3
+aggression 33
+coords 460 358 208
+at 1010
+
+wait
+at 1010
+
+group 2 2
+at 1056
+
+spawn   vanity
+health 48
+aggression 100
+coords 504 368 208
+at 1056
+
+
+spawn skeleton
+coords 250 352 
+at 1056
+
+spawn Sword
+coords 429 342 208
+at 1056
+
+
+
+spawn Saxon
+map   2
+coords 505 328 
+at 1056
+
+
+spawn Dogbeast
+Alias Dog-Beast
+map 2
+coords 449 311
+at 1056
+
+
+group 2 100
+at 1056

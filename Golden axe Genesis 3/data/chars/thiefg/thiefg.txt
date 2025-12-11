@@ -1,0 +1,138 @@
+name	thiefg
+health	10
+speed	10
+type	enemy
+nomove flip
+shadow 0
+noquake 1
+nodieblink  2
+dust    dust
+falldie 1
+icon	data/chars/thiefg/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+
+
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	64 131 40 49
+	delay	16
+	frame	data/chars/thiefg/idle0.gif
+	frame	data/chars/thiefg/idle1.gif
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	64 131 40 49
+	delay   11
+	frame	data/chars/thiefg/wk1.gif
+	frame	data/chars/thiefg/wk2.gif
+	frame	data/chars/thiefg/wk3.gif
+
+
+
+anim pain
+                   sound       data/sounds/GAthief1.wav
+	loop	0
+	delay	6
+	bbox	64 131 40 49
+	offset	92 172
+	frame	data/chars/thiefg/pain1.gif
+	frame	data/chars/thiefg/pain1.gif
+	delay   35
+	frame	data/chars/thiefg/pain1.gif
+subentity bread
+summonframe  1 1 1 0  
+
+anim fall
+                   sound       data/sounds/GAthief1.wav
+                   loop	0
+	delay	3
+	offset	92 172
+	frame	data/chars/thiefg/pain1.gif
+	attack  0 0 0 0 0 0
+	frame	data/chars/thiefg/pain1.gif
+subentity bread
+summonframe  1 1 1 0  
+
+         	
+
+
+anim rise
+loop	0
+	offset	92 172
+	delay	2
+	frame	data/chars/thiefg/idle0.gif
+	
+
+
+anim death
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	64 131 40 49
+	frame	data/chars/thiefg/pain1.gif
+
+	frame	data/chars/thiefg/pain1.gif
+
+	frame	data/chars/thiefg/pain1.gif
+                   sound       data/sounds/GAthief2.wav
+
+	delay   2
+	frame	data/chars/thiefg/wk1.gif
+                  move       11
+
+	frame	data/chars/thiefg/wk2.gif
+	frame	data/chars/thiefg/wk3.gif
+
+	frame	data/chars/thiefg/wk1.gif
+                  move       11
+
+	frame	data/chars/thiefg/wk2.gif
+	frame	data/chars/thiefg/wk3.gif
+	offset	92 172
+frame	data/chars/thiefg/wk1.gif
+                  move       11
+
+	frame	data/chars/thiefg/wk2.gif
+	frame	data/chars/thiefg/wk3.gif
+	offset	92 172
+frame	data/chars/thiefg/wk1.gif
+                  move       11
+
+	frame	data/chars/thiefg/wk2.gif
+	frame	data/chars/thiefg/wk3.gif
+	offset	92 172
+frame	data/chars/thiefg/wk1.gif
+                  move       11
+
+	frame	data/chars/thiefg/wk2.gif
+	frame	data/chars/thiefg/wk3.gif
+
+frame	data/chars/thiefg/wk1.gif
+                  move       11
+
+	frame	data/chars/thiefg/wk2.gif
+	frame	data/chars/thiefg/wk3.gif
+
+frame	data/chars/thiefg/wk1.gif
+                  move       11
+
+	frame	data/chars/thiefg/wk2.gif
+	frame	data/chars/thiefg/wk3.gif
+frame	data/chars/thiefg/wk1.gif
+                  move       11
+	offset	82 173
+	frame	data/chars/thiefg/wk2.gif
+	frame	data/chars/thiefg/wk3.gif
+
+frame	data/chars/thiefg/wk1.gif
+                  move       11
+
+	frame	data/chars/thiefg/wk2.gif
+	frame	data/chars/thiefg/wk3.gif
+

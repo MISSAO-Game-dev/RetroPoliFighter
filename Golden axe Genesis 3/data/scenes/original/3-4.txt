@@ -1,0 +1,6 @@
+#	music		[path] [loop]		# BOR file to play
+#	animation	[path] [x] [y]		# GIF animation to play
+#	silence					# Stop music
+
+music       data/music/oldmap.bor     0
+animation	data/scenes/original/3-4.gif  -90 -22 0 1

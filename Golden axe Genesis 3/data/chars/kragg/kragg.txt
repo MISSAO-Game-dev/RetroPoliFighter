@@ -1,0 +1,358 @@
+name	   Kragg
+health	   300
+speed   2
+type	   player
+shadow	   0
+mp         80
+falldie 1
+smartbomb 90 0 20 6
+nodieblink  2
+noquake    1
+makeinv    5
+jumpheight  3.44
+running 19	3.44	2	1	1
+dust    dust
+playshotno sp
+atchain    1 1 2 3 0 
+weapons    Kragg1 Kragg2 Kragg3
+icon	   data/chars/Kragg/icon.gif
+iconw	   data/chars/Kragg/icon.gif
+icondie    data/chars/Kragg/icond.gif
+iconpain    data/chars/Kragg/icond.gif
+com            d d a   freespecial
+com            b b a   freespecial2
+com            d f a   freespecial3
+gfxshadow 1
+
+
+
+
+#-------Select screen!
+
+anim waiting
+	sound   data/sounds/beep2.wav
+	 loop       0
+	 delay      1
+	 offset     100 250
+         frame      data/chars/Kragg/sel01.gif
+
+anim select
+	 loop       0
+	 delay      33
+	 offset     100 250
+         sound  data/sounds/beep2.wav
+	 delay      5
+         frame      data/chars/Kragg/sel01.gif
+	 delay      5
+         frame      data/chars/Kragg/sel02.gif
+	 delay      33
+         frame      data/chars/Kragg/sel03.gif
+	 delay      33
+         
+
+
+#-------Moves
+
+anim idle
+	loop	1
+	delay	17
+	offset	92 172
+	bbox	75 109 42 68
+	frame	data/chars/Kragg/idle.gif
+	
+
+anim walk
+	loop	1
+	delay	22
+	offset	92 172
+	bbox	75 109 42 68
+	frame	data/chars/Kragg/wk01.gif
+	frame	data/chars/Kragg/wk02.gif
+	frame	data/chars/Kragg/wk03.gif
+	frame	data/chars/Kragg/wk04.gif
+
+
+
+
+
+anim run
+
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	75 109 42 68
+	frame	data/chars/Kragg/run1.gif
+	frame	data/chars/Kragg/run2.gif
+	frame	data/chars/Kragg/run3.gif
+
+
+
+
+anim RUNATTACK
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   13
+	offset	92 172
+	bbox	75 109 42 68
+	frame	data/chars/Kragg/spalla.gif
+	jumpframe	data/chars/Kragg/spalla2.gif 1 1 0
+	attack  105 120 40 38 15 1 1 0 18
+	frame	data/chars/Kragg/spalla3.gif
+	frame	data/chars/Kragg/spalla.gif
+
+
+anim get
+	loop	0
+	offset	92 172
+	delay  13
+	frame	data/chars/Kragg/rise.gif
+
+
+anim attack1 
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	75 109 42 68
+	frame	data/chars/Kragg/a101.gif
+	attack  112 120 23 32 13 0 0 0 12
+	frame	data/chars/Kragg/a102.gif
+	frame	data/chars/Kragg/a102.gif
+	frame	data/chars/Kragg/a101.gif
+	attack  0 0 0 0 0 0 0 0 0 
+
+anim attack2
+	loop	0
+	delay	10
+	offset	92 172
+	frame	data/chars/Kragg/a201.gif
+	bbox	75 109 42 68 
+	frame	data/chars/Kragg/a202.gif
+	attack  108 119 27 24 14 0 0 0 15
+	frame	data/chars/Kragg/a201.gif
+	frame	data/chars/Kragg/a201.gif
+	attack  0 0 0 0 0 0 0 0 0 0  
+	
+
+
+anim attack3
+	loop	0
+	delay	11
+	offset	92 172
+	bbox	75 109 42 68
+	frame	data/chars/Kragg/a401.gif
+	attack  100 137 27 24 22 1 1 0 18
+	frame	data/chars/Kragg/a402.gif
+
+	frame	data/chars/Kragg/a402.gif
+	frame	data/chars/Kragg/a401.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+
+anim special
+energycost 79 1 0
+	loop	0
+	offset	92 172
+	sound   data/sounds/Kragg4.wav
+	delay   10
+	frame	data/chars/Kragg/mg01.gif
+	frame	data/chars/Kragg/mg02.gif
+	frame	data/chars/Kragg/mg03.gif
+	frame	data/chars/Kragg/mg04.gif
+	frame	data/chars/Kragg/mg05.gif
+	frame	data/chars/Kragg/mg06.gif
+	frame	data/chars/Kragg/mg09.gif
+	frame	data/chars/Kragg/mg07.gif
+	frame	data/chars/Kragg/mg08.gif
+	frame	data/chars/Kragg/mg07.gif
+	frame	data/chars/Kragg/mg08.gif
+	frame	data/chars/Kragg/mg07.gif
+	frame	data/chars/Kragg/mg08.gif
+	frame	data/chars/Kragg/mg07.gif
+	frame	data/chars/Kragg/mg09.gif
+	frame	data/chars/Kragg/mg06.gif
+	frame	data/chars/Kragg/mg10.gif
+	frame	data/chars/Kragg/mg11.gif
+	frame	data/chars/Kragg/mg12.gif
+	frame	data/chars/Kragg/mg13.gif
+	frame	data/chars/Kragg/mg11.gif
+	frame	data/chars/Kragg/mg12.gif
+	frame	data/chars/Kragg/mg13.gif
+	frame	data/chars/Kragg/mg11.gif
+	frame	data/chars/Kragg/mg12.gif
+	frame	data/chars/Kragg/mg13.gif
+	frame	data/chars/Kragg/mg11.gif
+	frame	data/chars/Kragg/mg12.gif
+	frame	data/chars/Kragg/mg13.gif
+	frame	data/chars/Kragg/mg11.gif
+	frame	data/chars/Kragg/mg12.gif
+	frame	data/chars/Kragg/mg13.gif
+	frame	data/chars/Kragg/mg10.gif
+	
+
+anim freespecial
+              sound   data/sounds/Kragg1.wav
+energycost 7 2 0
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	11
+	offset	92 172
+	bbox	0 0 0 0
+	delay   10
+	frame	data/chars/Kragg/fr01.gif
+	frame	data/chars/Kragg/fr06.gif
+	frame	data/chars/Kragg/fr01.gif
+	frame	data/chars/Kragg/fr06.gif
+	frame	data/chars/Kragg/fr02.gif
+	frame	data/chars/Kragg/fr04.gif
+	burn 34 151 123 57 28 1 
+	frame	data/chars/Kragg/fr05.gif
+	frame	data/chars/Kragg/fr03.gif
+	frame	data/chars/Kragg/fr03.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+
+
+
+
+anim freespecial2
+energycost 9 2 0
+                   loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay   9
+hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	sound   data/sounds/Kragg5.wav
+	frame	data/chars/Kragg/mgc01.gif
+	frame	data/chars/Kragg/mgc02.gif
+	frame	data/chars/Kragg/mgc01.gif
+	frame	data/chars/Kragg/mgc02.gif
+	frame	data/chars/Kragg/mgb03.gif
+        move 15
+	frame	data/chars/Kragg/mgc03.gif
+	burn 97 79 66 59 27 1 
+	frame	data/chars/Kragg/mgb05.gif
+	frame	data/chars/Kragg/mgc04.gif
+	frame	data/chars/Kragg/mgc03.gif
+	frame	data/chars/Kragg/mgc04.gif
+	frame	data/chars/Kragg/mgb05.gif
+	frame	data/chars/Kragg/mgb05.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+	
+
+
+anim freespecial3
+energycost 2 2 0
+hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	sound   data/sounds/Kragg3.wav
+	loop	0
+	offset	92 172
+	bbox	75 109 42 68
+	delay   12
+	frame	data/chars/Kragg/mgb01.gif
+	frame	data/chars/Kragg/mgb02.gif
+	burn 97 79 66 59 13 0 0 0 18
+	frame	data/chars/Kragg/mgb03.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Kragg/mgb04.gif
+	burn 97 79 66 59 13 1 0 0 18
+	frame	data/chars/Kragg/mgb05.gif
+	frame	data/chars/Kragg/mgb05.gif
+	frame	data/chars/Kragg/mgb05.gif
+
+
+	
+
+
+
+
+anim jump
+	loop	0
+	delay	17
+	offset	92 172
+	frame	data/chars/Kragg/ju1.gif
+	frame	data/chars/Kragg/ju1.gif
+	frame	data/chars/Kragg/ju1.gif
+	bbox	63 99 41 79
+
+
+
+
+
+
+
+anim jumpattack
+	sound   data/sounds/punch.wav
+	loop	0
+	delay	17
+	offset	92 172
+	bbox	75 109 42 68
+	frame	data/chars/Kragg/ak1.gif
+	delay   10
+	attack  108 147 41 32 10 1 0 0 25
+	frame	data/chars/Kragg/ak2.gif	
+                  frame	data/chars/Kragg/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+anim jumpattack2
+	sound   data/sounds/punch.wav
+	loop	0
+	delay	17
+	offset	92 172
+	bbox	75 109 42 68
+	frame	data/chars/Kragg/ak1.gif
+	delay   10
+	attack  108 147 41 32 10 1 0 0 25
+	frame	data/chars/Kragg/ak2.gif	
+                  frame	data/chars/Kragg/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+anim pain
+	loop	0
+	delay   5
+	offset	92 172
+	bbox	75 109 42 68
+	frame	data/chars/Kragg/pain.gif
+	offset	87 172
+	frame	data/chars/Kragg/pain2.gif
+	offset	92 172
+	delay   30
+	frame	data/chars/Kragg/pain.gif
+
+
+anim fall
+	loop	0
+	offset	92 172
+	delay  34
+	frame	data/chars/Kragg/fall1.gif
+	delay   20
+	frame	data/chars/Kragg/fall2.gif
+
+
+
+
+anim rise
+	loop	0
+	offset	92 172
+	delay   20
+	frame	data/chars/Kragg/fall2.gif
+	delay	12
+	frame	data/chars/Kragg/rise.gif
+
+
+anim death
+	sound   data/sounds/kragg2.wav
+	loop	0
+	offset	92 172
+	bbox	63 99 41 79
+	delay	34
+	frame	data/chars/Kragg/rise.gif
+	frame	data/chars/Kragg/fall2.gif
+
+
+
+
+
+

@@ -1,0 +1,149 @@
+name	lizard
+health	100
+speed	1
+type	enemy
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+icon	data/chars/lizard/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+
+
+palette	data/chars/lizard/idle0.gif   
+
+
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	81 117 29 54
+	delay	14
+	frame	data/chars/lizard/idle0.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	81 117 29 54
+	delay   18
+	frame	data/chars/lizard/wk0.gif
+	frame	data/chars/lizard/wk1.gif
+	frame	data/chars/lizard/wk2.gif
+	frame	data/chars/lizard/wk3.gif
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	81 117 29 54
+	frame	data/chars/lizard/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/lizard/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/lizard/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/lizard/rise.gif
+
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	sound   data/sounds/punch.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	81 117 29 54
+	delay   15
+	frame	data/chars/lizard/a101.gif
+	attack  101 126 37 17 10
+	frame	data/chars/lizard/a102.gif
+	attack  0
+	frame	data/chars/lizard/a103.gif
+	frame	data/chars/lizard/a201.gif
+	attack  101 126 37 17 10 1
+	frame	data/chars/lizard/a202.gif
+	attack  0 
+	frame	data/chars/lizard/a203.gif
+
+
+
+
+
+anim bdie
+     sound       data/sounds/bug.wav
+	loop	0
+	offset	92 172
+	bbox	81 117 29 54
+	delay	13
+	frame	data/chars/lizard/muti1.gif
+	frame	data/chars/lizard/muti2.gif
+	frame	data/chars/lizard/muti3.gif
+	frame	data/chars/lizard/muti4.gif
+	frame	data/chars/lizard/muti5.gif
+	frame	data/chars/lizard/muti6.gif
+                  delay   20
+	frame	data/chars/lizard/muti7.gif
+	frame	data/chars/lizard/muti8.gif
+	frame	data/chars/lizard/muti7.gif
+	frame	data/chars/lizard/muti8.gif
+	frame	data/chars/lizard/muti7.gif
+	frame	data/chars/lizard/muti8.gif
+	frame	data/chars/lizard/muti7.gif
+	frame	data/chars/lizard/muti8.gif
+	frame	data/chars/lizard/muti7.gif
+	frame	data/chars/lizard/muti8.gif
+subentity bronze
+summonframe  1 1 1 0
+
+
+
+anim death
+     sound       data/sounds/bug.wav
+                  loop	0
+	delay	111
+	offset	92 172
+	frame	data/chars/lizard/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/lizard/fall2.gif
+	frame	data/chars/lizard/fall3.gif
+	frame	data/chars/lizard/fall2.gif
+	frame	data/chars/lizard/fall3.gif
+	frame	data/chars/lizard/fall2.gif
+	frame	data/chars/lizard/fall3.gif
+	frame	data/chars/lizard/fall2.gif
+	frame	data/chars/lizard/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

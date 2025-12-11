@@ -1,0 +1,103 @@
+#The Duel: Obscure Grave#
+
+
+music		data/music/GATD_4.bor
+background	data/bgs/TheDuel/Battle13/normal.gif  
+panel    	data/bgs/TheDuel/Battle13/normal.gif  
+
+
+
+
+hole -80
+hole 300
+
+
+order	a
+
+
+spawn1  60 80
+spawn2  55 80
+spawn3  50 80
+spawn4  45 80
+
+
+
+spawn    Skeleton
+Aggression 40
+health   200
+coords	290 210
+at	0
+
+
+
+spawn    Skeleton
+Aggression 40
+health   200
+map          1
+coords	260 170
+at	0
+
+group   2 2
+at      0
+
+spawn    Skeleton
+Aggression 40
+map      2
+health   200
+coords	260 170
+at	0
+
+
+
+spawn    Skeleton
+Aggression 40
+health   200
+map          3
+coords	270 230
+at	0
+
+group   2 2
+at      0
+
+
+spawn    Skeleton
+Aggression 40
+health   200
+coords	290 210
+at	0
+
+spawn    Skeleton
+Aggression 40
+health   200
+map          1
+coords	260 170
+at	0
+
+group   2 2
+at      0
+
+spawn    Skeleton
+Aggression 40
+map      2
+health   200
+coords	260 170
+at	0
+
+
+
+spawn    Skeleton
+Aggression 40
+health   200
+map          3
+coords	270 230
+at	0
+
+
+
+
+
+
+
+
+
+

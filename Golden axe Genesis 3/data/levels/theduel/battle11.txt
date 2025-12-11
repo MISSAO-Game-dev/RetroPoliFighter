@@ -1,0 +1,105 @@
+#The Duel: Defend the Village#
+
+
+music		data/music/stage1.bor
+background	data/bgs/TheDuel/Battle11/normal.gif  
+panel    	data/bgs/TheDuel/Battle11/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+spawn    woman
+health   1
+item    Meat
+coords	310 211
+at	0
+
+spawn    woman
+map      1
+health   1
+item    Book
+coords	210 201
+at	0
+
+
+spawn    woman
+map      2
+health   1
+item    Potion
+coords	90 221
+at	0
+
+spawn    Soldier
+health   1
+item    Bread
+coords	245 128
+at	0
+
+spawn    Moan
+Alias  Long-Moan
+Aggression 40
+health   200
+coords	200 131
+at	0
+
+
+spawn    Moan
+Alias  Long-Moan
+Aggression 40
+health   200
+coords	67 131
+at	0
+
+group   2 2
+at      0
+
+
+spawn    Moan
+Alias  Long-Moan
+Aggression 40
+health   200
+coords	300 131
+at	0
+
+
+
+spawn    Moan
+Alias  Long-Moan
+Aggression 40
+health   200
+coords	300 131
+at	0
+
+spawn    Vanity
+Aggression 40
+health   200
+coords	-100 171
+at	0
+
+
+
+spawn    Lizard
+Aggression 40
+health   200
+coords	700 171
+at	0
+
+
+
+
+
+
+
+
+

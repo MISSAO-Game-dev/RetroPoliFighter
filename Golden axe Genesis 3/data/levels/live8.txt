@@ -1,0 +1,158 @@
+#Barca#
+
+bossmusic	data/music/boss.bor
+music		data/music/GATD_3.bor
+water		data/bgs/live8/acqua.gif   1
+background	data/bgs/live8/inv.gif
+panel		data/bgs/live8/normal.gif  
+rock 1
+
+
+spawn1  64 50
+spawn2  64 60
+spawn3  64 50
+spawn4  64 60
+
+order	a
+
+
+
+
+wall 120 220 100 0 849 713 170 330
+
+
+
+
+
+
+
+spawn   lizard
+coords	-206 125
+health  66
+at 0
+
+spawn  Clawman
+alias  Claw-man
+coords	-333 125
+health  66
+at 0
+
+
+spawn   moan
+alias Long-Moan
+map    2
+coords	-200 130
+health  66
+at 0
+
+group   2 2
+at wait
+
+spawn  Clawman
+alias  Claw-man
+map    1
+coords	-201 125
+health  66
+at 11
+
+group   2 2
+at      0
+
+
+
+
+spawn   lizard
+health 50
+coords -200 125
+at 0
+
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords -520 130 
+at 0
+
+spawn  Clawman
+alias  Claw-man
+coords	-520 122
+health  16
+at 0
+
+group   2 2
+at      0
+
+
+spawn   Hening
+alias Heninger
+map 3
+coords	-520 130
+health  52
+at 0
+
+spawn   Moan
+alias Long-Moan
+coords	-520 122
+health  50
+at 0
+
+group   2 2
+at      0
+
+spawn Wizard
+map 3
+coords -500 132
+at 0
+
+spawn Wizard
+map  2
+coords -500 122
+at 0
+
+group   2 2
+at      0
+
+
+
+spawn   lizard
+health 60
+coords -520 130
+at 0
+
+
+group   2 2
+at      0
+
+
+
+spawn	Bad 
+alias Bad-Brother
+map 2
+health 200
+aggression 33
+coords	-200 130
+at	0
+
+
+spawn	Dogbeast
+alias Dog-Beast
+map  3
+health 200 
+aggression 33
+coords	-520 125
+at	0
+
+
+group   2 2
+at      0
+
+
+
+
+
+
+
+
+
+

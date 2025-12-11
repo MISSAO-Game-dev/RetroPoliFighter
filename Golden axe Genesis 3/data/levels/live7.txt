@@ -1,0 +1,235 @@
+#Beach#
+
+bossmusic	data/music/boss.bor
+music		data/music/GATD_3.bor
+background	data/bgs/live7/normal.gif  
+panel		data/bgs/live7/normal.gif  
+frontpanel	data/bgs/live7/front.gif 
+
+
+
+wall    618 244 0 129 849 713 170 40
+
+hole 1350
+
+order	a
+
+spawn   sfog
+coords	400 250
+at 0
+
+spawn   sfog
+coords	900 250
+at 0
+
+spawn   sfog
+coords	1400 250
+at 0
+
+spawn   sfog
+coords	1900 250
+at 0
+
+spawn   sfog
+coords	2400 250
+at 0
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+
+spawn   Select1
+coords	533 110
+at      0
+
+spawn   Select3
+coords	1822 143
+at      0
+
+
+spawn   lizard
+coords	-300 145
+health  100
+at 0
+
+spawn orc
+map   3
+coords	600 233
+health  100
+at 0
+
+
+wait
+at 0
+
+spawn   Spear
+alias Spear-Man
+health 100
+map 3
+coords	600 233
+at 140
+
+
+spawn   lizard
+health 60
+coords	600 230
+at 140
+
+
+wait
+at 150
+
+
+spawn   Hening2
+alias Heninger
+health  60
+coords	-208 125
+item    Sword
+at 322
+
+
+
+spawn orc
+coords 520 222 
+at 320
+
+
+
+wait
+at 340
+
+
+
+spawn   lizard
+coords	520 220
+health  52
+at 350
+
+spawn   Moan
+alias Long-Moan
+map    3
+coords	520 240
+health  60
+at 350
+
+wait
+at 440
+
+
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 240
+at 780
+
+spawn   Orc
+map    2
+health  66
+coords 500 175
+at 770
+
+spawn   wizard
+health 50
+coords 520 222
+at 770
+
+wait
+at 800
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 222
+at 864
+
+
+spawn   lizard
+coords 520 140 
+at 864
+
+
+
+
+wait
+at 901
+
+
+
+spawn   Spear
+alias Spear-Man
+aggression 33
+health 100
+map    1
+coords	-200 140
+at	970
+
+
+
+spawn amaz
+map    1
+alias Storchinaya
+aggression 33
+health 200
+map    1
+coords	-220 240
+at	990
+
+wait
+at 1100
+
+
+
+spawn   vanity
+coords	-300 145
+health  100
+at 1877
+
+spawn orc
+map   3
+coords	600 233
+health  100
+at 1878
+
+
+spawn   Spear
+alias Spear-Man
+health 100
+map 3
+coords	600 233
+at 1880
+
+
+wait
+at 1880
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

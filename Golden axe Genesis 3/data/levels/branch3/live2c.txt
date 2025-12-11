@@ -1,0 +1,243 @@
+#Strada al tramonto#
+#terzo Branch#
+
+bossmusic	data/music/boss.bor
+music		data/music/GA3Path.bor
+background	data/bgs/live2c/normal.gif  
+panel		data/bgs/live2c/normal.gif  
+frontpanel	data/bgs/live2c/front.gif 
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+
+spawn	fog
+map 1
+coords	480 251
+at	0
+
+spawn	fog
+flip 1
+map 1
+coords	510 251
+at	0
+
+spawn	fog
+map 1
+coords	1480 251
+at	0
+
+spawn	fog
+map 1
+flip 1
+coords	1510 251
+at	0
+
+spawn	fog
+map 1
+coords	2480 251
+at	0
+
+spawn	fog
+map 1
+flip 1
+coords	2510 251
+at	0
+
+spawn	fog
+map 1
+coords	3480 251
+at	0
+
+spawn	fog
+map 1
+flip 1
+coords	3510 251
+at	0
+
+
+spawn Skeleton 
+coords	300 205
+health  66
+at 0
+
+spawn Skeleton 
+map   3
+coords	300 235
+health  66
+at 0
+
+spawn   Skeleton
+map     2
+coords	-222 125
+health  80
+at 0
+
+spawn  woman
+map    2
+coords	306 220
+item Bronze
+at 0
+
+
+wait
+at 0
+
+spawn   Spear
+alias Spear-Man
+health 100
+map 3
+coords	600 180
+at 150
+
+spawn Skeleton 
+map   3
+health 60
+coords	222 235
+at 150
+
+
+wait
+at 160
+
+
+spawn   wizard
+health 50
+coords -220 175
+at 180
+
+
+
+spawn Skeleton 
+map   1
+coords 200 215 
+at 180
+
+
+
+wait
+at 200
+
+
+spawn   Hening
+alias Heninger
+map    3
+coords	520 200
+health  52
+at 350
+
+spawn   Moan
+alias Long-Moan
+map    3
+coords	520  235
+health  60
+at 350
+
+wait
+at 440
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 240
+at 780
+
+spawn   Poncho
+alias Pancho
+map    2
+coords	208 125
+health  66
+coords 500 175
+at 770
+
+spawn Skeleton 
+map   3
+health  80
+coords 200 215 
+at 770
+
+wait
+at 900
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 130
+at 933
+
+
+spawn   vanity
+coords 520 130 
+at 934
+
+spawn Skeleton 
+map   3
+coords 200 215 
+health 90
+at 935
+
+
+wait
+at 1200
+
+
+
+spawn	Bad
+alias  Brother
+aggression 33
+health 200
+map    2
+coords	500 160
+at	1550
+
+
+
+spawn	Bad
+alias  Brother
+aggression 33
+health 200
+coords	520 180
+at	1580
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

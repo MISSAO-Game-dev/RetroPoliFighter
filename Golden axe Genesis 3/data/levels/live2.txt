@@ -1,0 +1,198 @@
+#passo roccioso#
+
+bossmusic	data/music/boss.bor
+music		data/music/GATD_1.bor
+background	data/bgs/live2/normal.gif  
+panel		data/bgs/live2/normal.gif  
+frontpanel		data/bgs/live2/front.gif 
+
+
+
+
+order	a
+
+
+spawn1  64 60
+spawn2  64 80
+spawn3  64 60
+spawn4  64 80
+
+hole 700
+
+ 
+wall    -124 237 1 8 555 424 214 40
+
+
+
+
+
+
+
+
+spawn   Hening
+alias Heninger
+health 50
+coords -111 175
+at 180
+
+
+
+spawn   Moan
+alias Long-Moan
+map    3
+coords 520 170 
+at 180
+
+
+
+wait
+at 200
+
+
+spawn   Hening
+alias Heninger
+coords	520 200
+health  52
+at 350
+
+spawn amaz2
+alias Storchinaya
+item   Knife2
+health 60
+coords	-200 240
+health  60
+at 350
+
+spawn   Poncho
+alias Pancho
+coords	508 175
+health  66
+at 370
+
+wait
+at 440
+
+spawn amaz
+alias Storchinaya
+health 90
+map    2
+coords 500 275
+at 770
+
+spawn   Poncho
+alias Pancho
+map    2
+coords	208 175
+health  66
+coords 500 175
+at 780
+
+spawn Moan 
+alias Long-Moan
+map   3
+coords	-208 175
+health  66
+at 780
+
+
+
+wait
+at 800
+
+
+
+spawn   vanity
+health 60
+coords 520 130
+at 864
+
+spawn   Poncho
+alias Pancho
+map    3
+coords 520 130 
+at 864
+
+spawn   Hening
+alias Heninger
+map    2
+coords	520 200
+health  72
+at 864
+
+
+wait
+at 901
+
+
+
+spawn	Dogbeast
+health 100
+aggression 33
+coords	500 160
+at	970
+
+
+
+spawn	Dogbeast
+health 200
+aggression 33
+map    2
+coords	520 180
+at	990
+
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 20
+coords -200 240
+at 990
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 20
+coords 700 210
+at 990
+
+spawn ThiefG
+alias Green-Thief
+item Meat
+health 10
+coords -220 180
+at 990
+
+wait
+at 1100
+
+
+spawn   moan
+alias Long-Moan
+coords	226 159
+health  66
+at 1400
+
+wait
+at 1440
+
+
+spawn   moan
+alias Long-Moan
+coords	280 159
+health  66
+at 1410
+
+wait
+at 1425
+
+spawn   moan
+alias Long-Moan
+coords	266 159
+health  66
+at 1475
+
+wait
+at 1485
+
+
+

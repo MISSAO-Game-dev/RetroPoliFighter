@@ -1,0 +1,234 @@
+name	Genesis
+health	700
+speed	3
+type	enemy
+subtype chase
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+running 23	3.9	2.80	1	1
+icon	data/chars/Genesis/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+
+aggression 88
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	78 95 58 67
+	delay	14
+	frame	data/chars/Genesis/idle.gif
+	frame	data/chars/Genesis/idle1.gif
+	frame	data/chars/Genesis/idle2.gif
+	frame	data/chars/Genesis/idle3.gif
+	frame	data/chars/Genesis/idle2.gif
+	frame	data/chars/Genesis/idle1.gif
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	78 95 58 67
+	delay   18
+	frame	data/chars/Genesis/idle.gif
+	frame	data/chars/Genesis/idle1.gif
+	frame	data/chars/Genesis/idle2.gif
+	frame	data/chars/Genesis/idle3.gif
+	frame	data/chars/Genesis/idle2.gif
+	frame	data/chars/Genesis/idle1.gif
+
+
+anim RUN
+	loop	1
+	offset	92 172
+	bbox	78 95 58 67
+	delay   13
+	frame	data/chars/Genesis/idle.gif
+	frame	data/chars/Genesis/idle1.gif
+	frame	data/chars/Genesis/idle2.gif
+	frame	data/chars/Genesis/idle3.gif
+	frame	data/chars/Genesis/idle2.gif
+	frame	data/chars/Genesis/idle1.gif
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	78 95 58 67
+	frame	data/chars/Genesis/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/Genesis/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/Genesis/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/Genesis/rise.gif
+
+anim block
+	loop    0
+	delay   2
+	offset	88 172
+	bbox	73 127 44 52
+                  delay  22
+	frame	data/chars/Genesis/para.gif
+
+anim attack1
+	sound   data/sounds/punch.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	78 95 58 67
+	delay   22
+	frame	data/chars/Genesis/a101.gif
+	attack  121 106 34 33 10 0 
+	frame	data/chars/Genesis/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Genesis/a103.gif
+
+	
+
+anim attack2
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   9
+	offset	88 172
+	bbox	0 0 0 0
+                 delay   22
+	frame	data/chars/Genesis/a201.gif
+	blast 111 132 43 22 20
+	frame	data/chars/Genesis/a202.gif
+
+anim runattack
+	sound   data/sounds/punch.wav
+        loop	0
+	delay   3
+	offset	88 169
+	bbox	71 91 42 88
+        move   5
+	frame	data/chars/Genesis/spalla.gif
+        move   6
+	offset	88 170
+	attack  124 119 11 32 5 1 
+	frame	data/chars/Genesis/spalla.gif
+        move   7
+	offset	88 171
+	frame	data/chars/Genesis/spalla.gif
+        move   8
+	offset	88 172
+	frame	data/chars/Genesis/spalla.gif
+        move   8
+	frame	data/chars/Genesis/spalla.gif
+        move   8
+	frame	data/chars/Genesis/spalla.gif
+        move   7
+	frame	data/chars/Genesis/spalla.gif
+        move   6
+	frame	data/chars/Genesis/spalla.gif
+        move   5
+	frame	data/chars/Genesis/spalla.gif
+        move   4
+	frame	data/chars/Genesis/spalla.gif
+        move   4
+	offset	88 172
+	frame	data/chars/Genesis/spalla.gif
+        move   3
+	offset	88 171
+	frame	data/chars/Genesis/spalla.gif
+        delay  5
+	offset	88 170
+	frame	data/chars/Genesis/spalla.gif
+	offset	88 169
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Genesis/spalla.gif
+
+anim special
+             sound   data/sounds/tuono.wav
+	loop	0
+	offset	88 172
+	bbox	0 0 0 0
+                 delay   10
+	frame	data/chars/Genesis/super01.gif
+	frame	data/chars/Genesis/super02.gif
+	frame	data/chars/Genesis/super03.gif
+	blast 5 4 186 142 20
+	frame	data/chars/Genesis/super04.gif
+	frame	data/chars/Genesis/super05.gif
+	frame	data/chars/Genesis/super06.gif
+	frame	data/chars/Genesis/super04.gif
+	frame	data/chars/Genesis/super08.gif
+	frame	data/chars/Genesis/super04.gif
+	frame	data/chars/Genesis/super05.gif
+	frame	data/chars/Genesis/super06.gif
+	frame	data/chars/Genesis/super04.gif
+	frame	data/chars/Genesis/super08.gif
+	frame	data/chars/Genesis/super01.gif
+
+anim freespecial
+             sound   data/sounds/tuono.wav
+	loop	0
+	offset	88 172
+	bbox	0 0 0 0
+                 delay   10
+	frame	data/chars/Genesis/super01.gif
+	frame	data/chars/Genesis/super02.gif
+	frame	data/chars/Genesis/super03.gif
+	blast 5 4 186 142 20
+	frame	data/chars/Genesis/super04.gif
+	frame	data/chars/Genesis/super05.gif
+	frame	data/chars/Genesis/super06.gif
+	frame	data/chars/Genesis/super04.gif
+	frame	data/chars/Genesis/super08.gif
+	frame	data/chars/Genesis/super04.gif
+	frame	data/chars/Genesis/super05.gif
+	frame	data/chars/Genesis/super06.gif
+	frame	data/chars/Genesis/super04.gif
+	frame	data/chars/Genesis/super08.gif
+	frame	data/chars/Genesis/super01.gif
+
+
+
+anim death
+	sound   data/sounds/adder1.wav
+                  loop	0
+	delay	36
+	offset	92 172
+	frame	data/chars/Genesis/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/Genesis/fall2.gif
+	frame	data/chars/Genesis/fall3.gif
+	frame	data/chars/Genesis/fall2.gif
+	frame	data/chars/Genesis/fall3.gif
+	frame	data/chars/Genesis/fall2.gif
+	frame	data/chars/Genesis/fall3.gif
+	frame	data/chars/Genesis/fall2.gif
+	frame	data/chars/Genesis/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

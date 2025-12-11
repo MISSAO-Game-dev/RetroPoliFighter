@@ -1,0 +1,18 @@
+name	Gold
+health	0
+score	5000
+type	item
+shadow	0
+gfxshadow 1
+
+
+anim idle
+	loop	1
+	offset	85 172
+	bbox	76 157 35 24
+	delay	10
+	frame	data/chars/misc/gold1.gif
+	frame	data/chars/misc/gold2.gif
+	frame	data/chars/misc/gold3.gif
+	frame	data/chars/misc/gold4.gif
+

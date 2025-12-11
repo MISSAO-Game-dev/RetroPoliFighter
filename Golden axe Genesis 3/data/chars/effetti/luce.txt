@@ -1,0 +1,24 @@
+name	luce
+type	none
+shadow	0
+alpha  3
+speed   10
+setlayer 900
+
+
+palette   data/chars/effetti/fog01.gif
+alternatepal   data/chars/effetti/alter2.gif
+
+
+
+remap	 data/chars/effetti/fog01.gif  data/chars/effetti/alter2.gif
+
+anim idle
+	 loop      1
+	 delay     12
+	 offset    0 276
+	 frame     data/chars/effetti/luce1.gif
+	 frame     data/chars/effetti/luce2.gif
+	 frame     data/chars/effetti/luce3.gif
+	 frame     data/chars/effetti/luce2.gif
+

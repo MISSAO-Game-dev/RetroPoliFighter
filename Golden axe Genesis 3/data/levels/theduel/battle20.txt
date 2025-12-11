@@ -1,0 +1,140 @@
+#Battle20 vs Dark-Genesis#
+
+bossmusic	data/music/boss.bor
+music		data/music/GATD_5.bor
+background	data/bgs/live11c/normal.gif  
+panel		data/bgs/live11c/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+
+
+
+
+spawn   Genesis
+boss    1
+health  400
+coords	500 150
+at 0
+
+# Rinforzi
+
+group	2 2
+at	0
+
+
+
+spawn    Knight
+map      3
+Aggression 20
+health   200
+coords	530 180
+at	0
+
+spawn    Clawman
+alias    Claw-man
+map      4
+Aggression 20
+health   200
+coords	600 180
+at	0
+
+spawn    Amaz
+Alias    Storchinaya
+map      4
+Aggression 20
+health   200
+coords	500 190
+at	0
+
+spawn    Hening
+Alias    Heninger
+map      3
+Aggression 20
+health   200
+coords	470 200
+at	0
+
+spawn    Knight
+map      3
+Aggression 20
+health   200
+coords	530 180
+at	0
+
+spawn    Clawman
+alias    Claw-man
+map      4
+Aggression 20
+health   200
+coords	600 180
+at	0
+
+spawn    Amaz
+Alias    Storchinaya
+map      4
+Aggression 20
+health   200
+coords	500 190
+at	0
+
+spawn    Hening
+Alias    Heninger
+map      3
+Aggression 20
+health   200
+coords	470 200
+at	0
+
+spawn    Knight
+map      3
+Aggression 20
+health   200
+coords	530 180
+at	0
+
+spawn    Clawman
+alias    Claw-man
+map      4
+Aggression 20
+health   200
+coords	600 180
+at	0
+
+spawn    Amaz
+Alias    Storchinaya
+map      4
+Aggression 20
+health   200
+coords	500 190
+at	0
+
+spawn    Hening
+Alias    Heninger
+map      3
+Aggression 20
+health   200
+coords	470 200
+at	0
+
+
+
+
+
+
+
+
+
+
+
+
+

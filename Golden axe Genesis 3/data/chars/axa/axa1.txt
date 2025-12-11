@@ -1,0 +1,146 @@
+name	   axa1
+type	   none
+shadow	   0
+
+noquake    1
+makeinv    5
+playshotno sp
+atchain    1 1 1 1 1 
+typeshot   1
+icon	   data/chars/axa/iconw.gif
+diesound   data/sounds/pdie1.wav
+gfxshadow 1
+com f f a  freespecial2
+
+anim idle
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	80 112 39 64
+	frame	data/chars/axa2/swwk03.gif
+
+anim walk
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	80 112 39 64
+	frame	data/chars/axa2/swwk01.gif
+	frame	data/chars/axa2/swwk02.gif
+	frame	data/chars/axa2/swwk03.gif
+	frame	data/chars/axa2/swwk04.gif
+	
+
+anim run
+	loop	1
+	delay	10
+	offset	92 172
+	bbox	80 112 39 64
+	frame	data/chars/axa2/swwk01.gif
+	frame	data/chars/axa2/swwk02.gif
+	frame	data/chars/axa2/swwk03.gif
+	frame	data/chars/axa2/swwk04.gif
+	
+
+anim attack1
+	sound   data/sounds/punch.wav
+	loop	0
+	delay	11
+	offset	92 172
+	bbox	80 112 39 64
+	frame	data/chars/axa2/swa01.gif
+	attack  124 132 47 27 20 1 1 0 18
+	frame	data/chars/axa2/swa01.gif
+	frame	data/chars/axa2/swa01.gif
+
+
+anim jump
+	loop	0
+	delay	20
+	offset	92 172
+	bbox	80 112 39 64
+	frame	data/chars/axa2/swju1.gif
+
+anim RUNATTACK
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   3
+	offset	92 172
+	bbox	80 112 39 64
+        move   5
+	frame	data/chars/axa2/swju1.gif
+        move   6
+	offset	88 170
+	attack  92 90 55 37 5 1 1 0 18
+	frame	data/chars/axa2/swju1.gif
+        move   7
+	offset	92 172
+	frame	data/chars/axa2/swju1.gif
+        move   8
+	offset	92 172
+	frame	data/chars/axa2/swju1.gif
+        move   8
+	frame	data/chars/axa2/swju1.gif
+        move   8
+	frame	data/chars/axa2/swju1.gif
+        move   7
+	frame	data/chars/axa2/swju1.gif
+        move   6
+	frame	data/chars/axa2/swju1.gif
+        move   5
+	frame	data/chars/axa2/swju1.gif
+        move   4
+	frame	data/chars/axa2/swju1.gif
+        move   4
+	offset	92 172
+	frame	data/chars/axa2/swju1.gif
+        move   3
+	offset	92 172
+	frame	data/chars/axa2/swju1.gif
+        delay  5
+	offset	88 170
+	frame	data/chars/axa2/swju1.gif
+	offset	92 172
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/axa2/swju1.gif
+
+
+
+anim jumpattack
+	loop	0
+	delay	8
+	offset	79 163
+
+anim jumpattack2
+	loop	0
+	delay	8
+	offset	79 163
+	
+
+anim freespecial2
+	loop	0
+	delay	2
+	offset	92 172
+	bbox	80 112 39 64
+
+anim special	
+loop	0
+mponly 1
+mpcost 1000
+
+anim get
+                   sound  data/sounds/GAdrago1.wav
+	loop	0
+	offset 82 172
+	delay   20
+	frame	data/chars/axa2/swget.gif
+
+anim pain
+                   loop	0
+	delay	13
+	offset	92 172
+	bbox	80 112 39 64
+
+	
+
+

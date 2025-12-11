@@ -1,0 +1,432 @@
+name	   Gilius
+health	   200
+speed    6
+type	   player
+shadow	   0
+mp         100
+falldie 1
+smartbomb 180 0 20 6
+nodieblink  2
+noquake    1
+makeinv    5
+jumpheight  3.44
+running 19	3.44	2	1	1
+dust    dust
+playshotno sp
+atchain    1 1 2 3 0 
+weapons    Giliusa1 Giliusa2 Giliusa3
+icon	   data/chars/Giliusa/icon.gif
+iconw	   data/chars/Giliusa/icon.gif
+icondie    data/chars/Giliusa/icond.gif
+iconpain    data/chars/Giliusa/icond.gif
+com            d d a   freespecial
+com            d f s   freespecial2
+com            d f a   freespecial3
+gfxshadow 1
+
+
+
+
+#-------Select screen!
+
+anim waiting
+	sound   data/sounds/beep2.wav
+	 loop       0
+	 delay      1
+	 offset     100 250
+         frame      data/chars/Giliusa/sel01.gif
+
+anim select
+	 loop       0
+	 delay      33
+	 offset     100 250
+         sound  data/sounds/beep2.wav
+	 delay      5
+         frame      data/chars/Giliusa/sel01.gif
+	 delay      5
+         frame      data/chars/Giliusa/sel02.gif
+	 delay      33
+         frame      data/chars/Giliusa/sel03.gif
+	 delay      33
+
+
+         
+
+
+#-------Moves
+
+anim idle
+	loop	1
+	delay	17
+	offset	92 172
+	bbox	68 130 47 49
+	frame	data/chars/Giliusa/idle.gif
+	
+
+anim walk
+	loop	1
+	delay	16
+	offset	92 172
+	bbox	68 130 47 49
+	frame	data/chars/Giliusa/wk01.gif
+	frame	data/chars/Giliusa/wk02.gif
+	frame	data/chars/Giliusa/wk03.gif
+
+
+
+
+
+anim run
+
+	loop	1
+	delay	13
+	offset	92 172
+	bbox	68 130 47 49
+	frame	data/chars/Giliusa/run1.gif
+	frame	data/chars/Giliusa/run2.gif
+	frame	data/chars/Giliusa/run3.gif
+
+
+
+
+anim RUNATTACK
+	hitflash Flash
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   3
+	offset	92 172
+	bbox	68 130 47 49
+        move   5
+	frame	data/chars/Giliusa/spalla.gif
+        move   6
+	offset	92 172
+	attack  99 133 28 24 5 1 1 0 18
+	frame	data/chars/Giliusa/spalla.gif
+        move   7
+	offset	92 172
+	frame	data/chars/Giliusa/spalla.gif
+        move   8
+	offset	92 172
+	frame	data/chars/Giliusa/spalla.gif
+        move   8
+	frame	data/chars/Giliusa/spalla.gif
+        move   8
+	frame	data/chars/Giliusa/spalla.gif
+        move   7
+	frame	data/chars/Giliusa/spalla.gif
+        move   6
+	frame	data/chars/Giliusa/spalla.gif
+        move   5
+	frame	data/chars/Giliusa/spalla.gif
+        move   4
+	frame	data/chars/Giliusa/spalla.gif
+        move   4
+	offset	92 172
+	frame	data/chars/Giliusa/spalla.gif
+        move   3
+	offset	92 172
+	frame	data/chars/Giliusa/spalla.gif
+        delay  5
+	offset	92 172
+	frame	data/chars/Giliusa/spalla.gif
+	offset	92 172
+        delay   6
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Giliusa/spalla.gif
+
+anim get
+	loop	0
+	offset	92 172
+	delay  13
+	frame	data/chars/Giliusa/rise.gif
+
+
+anim attack1 
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	7
+	offset	92 172
+	bbox	68 130 47 49
+	frame	data/chars/Giliusa/a101.gif
+	delay   8
+	attack  63 137 80 40 8 0 0 0 12
+	frame	data/chars/Giliusa/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 
+	frame	data/chars/Giliusa/a103.gif
+
+
+
+anim attack2
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	9
+	offset	92 172
+	frame	data/chars/Giliusa/a201.gif
+	bbox	68 130 47 49
+	hitfx   data/sounds/kni2.wav
+	frame	data/chars/Giliusa/a202.gif
+	attack  106 139 40 18 7 0 0 0 15
+	delay   10
+	frame	data/chars/Giliusa/a203.gif
+	attack  0 0 0 0 0 0 0 0 0 0  
+	
+
+
+anim attack3
+	loop	0
+	delay	9
+	offset	92 172
+	bbox	68 130 47 49
+	hitflash Flash2
+	offset	80 172
+	attack  110 128 30 20 7 0 0 0 15
+	delay   10
+	attack  0 0 0 0 0 0 0 0 0 0 
+	frame	data/chars/Giliusa/a401.gif
+	attack  110 128 30 20 18 1 1 0 18
+	offset	79 172
+	frame	data/chars/Giliusa/a402.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	offset	80 172
+	frame	data/chars/Giliusa/a402.gif
+	offset	81 172
+	frame	data/chars/Giliusa/a401.gif
+
+
+anim special
+energycost 99 1 0
+	loop	0
+	offset	92 172
+	sound   data/sounds/Giliusm2.wav
+	delay   10
+	frame	data/chars/Giliusa/mg01.gif
+	frame	data/chars/Giliusa/mg02.gif
+	frame	data/chars/Giliusa/mg07.gif
+	frame	data/chars/Giliusa/mg08.gif
+	frame	data/chars/Giliusa/mg09.gif
+	frame	data/chars/Giliusa/mg10.gif
+	frame	data/chars/Giliusa/mg09.gif
+	frame	data/chars/Giliusa/mg09.gif
+	frame	data/chars/Giliusa/mg10.gif
+	frame	data/chars/Giliusa/mg09.gif
+	frame	data/chars/Giliusa/mg10.gif
+	frame	data/chars/Giliusa/mg03.gif
+	frame	data/chars/Giliusa/mg04.gif
+	frame	data/chars/Giliusa/mg05.gif
+	frame	data/chars/Giliusa/mg06.gif
+	frame	data/chars/Giliusa/mg11.gif
+	frame	data/chars/Giliusa/mg06.gif
+	frame	data/chars/Giliusa/mg11.gif
+	frame	data/chars/Giliusa/mg06.gif
+	frame	data/chars/Giliusa/mg11.gif
+	frame	data/chars/Giliusa/mg06.gif
+	frame	data/chars/Giliusa/mg11.gif
+	frame	data/chars/Giliusa/mg06.gif
+	frame	data/chars/Giliusa/mg11.gif
+	frame	data/chars/Giliusa/mg06.gif
+	frame	data/chars/Giliusa/mg05.gif
+	frame	data/chars/Giliusa/mg04.gif
+	frame	data/chars/Giliusa/mg03.gif
+	frame	data/chars/Giliusa/mg02.gif
+	frame	data/chars/Giliusa/mg01.gif
+
+
+anim freespecial
+              sound   data/sounds/GiliusS1.wav
+energycost 8 2 0
+	hitflash Flash3
+	hitfx   data/sounds/kni1.wav
+                  seta    1
+	loop	0
+	delay	11
+	offset	92 172
+	bbox	68 130 47 49
+	delay   15
+	frame	data/chars/Giliusa/fr01.gif
+	burn  106 139 40 18 4 0 0 0 15
+	frame	data/chars/Giliusa/fr02.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Giliusa/fr01.gif
+	burn  106 139 40 18 5 0 0 0 15
+	frame	data/chars/Giliusa/fr02.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Giliusa/fr01.gif
+	burn  106 139 40 18 5 0 0 0 15
+	frame	data/chars/Giliusa/fr02.gif
+	burn  0 0 0 0 0 0 0 0 0 0 0
+	delay	9
+	bbox	68 130 47 49
+	frame	data/chars/Giliusa/a201.gif
+	burn  106 139 40 18 11 1 1 0 15
+	frame	data/chars/Giliusa/a202.gif
+	delay   10
+	frame	data/chars/Giliusa/a203.gif
+        burn 0 0 0 0 0 0 0 0 0 0  
+	frame	data/chars/Giliusa/a101.gif
+
+
+
+
+anim freespecial2
+energycost 18 1 0
+                   loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay   5
+	sound   data/sounds/GiliusM1.wav
+	frame	data/chars/Giliusa/mgc01.gif
+	frame	data/chars/Giliusa/mgc02.gif
+	frame	data/chars/Giliusa/mgc03.gif
+	frame	data/chars/Giliusa/mgc04.gif
+	delay   7
+	attack 150 9 41 178 3 0 0 0 18
+	frame	data/chars/Giliusa/mgc05.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Giliusa/mgc04.gif
+	attack 150 9 41 178 3 0 0 0 18
+	frame	data/chars/Giliusa/mgc05.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Giliusa/mgc04.gif
+	attack 150 9 41 178 3 0 0 0 18
+	frame	data/chars/Giliusa/mgc05.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Giliusa/mgc04.gif
+	attack 150 9 41 178 3 0 0 0 18
+	frame	data/chars/Giliusa/mgc05.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Giliusa/mgc04.gif
+	attack 150 9 41 178 3 0 0 0 18
+	frame	data/chars/Giliusa/mgc05.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/Giliusa/mgc04.gif
+	attack 150 9 41 178 15 1 1 0 18
+	frame	data/chars/Giliusa/mgc05.gif
+	frame	data/chars/Giliusa/mgc04.gif
+	frame	data/chars/Giliusa/mgc03.gif
+	frame	data/chars/Giliusa/mgc02.gif
+	frame	data/chars/Giliusa/mgc01.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+	
+
+
+anim freespecial3
+energycost 11 2 0
+hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+         sound   data/sounds/GiliusS1.wav
+	loop	0
+	offset	92 172
+	bbox	68 130 47 49
+	delay   12
+	jumpframe	data/chars/Giliusa/ju1.gif   1 1 0
+        frame	data/chars/Giliusa/ak3.gif 
+	burn  106 133 46 25 7 0 0 0 18
+	frame	data/chars/Giliusa/a203.gif
+        burn  0 0 0 0 0 0 0 0 0
+	frame	data/chars/Giliusa/mgb01.gif
+	burn  106 133 46 25 20 1 1 0 18
+	frame	data/chars/Giliusa/mgb02.gif
+	frame	data/chars/Giliusa/a201.gif
+
+	
+
+
+
+
+anim jump
+	loop	0
+	delay	8
+	offset	92 172
+	frame	data/chars/Giliusa/ju1.gif
+	frame	data/chars/Giliusa/ju1.gif
+	frame	data/chars/Giliusa/ju1.gif
+	bbox	68 130 47 49
+	delay   12
+
+
+
+
+
+
+anim jumpattack
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	63 99 41 79
+	frame	data/chars/Giliusa/ak1.gif
+	delay   10
+	attack  103 117 46 76 10 1 0 0 25
+	frame	data/chars/Giliusa/ak2.gif	
+                  frame	data/chars/Giliusa/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+
+anim jumpattack2
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	8
+	offset	92 172
+	bbox	68 130 47 49
+	frame	data/chars/Giliusa/ak1.gif
+	delay   10
+	attack  103 117 46 76 10 1 0 0 25
+	frame	data/chars/Giliusa/ak2.gif	
+                  frame	data/chars/Giliusa/ak3.gif
+	attack  0 0 0 0 0 0 0 0 0 0
+
+
+anim pain
+	loop	0
+	delay   5
+	offset	92 172
+	bbox	68 130 47 49
+	frame	data/chars/Giliusa/pain.gif
+	offset	87 172
+	frame	data/chars/Giliusa/pain2.gif
+	offset	92 172
+	delay   30
+	frame	data/chars/Giliusa/pain.gif
+
+
+anim fall
+	loop	0
+	offset	92 172
+	delay  34
+	frame	data/chars/Giliusa/fall1.gif
+	delay   20
+	frame	data/chars/Giliusa/fall2.gif
+
+
+
+
+anim rise
+	loop	0
+	offset	92 172
+	delay   20
+	frame	data/chars/Giliusa/fall2.gif
+	delay	12
+	frame	data/chars/Giliusa/rise.gif
+
+
+anim death
+	sound   data/sounds/Gildie.wav
+	loop	0
+	offset	92 172
+	bbox	68 130 47 49
+	delay	34
+	frame	data/chars/Giliusa/rise.gif
+	frame	data/chars/Giliusa/fall2.gif
+
+
+
+
+
+

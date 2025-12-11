@@ -1,0 +1,155 @@
+name	Wizard
+health	100
+speed	3
+type	enemy
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+icon	data/chars/Wizard/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+
+
+
+
+remap	data/chars/Wizard/wk0.gif   data/chars/Wizard/alter1.gif
+remap	data/chars/Wizard/wk0.gif   data/chars/Wizard/alter2.gif
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	76 132 42 49
+	delay	14
+	frame	data/chars/Wizard/idle0.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	76 132 42 49
+	delay   18
+	frame	data/chars/Wizard/wk0.gif
+	frame	data/chars/Wizard/wk1.gif
+	frame	data/chars/Wizard/wk2.gif
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	76 132 42 49
+	frame	data/chars/Wizard/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/Wizard/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/Wizard/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/Wizard/rise.gif
+
+
+
+anim attack1
+        sound       data/sounds/GAgira.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	76 132 42 49
+	delay   15
+	frame	data/chars/Wizard/a101.gif
+	blast  104 141 57 14 10
+	frame	data/chars/Wizard/a102.gif
+	frame	data/chars/Wizard/a201.gif
+	frame	data/chars/Wizard/a202.gif
+	frame	data/chars/Wizard/a203.gif
+ 
+
+
+
+anim attack2
+	loop	0
+	delay   6
+	offset	92 172
+	bbox	76 132 42 49
+                  sound       data/sounds/GAgira.wav
+	frame	data/chars/Wizard/magia1.gif
+	blast  79 115 43 17 10
+	frame	data/chars/Wizard/magia2.gif
+	frame	data/chars/Wizard/magia3.gif
+	frame	data/chars/Wizard/magia2.gif
+	frame	data/chars/Wizard/magia3.gif
+	frame	data/chars/Wizard/magia2.gif
+	frame	data/chars/Wizard/magia3.gif
+	frame	data/chars/Wizard/magia2.gif
+	frame	data/chars/Wizard/magia3.gif
+	frame	data/chars/Wizard/magia2.gif
+	frame	data/chars/Wizard/magia3.gif
+	frame	data/chars/Wizard/magia2.gif
+	frame	data/chars/Wizard/magia3.gif
+	frame	data/chars/Wizard/magia2.gif
+	frame	data/chars/Wizard/magia3.gif
+
+
+anim bdie
+     sound       data/sounds/GAskeldie.wav
+	loop	0
+	offset	92 172
+	bbox	76 132 42 49
+	delay	13
+	frame	data/chars/Wizard/muti1.gif
+	frame	data/chars/Wizard/muti2.gif
+	frame	data/chars/Wizard/muti3.gif
+	frame	data/chars/Wizard/muti4.gif
+	frame	data/chars/Wizard/muti5.gif
+        frame	data/chars/Wizard/muti6.gif
+	frame	data/chars/misc/hit01.gif
+subentity book
+summonframe  1 1 1 0
+
+
+
+anim death
+        sound       data/sounds/GAskeldie.wav
+                  loop	0
+	delay	111
+	offset	92 172
+	frame	data/chars/Wizard/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/Wizard/fall2.gif
+	frame	data/chars/Wizard/fall3.gif
+	frame	data/chars/Wizard/fall2.gif
+	frame	data/chars/Wizard/fall3.gif
+	frame	data/chars/Wizard/fall2.gif
+	frame	data/chars/Wizard/fall3.gif
+	frame	data/chars/Wizard/fall2.gif
+	frame	data/chars/Wizard/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

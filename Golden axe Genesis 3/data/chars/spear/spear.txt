@@ -1,0 +1,203 @@
+name	spear
+health	100
+speed	3
+type	enemy
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+icon	data/chars/spear/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 15
+palete
+remap	data/chars/spear/idle0.gif   data/chars/spear/idle0.gif
+remap	data/chars/spear/idle0.gif   data/chars/spear/idle0.gif
+remap	data/chars/spear/idle0.gif   data/chars/spear/idle0.gif
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	72 111 41 67
+	delay	16
+	frame	data/chars/spear/wk3.gif
+
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	72 111 41 67
+	delay   18
+	frame	data/chars/spear/idle0.gif
+	frame	data/chars/spear/wk1.gif
+	frame	data/chars/spear/wk2.gif
+	frame	data/chars/spear/wk3.gif
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	72 111 41 67
+	frame	data/chars/spear/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/spear/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/spear/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/spear/rise.gif
+
+
+
+anim attack1
+     sound       data/sounds/GAgira.wav
+	hitflash Flash2
+	hitfx   data/sounds/beat.wav
+	range	0 60
+	loop	0
+	offset	92 172
+	bbox	72 111 41 67
+	delay   7
+	frame	data/chars/spear/a101.gif
+	blast  65 97 58 53 10
+	frame	data/chars/spear/a102.gif
+                  frame	data/chars/spear/a101.gif
+	frame	data/chars/spear/a102.gif
+                  frame	data/chars/spear/a101.gif
+	frame	data/chars/spear/a102.gif
+                  frame	data/chars/spear/a101.gif
+	frame	data/chars/spear/a102.gif
+                  frame	data/chars/spear/a101.gif
+	frame	data/chars/spear/a102.gif
+                  frame	data/chars/spear/a101.gif
+	frame	data/chars/spear/a102.gif
+                  frame	data/chars/spear/a101.gif
+	frame	data/chars/spear/a102.gif
+                  frame	data/chars/spear/a101.gif
+	frame	data/chars/spear/a102.gif
+                 frame	data/chars/spear/a101.gif
+	frame	data/chars/spear/a102.gif
+                 frame	data/chars/spear/a101.gif
+
+
+
+
+
+
+
+anim attack2
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+                  range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	72 111 41 67
+	delay   15
+	frame	data/chars/spear/a201.gif
+	attack 113 139 50 10 10
+	delay  15
+	frame	data/chars/spear/a201.gif
+     	attack  0 0 0 0 0
+	delay   15
+	frame	data/chars/spear/a202.gif
+	attack 113 139 50 10 10
+	delay   10	
+
+
+anim jumpattack
+	sound   data/sounds/jump.wav
+                  hitflash Flash2
+	hitfx   data/sounds/beat1.wav
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	0 0 0 0
+	delay   15
+	frame	data/chars/spear/jump1.gif
+	attack  102 110 21 3 9 1 1 0 18
+	delay  25
+	frame	data/chars/spear/jump2.gif
+	delay   10	
+
+
+
+anim bdie
+     sound       data/sounds/GAgrido4.wav
+	loop	0
+	offset	92 172
+	bbox	72 111 41 67
+	delay	13
+	frame	data/chars/spear/muti1.gif
+	frame	data/chars/spear/muti2.gif
+	frame	data/chars/spear/muti3.gif
+	frame	data/chars/spear/muti4.gif
+	frame	data/chars/spear/muti5.gif
+	frame	data/chars/spear/muti6.gif
+	frame	data/chars/spear/muti7.gif
+	frame	data/chars/spear/muti8.gif
+	frame	data/chars/spear/muti6.gif
+	frame	data/chars/spear/muti7.gif
+	frame	data/chars/spear/muti8.gif
+	frame	data/chars/spear/muti6.gif
+	frame	data/chars/spear/muti7.gif
+	frame	data/chars/spear/muti8.gif
+	frame	data/chars/spear/muti9.gif
+                  delay   20
+	frame	data/chars/spear/muti9.gif
+	frame	data/chars/spear/muti10.gif
+	frame	data/chars/spear/muti9.gif
+	frame	data/chars/spear/muti10.gif
+	frame	data/chars/spear/muti9.gif
+	frame	data/chars/spear/muti10.gif
+	frame	data/chars/spear/muti9.gif
+	frame	data/chars/spear/muti10.gif
+	frame	data/chars/spear/muti9.gif
+	frame	data/chars/spear/muti10.gif
+subentity silver
+summonframe  1 1 1 0 
+
+anim death
+        sound       data/sounds/GAgrido3.wav
+                  loop	0
+	delay	111
+	offset	92 172
+	frame	data/chars/spear/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/spear/fall2.gif
+	frame	data/chars/spear/fall3.gif
+	frame	data/chars/spear/fall2.gif
+	frame	data/chars/spear/fall3.gif
+	frame	data/chars/spear/fall2.gif
+	frame	data/chars/spear/fall3.gif
+	frame	data/chars/spear/fall2.gif
+	frame	data/chars/spear/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+

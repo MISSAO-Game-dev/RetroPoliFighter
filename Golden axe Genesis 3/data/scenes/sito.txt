@@ -1,0 +1,5 @@
+	
+#    Seep logo    
+
+music		data/music/fin88.bor 0
+animation	data/scenes/sito.gif 0 0

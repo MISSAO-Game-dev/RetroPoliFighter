@@ -1,0 +1,191 @@
+name	Skeleton
+health	100
+speed	3
+type	enemy
+subtype chase
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+icon	data/chars/skeleton/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 22
+flash Flash
+noatflash 1
+
+
+
+
+remap	data/chars/skeleton/idle0.gif   data/chars/skeleton/alter1.gif
+remap	data/chars/skeleton/idle0.gif   data/chars/skeleton/alter2.gif
+remap	data/chars/skeleton/idle0.gif   data/chars/skeleton/alter3.gif
+
+anim spawn
+	loop	0
+	offset	92 172
+	bbox	0 0 0 0
+	delay	18
+        sound       data/sounds/GAskel.wav
+	frame	data/chars/skeleton/intro1.gif
+	frame	data/chars/skeleton/intro2.gif
+	frame	data/chars/skeleton/intro3.gif
+	frame	data/chars/skeleton/intro4.gif
+	frame	data/chars/skeleton/intro5.gif
+	frame	data/chars/skeleton/idle0.gif
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	79 125 41 55
+	delay	14
+	frame	data/chars/skeleton/idle0.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	79 125 41 55
+	delay   18
+	frame	data/chars/skeleton/wk0.gif
+	frame	data/chars/skeleton/wk1.gif
+	frame	data/chars/skeleton/wk2.gif
+
+
+anim jumpattack
+	sound   data/sounds/jump.wav
+	bbox	0 0 0 0
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay	18
+	offset	92 172
+	delay   15
+	frame	data/chars/skeleton/jump1.gif
+	delay  25
+	attack  102 90 21 3 9 1 1 0 18
+	frame	data/chars/skeleton/jump2.gif
+	delay   10	
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	79 125 41 55
+	frame	data/chars/skeleton/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/skeleton/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/skeleton/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/skeleton/rise.gif
+
+anim block
+	loop    0
+        delay  22
+	offset	92 172
+	bbox	81 124 24 55
+	frame	data/chars/skeleton/a304.gif
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	79 125 41 55
+	delay   15
+	frame	data/chars/skeleton/a101.gif
+	attack  96 132 53 30 10
+	delay  15
+	frame	data/chars/skeleton/a102.gif
+	attack  0 0 0 0 0
+	delay   15
+	frame	data/chars/skeleton/a201.gif
+	attack  96 132 53 30 10 1
+	delay   10
+	frame	data/chars/skeleton/a202.gif
+
+
+anim attack2
+	sound   data/sounds/punch.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	79 125 41 55
+	delay   10
+	frame	data/chars/skeleton/a303.gif
+	frame	data/chars/skeleton/a303.gif
+	blast  100 121 25 39 10
+	frame	data/chars/skeleton/a304.gif
+	frame	data/chars/skeleton/a304.gif
+
+
+anim bdie
+
+     sound       data/sounds/GAskel.wav
+	loop	0
+	offset	92 172
+	bbox	79 125 41 55
+	delay	18
+	frame	data/chars/skeleton/muti1.gif
+	frame	data/chars/skeleton/muti2.gif
+	frame	data/chars/skeleton/muti3.gif
+	frame	data/chars/skeleton/muti4.gif
+	frame	data/chars/skeleton/muti5.gif
+	frame	data/chars/skeleton/muti6.gif
+	frame	data/chars/skeleton/muti7.gif
+	frame	data/chars/skeleton/muti8.gif
+        frame   data/chars/misc/empty.gif
+subentity silver
+summonframe  1 1 1 0 
+
+
+
+anim death
+        sound       data/sounds/GAskel.wav
+                  loop	0
+	delay	111
+	offset	92 172
+	frame	data/chars/skeleton/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/skeleton/fall2.gif
+	frame	data/chars/skeleton/fall3.gif
+	frame	data/chars/skeleton/fall2.gif
+	frame	data/chars/skeleton/fall3.gif
+	frame	data/chars/skeleton/fall2.gif
+	frame	data/chars/skeleton/fall3.gif
+	frame	data/chars/skeleton/fall2.gif
+	frame	data/chars/skeleton/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,166 @@
+
+
+colourselect 1
+nolost 1
+versusdamage 0
+spdirection  1 1 1 1
+nodropen 1
+autoland  2
+
+
+nochipdeath 1
+blockratio 3
+autoland 0
+colourselect 1
+nocost 0
+nolost 1
+ajspecial 1 
+
+# effetti
+load    fireball        data/chars/misc/fireball.txt
+load    firebal2        data/chars/misc/firebal2.txt
+load    tornado         data/chars/misc/tornado.txt
+load	Dust		data/chars/misc/dust.txt
+load	Flash		data/chars/misc/flash.txt
+load	Flash3       	data/chars/misc/flash3.txt
+
+
+# personaggi
+load    ax        data/chars/ax/ax.txt
+load    ax1       data/chars/ax/ax1.txt
+load    ax2       data/chars/ax/ax2.txt
+load    ax3      data/chars/ax/ax3.txt
+
+load    Tyris        data/chars/tyris/tyris.txt
+load    Tyris1        data/chars/tyris/tyris1.txt
+load    Tyris2       data/chars/tyris/tyris2.txt
+load    Tyris3      data/chars/tyris/tyris3.txt
+
+load    Gilius        data/chars/Giliusa/Giliusa.txt
+load    Gilius1        data/chars/Giliusa/Giliusa1.txt
+load    Gilius2       data/chars/Giliusa/Giliusa2.txt
+load    Gilius3      data/chars/Giliusa/Giliusa3.txt
+
+load    Kain        data/chars/kain/kain.txt
+load    Kain1        data/chars/kain/kain1.txt
+load    Kain2        data/chars/kain/kain2.txt
+load    Kain3        data/chars/kain/kain3.txt
+
+load    Sarah         data/chars/Sarah/Sarah.txt
+load    Sarah1        data/chars/Sarah/Sarah1.txt
+load    Sarah2        data/chars/Sarah/Sarah2.txt
+load    Sarah3        data/chars/Sarah/Sarah3.txt
+
+load    Cronus        data/chars/Cronus/Cronus.txt
+load    Cronus1       data/chars/Cronus/Cronus1.txt
+load    Cronus2       data/chars/Cronus/Cronus2.txt
+load    Cronus3       data/chars/Cronus/Cronus3.txt
+
+load    Kragg        data/chars/Kragg/Kragg.txt
+load    Kragg1       data/chars/Kragg/Kragg1.txt
+load    Kragg2       data/chars/Kragg/Kragg2.txt
+load    Kragg3       data/chars/Kragg/Kragg3.txt
+
+load    alex        data/chars/alex/alex.txt
+load    alex1       data/chars/alex/alex1.txt
+load    alex2       data/chars/alex/alex2.txt
+load    alex3       data/chars/alex/alex3.txt
+
+load    Griffon     data/chars/Griffon/Griffon.txt
+
+load    Adder        data/chars/Adder/Adder.txt
+
+load    ax&        data/chars/axa/axa.txt
+load    axa1       data/chars/axa/axa1.txt
+load    axa2       data/chars/axa/axa2.txt
+load    axa3       data/chars/axa/axa3.txt
+
+load    Tyris&        data/chars/tyrisa/tyrisa.txt
+load    Tyrisa1       data/chars/tyrisa/tyrisa1.txt
+load    Tyrisa2       data/chars/tyrisa/tyrisa2.txt
+load    Tyrisa3       data/chars/tyrisa/tyrisa3.txt
+
+load    Gilius&        data/chars/Gilius/Gilius.txt
+load    Gilius1        data/chars/Gilius/Gilius1.txt
+load    Gilius2       data/chars/Gilius/Gilius2.txt
+load    Gilius3      data/chars/Gilius/Gilius3.txt
+
+# armi/bestie eroi
+load    sp        data/chars/misc/sp.txt
+know    Sword     data/chars/misc2/sword.txt
+know    Pipe      data/chars/misc2/pipe.txt
+know    Knife2    data/chars/misc2/knife2.txt
+
+# oggetti
+know    Potion      data/chars/misc/Potion.txt
+know    Bread       data/chars/misc/Bread.txt
+know    Meat       data/chars/misc/meat.txt
+
+
+
+# nemici
+know    Moan        data/chars/Moan/Moan.txt
+know    Hening      data/chars/Hening/Hening.txt
+know    Hening2     data/chars/Hening2/Hening2.txt
+know    Bad         data/chars/Bad/Bad.txt
+know    Saxon       data/chars/Saxon/Saxon.txt
+know    Amaz        data/chars/amaz/amaz.txt
+know    Amaz2       data/chars/Amaz2/Amaz2.txt
+know    Skeleton    data/chars/skeleton/skeleton.txt
+know    Clawman     data/chars/clawman/clawman.txt
+know    Wizard      data/chars/wizard/wizard.txt
+know    Orc         data/chars/orc/orc.txt
+know    lizard      data/chars/lizard/lizard.txt
+know    Vanity      data/chars/Vanity/Vanity.txt
+know    Head        data/chars/Head/Head.txt
+know    Armor       data/chars/Armor/Armor.txt
+know    Knight      data/chars/knight/knight.txt
+know    dogbeast    data/chars/Dogbeast/dogbeast.txt
+know    Spear       data/chars/spear/spear.txt
+know    Poncho      data/chars/poncho/poncho.txt
+know    Poncho2     data/chars/poncho2/poncho2.txt
+know    Bringer     data/chars/Bringer/Bringer.txt
+know    DarkGuld    data/chars/DarkGuld/DarkGuld.txt
+know    Prince      data/chars/Prince/Prince.txt
+know    Genesis     data/chars/Genesis/Genesis.txt
+
+# Ladri
+
+know    Thief        data/chars/Thief/Thief.txt
+know    ThiefG        data/chars/ThiefG/ThiefG.txt
+
+
+# altro
+load    effect       data/chars/adder/effect.txt
+load    book       data/chars/misc/book.txt
+load    Gold       data/chars/misc/gold.txt
+load    Silver       data/chars/misc/silver.txt
+load    Bronze       data/chars/misc/bronze.txt
+load    sp        data/chars/misc/sp.txt
+know    shadow    data/chars/misc2/shadow.txt
+load    sp        data/chars/misc/fire.txt
+
+# Ostaggi
+
+know    Soldier       data/chars/Soldier/Soldier.txt
+know    Woman         data/chars/woman/woman.txt
+
+
+# Percorsi Alternativi
+
+know    Select1  data/chars/misc/Select1.txt
+know    Select2  data/chars/misc/Select2.txt
+know    Select3  data/chars/misc/Select3.txt
+know    Select4  data/chars/misc/Select4.txt
+
+# effetti
+
+load    sfog          data/chars/effetti/sfog.txt
+load    pioggia      data/chars/effetti/piove.txt
+load    neve         data/chars/effetti/neve.txt
+load    fog          data/chars/effetti/fog.txt
+load    luce         data/chars/effetti/luce.txt
+load    luceb         data/chars/effetti/luceb.txt
+
+
+

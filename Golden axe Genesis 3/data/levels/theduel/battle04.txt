@@ -1,0 +1,54 @@
+#Dragon's Trouble#
+
+
+music		data/music/GATD_1.bor
+background	data/bgs/TheDuel/Battle4/normal.gif  
+panel    	data/bgs/TheDuel/Battle4/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+
+
+
+
+spawn    Amaz2
+Alias   Storchinaya
+Item    Knife2
+Aggression 40
+health   250
+coords	530 180
+at	0
+
+
+
+spawn    Poncho2
+Alias    Pancho
+item     Pipe
+Aggression 40
+health   250
+coords	500 190
+at	0
+
+
+
+
+
+
+
+
+
+
+
+

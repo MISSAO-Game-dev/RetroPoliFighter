@@ -1,0 +1,37 @@
+name	fog
+type	none
+shadow	0
+alpha   4
+speed   10
+setlayer 900
+
+
+palette   data/chars/effetti/fog01.gif
+alternatepal   data/chars/effetti/alter2.gif
+
+
+
+remap	 data/chars/effetti/fog01.gif  data/chars/effetti/alter2.gif
+
+anim idle
+	 loop      1
+	 delay     20
+	 offset    15 276
+	 frame     data/chars/effetti/fog01.gif
+	 frame     data/chars/effetti/fog02.gif
+	 frame     data/chars/effetti/fog03.gif
+	 frame     data/chars/effetti/fog04.gif
+	 frame     data/chars/effetti/fog05.gif
+	 frame     data/chars/effetti/fog06.gif
+	 frame     data/chars/effetti/fog07.gif
+	 frame     data/chars/effetti/fog08.gif
+	 frame     data/chars/effetti/fog09.gif
+	 frame     data/chars/effetti/fog08.gif
+	 frame     data/chars/effetti/fog07.gif
+	 frame     data/chars/effetti/fog06.gif
+	 frame     data/chars/effetti/fog05.gif
+	 frame     data/chars/effetti/fog04.gif
+	 frame     data/chars/effetti/fog03.gif
+	 frame     data/chars/effetti/fog02.gif
+
+

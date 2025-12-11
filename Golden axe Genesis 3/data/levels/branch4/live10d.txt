@@ -1,0 +1,279 @@
+#Castello Death Bringher#
+#QUarto Branch#
+
+bossmusic	data/music/boss.bor
+music		data/music/showdown.bor
+background	data/bgs/live10d/normal.gif  
+panel		data/bgs/live10d/normal.gif  
+frontpanel	data/bgs/live10d/front.gif 
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+
+
+
+spawn   luce
+coords	400 250
+at 0
+
+spawn   luce
+coords	900 250
+at 0
+
+spawn   luce
+coords	1400 250
+at 0
+
+spawn   luce
+coords	1900 250
+at 0
+
+spawn   luce
+coords	2400 250
+at 0
+
+
+
+
+spawn   Clawman
+alias Claw-Man
+coords	-210 150
+health  80
+at 0
+
+spawn orc
+map     1
+health 100
+coords	810 180
+health  100
+at 0
+
+
+wait
+at 400
+
+
+
+spawn   Hening
+alias Heninger
+map     3
+health 50
+coords -33 175
+at 400
+
+
+spawn   Amaz2
+alias   Storchinaya
+map   1
+coords	666 125
+health  100
+item    knife2
+at 400
+
+spawn orc
+map  3
+health 100
+coords 520 180 
+at 400
+
+
+
+wait
+at 400
+
+
+spawn   Hening
+alias Heninger
+map 3
+coords	520 200
+health  52
+at 500
+
+spawn   Moan
+alias Long-Moan
+map 2
+coords	520 240
+health  50
+at 500
+
+wait
+at 500
+
+spawn wizard
+health 100
+coords 500 240
+at 780
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 175
+at 770
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords -200 175
+at 770
+
+wait
+at 800
+
+
+
+spawn   lizard
+health 60
+coords 520 180
+at 864
+
+
+wait
+at 901
+
+
+
+spawn	Poncho
+alias Pancho
+map    3
+health 100
+aggression 33
+coords	500 180
+at	970
+
+
+spawn	Spear
+health 100 
+aggression 33
+alias Spear-Man
+coords	520 180
+at	990
+
+spawn amaz
+map 3
+alias Storchinaya
+health 60
+coords 520 180 
+at 990
+
+wait
+at 1410
+
+
+
+spawn   vanity
+health 100
+aggression 11
+coords	-220 175
+at	1500
+
+
+spawn orc
+map  3
+health 100
+aggression 33
+coords	-110 180
+at	1500
+
+spawn amaz
+map 1
+alias Storchinaya
+health 60
+coords 620 180 
+at 1500
+
+
+
+spawn   lizard
+aggression 33
+coords	520 180
+at	1500
+
+
+
+
+wait
+at 1500
+
+spawn	clawman
+alias Claw-Man
+map    3
+health 100
+aggression 11
+coords	-220 175
+at	1650
+
+spawn	Poncho
+alias Pancho
+map    3
+health 100
+aggression 33
+coords	500 175
+at	1650
+
+spawn   Hening
+alias Heninger
+map     1
+health 100
+coords -330 175
+at 1650
+
+wait
+at 1700
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 175
+at 1800
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords -200 175
+at 1800
+
+spawn ThiefG
+alias Green-Thief
+item Meat
+health 10
+coords -300 175
+at 1800
+
+wait
+at 1800
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

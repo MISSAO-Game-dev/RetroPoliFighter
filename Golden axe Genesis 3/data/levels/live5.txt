@@ -1,0 +1,231 @@
+#Campi#
+
+bossmusic	data/music/boss.bor
+music		data/music/fiend.bor
+background	data/bgs/live5/normal.gif  
+panel		data/bgs/live5/normal.gif  
+frontpanel	data/bgs/live5/front.gif 
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+hole 700
+
+
+
+spawn   Clawman
+alias Claw-Man
+coords	-210 150
+health  80
+at 10
+
+spawn   Clawman
+alias Claw-Man
+map    2
+coords	810 150
+health  100
+at 10
+
+
+wait
+at 22
+
+
+
+spawn   Hening
+alias Heninger
+map     3
+health 50
+coords -33 175
+at 66
+
+
+spawn   Poncho2
+alias   Pancho
+coords	666 125
+health  100
+item    pipe
+at 66
+
+spawn amaz
+alias Storchinaya
+map  3
+health 60
+coords 520 130 
+at 70
+
+
+
+wait
+at 80
+
+
+spawn   Hening
+alias Heninger
+map 3
+coords	520 200
+health  52
+at 90
+
+spawn   Moan
+alias Long-Moan
+map 2
+coords	520 240
+health  50
+at 90
+
+wait
+at 120
+
+spawn wizard
+map  3
+health 100
+coords 500 240
+at 780
+
+spawn ThiefG
+alias Green-Thief
+item Meat
+health 10
+coords 500 175
+at 770
+
+wait
+at 800
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 130 80
+at 864
+
+
+wait
+at 901
+
+
+
+spawn	Poncho
+alias Pancho
+map    3
+health 100
+aggression 33
+coords	500 160
+at	970
+
+
+spawn	Spear
+health 100 
+aggression 33
+alias Spear-Man
+coords	520 180
+at	990
+
+spawn amaz
+map 3
+alias Storchinaya
+health 60
+coords 520 130 80
+at 990
+
+wait
+at 1010
+
+
+spawn	clawman
+alias Claw-Man
+map    1
+health 100
+aggression 11
+coords	-220 160
+at	1090
+
+
+spawn	Dogbeast
+health 200
+map   1
+map 1
+aggression 33
+coords	-110 180
+at	1090
+
+spawn amaz
+map 1
+alias Storchinaya
+health 60
+coords 620 180 
+at 1090
+
+
+spawn   lizard
+health 100 
+aggression 33
+alias Spear-Man
+coords	520 180
+at	1090
+
+
+
+
+wait
+at 1100
+
+spawn	Woman
+map    3
+coords	350 220
+at	1110
+
+spawn	clawman
+alias Claw-Man
+map    3
+health 100
+aggression 11
+coords	-220 160
+at	1500
+
+spawn	Poncho
+alias Pancho
+map    3
+health 100
+aggression 33
+coords	500 160
+at	1500
+
+spawn   Hening
+alias Heninger
+map     1
+health 100
+coords -330 175
+at 1500
+
+wait
+at 1500
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

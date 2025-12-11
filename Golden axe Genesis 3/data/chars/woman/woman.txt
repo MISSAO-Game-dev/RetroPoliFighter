@@ -1,0 +1,173 @@
+name	Woman
+health	1
+speed	3
+type	obstacle
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+icon	data/chars/Woman/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+flash Flash2
+noatflash 1
+
+remap	data/chars/woman/idle0.gif   data/chars/woman/map1.gif
+remap	data/chars/woman/idle0.gif   data/chars/woman/map2.gif
+remap	data/chars/woman/idle0.gif   data/chars/woman/map3.gif
+
+
+
+anim idle
+	loop	0
+	offset	92 172
+	bbox	64 131 40 49
+	delay	16
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif	
+        frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif	
+        frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif	
+        frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/idle0.gif
+delay 20
+	frame	data/chars/Woman/dead1.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/dead1.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/dead1.gif
+	frame	data/chars/Woman/idle0.gif
+	frame	data/chars/Woman/dead1.gif
+	frame	data/chars/Woman/idle0.gif
+	bbox	0 0 0 0
+	frame	data/chars/Woman/dead2.gif
+	frame	data/chars/Woman/dead3.gif
+	frame	data/chars/Woman/dead4.gif
+	frame	data/chars/Woman/dead3.gif
+	frame	data/chars/Woman/dead4.gif
+	frame	data/chars/Woman/dead3.gif
+	frame	data/chars/Woman/dead4.gif
+	frame	data/chars/Woman/dead3.gif
+	frame	data/chars/Woman/dead4.gif
+	frame	data/chars/Woman/dead3.gif
+	frame	data/chars/Woman/dead4.gif
+
+
+
+
+anim walk
+	loop	0
+	offset	92 172
+	bbox	64 131 40 49
+	delay   5
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	64 131 40 49
+	frame	data/chars/Woman/idle0.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/Woman/idle0.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/Woman/idle0.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/Woman/idle0.gif
+
+
+
+anim death
+        sound       data/sounds/ThankF.wav
+                  loop	0
+	delay	10
+	offset	92 172
+	attack  0 0 0 0 0 0
+        move       11
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+	frame	data/chars/Woman/wk1.gif
+	frame	data/chars/Woman/wk2.gif
+	frame	data/chars/Woman/wk3.gif
+
+
+	
+
+
+
+
+
+
+
+

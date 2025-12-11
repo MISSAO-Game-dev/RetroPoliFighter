@@ -1,0 +1,5 @@
+	
+#    jaguar cheat
+
+music		data/music/fin.bor 0
+animation	data/scenes/cheat2.gif 0 0 

@@ -1,0 +1,21 @@
+name        Effect			
+type	    pshot
+typeshot 1 				
+health	    100	        			
+speed       15
+alpha	    1					
+remove	    1
+candamage   enemy obsticle    	 	
+gfxshadow 1
+
+
+
+anim idle
+	fastattack 1	
+	loop	1
+	delay	10
+	offset	112 172
+	attack  75 60 55 90 15 1 1 0 18
+	frame	data/chars/adder/effect1.gif
+	frame	data/chars/adder/effect2.gif
+

@@ -1,0 +1,187 @@
+name	hening
+health	100
+speed	3
+type	enemy
+
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+running 23	3.9	2.80	1	1
+icon	data/chars/hening/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+
+remap	data/chars/hening/idle0.gif   data/chars/hening/alter1.gif
+remap	data/chars/hening/idle0.gif   data/chars/hening/alter2.gif
+remap	data/chars/hening/idle0.gif   data/chars/hening/alter3.gif
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	75 124 41 55
+	delay	14
+	frame	data/chars/hening/idle0.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	75 124 41 55
+	delay   18
+	frame	data/chars/hening/wk0.gif
+	frame	data/chars/hening/wk1.gif
+	frame	data/chars/hening/wk2.gif
+	frame	data/chars/hening/wk3.gif
+
+anim RUN
+	loop	1
+	offset	92 172
+	bbox	75 124 41 55
+	delay   18
+	frame	data/chars/hening/run1.gif
+	frame	data/chars/hening/run2.gif
+	frame	data/chars/hening/run3.gif
+	frame	data/chars/hening/run4.gif
+
+anim runattack
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   3
+	offset	92 172
+	bbox	75 124 41 55
+        move   5
+	frame	data/chars/hening/spalla.gif
+        move   6
+	attack  95 139 21 34 9 1 1 0 18
+	frame	data/chars/hening/spalla.gif
+        move   7
+	frame	data/chars/hening/spalla.gif
+        move   8
+	frame	data/chars/hening/spalla.gif
+        move   8
+	frame	data/chars/hening/spalla.gif
+        move   8
+	frame	data/chars/hening/spalla.gif
+        move   7
+	frame	data/chars/hening/spalla.gif
+        move   6
+	frame	data/chars/hening/spalla.gif
+        move   5
+	frame	data/chars/hening/spalla.gif
+        move   4
+	frame	data/chars/hening/spalla.gif
+        move   4
+	frame	data/chars/hening/spalla.gif
+        move   3
+	frame	data/chars/hening/spalla.gif
+        delay  3
+	frame	data/chars/hening/spalla.gif
+        delay   6
+	frame	data/chars/hening/spalla.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	75 124 41 55
+	frame	data/chars/hening/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/hening/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/hening/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/hening/rise.gif
+
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	75 124 41 55
+	delay   15
+	frame	data/chars/hening/a101.gif
+	attack  105 133 28 26 10
+	frame	data/chars/hening/a102.gif
+	bbox	64 98 30 74
+	frame	data/chars/hening/a201.gif
+	attack  105 91 55 20 10
+	frame	data/chars/hening/a202.gif
+
+
+
+anim bdie
+     sound       data/sounds/GAgrido5.wav
+	loop	0
+	offset	92 172
+	bbox	75 124 41 55
+	delay	13
+	frame	data/chars/hening/muti1.gif
+	frame	data/chars/hening/muti2.gif
+	frame	data/chars/hening/muti3.gif
+	frame	data/chars/hening/muti4.gif
+	frame	data/chars/hening/muti5.gif
+	frame	data/chars/hening/muti6.gif
+	frame	data/chars/hening/muti7.gif
+                  delay   20
+	frame	data/chars/hening/muti8.gif
+	frame	data/chars/hening/muti9.gif
+	frame	data/chars/hening/muti8.gif
+	frame	data/chars/hening/muti9.gif
+	frame	data/chars/hening/muti8.gif
+	frame	data/chars/hening/muti9.gif
+	frame	data/chars/hening/muti8.gif
+	frame	data/chars/hening/muti9.gif
+	frame	data/chars/hening/muti8.gif
+	frame	data/chars/hening/muti9.gif
+subentity bronze
+summonframe  1 1 1 0
+
+
+anim death
+        sound       data/sounds/GAaagh.wav
+                  loop	0
+	delay	36
+	offset	92 172
+	frame	data/chars/hening/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/hening/fall2.gif
+	frame	data/chars/hening/fall3.gif
+	frame	data/chars/hening/fall2.gif
+	frame	data/chars/hening/fall3.gif
+	frame	data/chars/hening/fall2.gif
+	frame	data/chars/hening/fall3.gif
+	frame	data/chars/hening/fall2.gif
+	frame	data/chars/hening/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+

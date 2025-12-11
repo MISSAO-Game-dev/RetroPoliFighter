@@ -1,0 +1,15 @@
+name	Flash3
+type	none
+shadow	0
+
+anim idle
+	offset	92 127
+	loop	0
+	delay	6
+
+	frame	data/chars/misc/fl07.gif
+	frame	data/chars/misc/fl08.gif
+	frame	data/chars/misc/fl09.gif
+	frame	data/chars/misc/fl10.gif
+
+

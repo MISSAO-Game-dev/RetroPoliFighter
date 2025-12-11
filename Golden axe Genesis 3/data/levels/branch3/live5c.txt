@@ -1,0 +1,219 @@
+#Antica citta'#
+#Terzo Branch#
+
+bossmusic	data/music/boss.bor
+music		data/music/GA2Ruin.bor
+background	data/bgs/live5c/sfondo.gif  
+panel		data/bgs/live5c/livello.gif  
+frontpanel	data/bgs/live11b/front.gif 
+
+
+
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+
+
+spawn   Select4
+coords	503 143
+at      0
+
+spawn   Select3
+coords	1802 143
+at      0
+
+
+spawn   lizard
+coords	-300 145
+health  100
+at 0
+
+spawn   Clawman
+Alias   Claw-man
+map   3
+coords	600 233
+health  100
+at 0
+
+
+wait
+at 0
+
+spawn   Spear
+alias Spear-Man
+health 100
+map 3
+coords	600 233
+at 140
+
+spawn   Clawman
+Alias   Claw-man
+map   1
+health 60
+coords	600 230
+at 140
+
+
+wait
+at 150
+
+
+spawn   Amaz2
+alias Storchinaya
+health  60
+coords	-208 222
+item    Knife2
+at 300
+
+
+
+spawn   Clawman
+Alias   Claw-man
+map     2
+coords 520 222 
+at 300
+
+
+
+wait
+at 300
+
+
+spawn   Hening
+alias Heninger
+map    3
+coords	520 220
+health  52
+at 350
+
+
+spawn   vanity
+coords	520 240
+health  60
+at 350
+
+wait
+at 440
+
+
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 240
+at 440
+
+spawn   Orc
+map    2
+health  66
+coords 500 175
+at 440
+
+spawn   wizard
+health 50
+coords 520 222
+at 440
+
+wait
+at 500
+
+spawn Soldier
+item  Bread
+coords 420 146
+at 600
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 222
+at 1200
+
+spawn   Orc
+map    3
+coords 520 140 
+at 1200
+
+spawn Skeleton 
+map   3
+coords	520 200
+health 90
+at 1200
+
+
+
+wait
+at 1300
+
+
+
+spawn   Spear
+alias Spear-Man
+aggression 33
+health 100
+map    1
+coords	-500 140
+at	1400
+
+
+
+spawn amaz
+map    1
+alias Storchinaya
+aggression 33
+health 200
+map    1
+coords	520 240
+at	1400
+
+wait
+at 1500
+
+
+spawn   Knight
+coords	-300 145
+health  300
+map   2
+at 1877
+
+spawn Armor
+alias Bitter-Knight
+coords	600 233
+health  300
+at 1878
+
+
+
+wait
+at 1880
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

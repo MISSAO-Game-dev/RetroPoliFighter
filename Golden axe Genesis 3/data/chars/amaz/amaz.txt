@@ -1,0 +1,191 @@
+name	amaz
+health	100
+speed	3
+type	enemy
+aggression 25
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+icon	data/chars/amaz/icon.gif
+icondie    data/chars/misc/icond.gif
+
+
+remap	data/chars/amaz/idle0.gif   data/chars/amaz/alter1.gif
+remap	data/chars/amaz/idle0.gif   data/chars/amaz/alter2.gif
+remap	data/chars/amaz/idle0.gif   data/chars/amaz/alter3.gif
+remap	data/chars/amaz/idle0.gif   data/chars/amaz/alter4.gif
+
+gfxshadow 1
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	75 120 36 59
+	delay	16
+	frame	data/chars/amaz/idle0.gif
+	frame	data/chars/amaz/idle1.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	75 120 36 59
+	delay   18
+	frame	data/chars/amaz/wk0.gif
+	frame	data/chars/amaz/wk1.gif
+	frame	data/chars/amaz/wk2.gif
+	frame	data/chars/amaz/wk3.gif
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	75 120 36 59
+	frame	data/chars/amaz/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/amaz/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/amaz/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/amaz/rise.gif
+
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	75 120 36 59
+	delay   15
+	frame	data/chars/amaz/a101.gif
+	delay  15
+	frame	data/chars/amaz/a102.gif
+	attack  99 125 46 36 10
+	delay   15
+	frame	data/chars/amaz/a201.gif
+	delay   10
+	attack  0 0 0 0 0
+
+
+anim freespecial
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	attack  92 90 55 37 9 1 1 0 18
+                  range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	75 120 36 59
+	delay   15
+	frame	data/chars/amaz/colpo1.gif
+	delay  15
+	frame	data/chars/amaz/colpo2.gif
+	attack  116 110 35 54 10
+	delay   15
+	frame	data/chars/amaz/a101.gif
+	delay   10	
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+anim jumpattack
+	sound   data/sounds/jump.wav
+	bbox	0 0 0 0
+                  hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+
+	loop	0
+	delay	18
+	offset	92 172
+	delay   15
+	frame	data/chars/amaz/jump1.gif
+	attack  115 90 24 32 9 1 1 0 18
+	delay  25
+	frame	data/chars/amaz/jump2.gif
+	delay   10	
+
+
+
+anim bdie
+     sound       data/sounds/GAgrido1.wav
+	loop	0
+	offset	92 172
+	bbox	75 120 36 59
+	delay	13
+	frame	data/chars/amaz/muti1.gif
+	frame	data/chars/amaz/muti2.gif
+	frame	data/chars/amaz/muti3.gif
+	frame	data/chars/amaz/muti4.gif
+	frame	data/chars/amaz/muti5.gif
+	frame	data/chars/amaz/muti2.gif
+	frame	data/chars/amaz/muti3.gif
+	frame	data/chars/amaz/muti4.gif
+	frame	data/chars/amaz/muti5.gif
+	frame	data/chars/amaz/muti6.gif
+	frame	data/chars/amaz/muti7.gif
+	frame	data/chars/amaz/muti8.gif
+	frame	data/chars/amaz/muti9.gif
+	frame	data/chars/amaz/muti10.gif
+                  delay   20
+	frame	data/chars/amaz/muti10.gif
+	frame	data/chars/amaz/muti11.gif
+	frame	data/chars/amaz/muti10.gif
+	frame	data/chars/amaz/muti11.gif
+	frame	data/chars/amaz/muti10.gif
+	frame	data/chars/amaz/muti11.gif
+	frame	data/chars/amaz/muti10.gif
+	frame	data/chars/amaz/muti11.gif
+	frame	data/chars/amaz/muti10.gif
+	frame	data/chars/amaz/muti11.gif
+subentity silver
+summonframe  1 1 1 0
+
+anim death
+        sound       data/sounds/GAdonna1.wav
+                  loop	0
+	delay	111
+	offset	92 172
+	frame	data/chars/amaz/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/amaz/fall2.gif
+	frame	data/chars/amaz/fall3.gif
+	frame	data/chars/amaz/fall2.gif
+	frame	data/chars/amaz/fall3.gif
+	frame	data/chars/amaz/fall2.gif
+	frame	data/chars/amaz/fall3.gif
+	frame	data/chars/amaz/fall2.gif
+	frame	data/chars/amaz/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

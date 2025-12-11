@@ -1,0 +1,178 @@
+# Town before Path of Fiend
+music       data/music/fiend.bor
+bossmusic   data/music/battle~1.bor
+
+background  data/bgs/town/stg3bg.gif
+
+panel       data/bgs/town/stg3.gif none none
+
+order	a
+
+settime 0
+notime  1
+
+
+# player1 spawn position
+spawn1  159 100
+spawn2  159 120
+spawn3  159 140
+spawn3  139 140
+
+
+
+# walls/platforms 
+wall -1000 200 0 0 1580 1580 200 5000
+
+
+# 4 parts of the gaint turtle shell
+wall -1000 278 0 0 1490 1451 82 16
+wall -1000 305 0 0 1451 1416 30 16
+wall -1000 324 0 0 1416 1352 22 16
+wall -1000 353 0 0 1352 1194 32 16
+
+
+wall 500 228 0 85 700 650 95 5000
+wall 736 275 0 32 112 112 48 66
+wall 848 464 0 0 2000 2000 190 5000
+wall 848 275 0 0 2000 2000 500 20
+
+#wall 565 227 0 20 140 140 26 5000
+wall 608 275 0 36 98 98 48 66
+wall 584 275 0 32 64 64 48 20
+
+#turtle's head
+wall 448 276 0 0 256 256 80 2
+
+
+hole -1000 500 0 0 1848 1848 500
+
+
+
+scrollz 16 220 #224
+at 0
+
+spawn Clawman
+Alias  Claw-man
+coords 371 290
+at 0
+
+spawn Hening
+Alias Heninger
+coords 332 233
+at 0
+
+spawn  Spear
+alias Spear-Man
+coords 324 240
+at 0
+
+wait
+at 0
+
+spawn Amaz2
+alias Storchinaya
+item Knife2
+health 60
+coords -353 230
+at 1
+
+spawn Poncho
+Alias Pancho
+map 2
+coords 320 238
+at 1
+
+spawn Poncho2
+alias Pancho
+item pipe
+health 60
+coords -100 230
+at 1
+
+spawn moan
+alias Long-Moan
+coords -230 240
+aggression 40
+map 1
+at 1
+
+wait
+at 10
+
+
+
+spawn Wizard
+map 3
+coords -130 230
+at -200
+
+wait
+at 220
+
+
+scrollz 16 24
+at 736
+
+spawn Amaz
+alias Storchinaya
+coords 420 240
+at 768
+
+spawn Amaz
+alias Storchinaya
+map    1
+coords 490 240
+at 768
+
+spawn orc
+coords 450 240
+at 768
+
+wait
+at 770
+
+spawn thief
+health 10
+alias Blue-Thief
+item  Potion
+coords 520 200
+at 810
+
+spawn thief
+health 10
+alias Blue-Thief
+item  Potion
+coords 520 180
+at 810
+
+scrollz 0 24
+at 896
+
+spawn moan
+alias Long-moan
+map 2
+health 32
+coords 500 150
+at 900
+
+spawn Clawman
+alias Claw-man
+map 3
+coords 510 160
+at 900
+
+spawn hening
+alias Heninger
+map 2
+health 16
+coords 500 170
+at 900
+
+
+group 3 3
+at 1056
+
+spawn Knight
+map 1
+coords -80 230
+at 1056

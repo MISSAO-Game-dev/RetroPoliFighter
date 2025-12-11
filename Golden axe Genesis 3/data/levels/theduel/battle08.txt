@@ -1,0 +1,66 @@
+#The Duel: Magic Match#
+
+
+music		data/music/GA2Ruin.bor
+background	data/bgs/TheDuel/Battle8/normal.gif  
+panel    	data/bgs/TheDuel/Battle8/normal.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+
+
+spawn    Wizard
+Aggression 40
+health   200
+coords	290 210
+at	0
+
+
+
+spawn    Wizard
+Aggression 40
+health   200
+map          1
+coords	260 230
+at	0
+
+group   2 2
+at      0
+
+spawn    Wizard
+Aggression 40
+map      2
+health   200
+coords	260 210
+at	0
+
+
+
+spawn    Wizard
+Aggression 40
+health   200
+map          3
+coords	270 230
+at	0
+
+
+
+
+
+
+
+
+
+

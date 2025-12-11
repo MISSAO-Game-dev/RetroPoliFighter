@@ -1,0 +1,5 @@
+			# Stop music
+#    Bringer cheat
+
+music		data/music/fin.bor 0
+animation	data/scenes/cheat1.gif 0 0 

@@ -1,0 +1,15 @@
+name	Potion
+health	0
+Mp	45
+type	item
+nolife  1
+shadow	0
+
+
+anim idle
+	loop	1
+	delay	30
+	offset	85 172
+	bbox	81 157 19 25
+	frame	data/chars/misc/potion.gif
+

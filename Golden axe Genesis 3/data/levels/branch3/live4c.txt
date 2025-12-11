@@ -1,0 +1,199 @@
+#La caverna del Deserto#
+#terzo Branch#
+
+bossmusic	data/music/boss.bor
+music		data/music/stage1.bor
+background	data/bgs/live4c/normal.gif  
+panel		data/bgs/live4c/normal.gif  
+frontpanel	data/bgs/live4c/front.gif 
+
+
+
+
+order	a
+
+
+
+
+wall    -624 244 85 215 1065 965 170 40
+ 
+wall    522 244 85 215 1065 965 170 40
+
+
+spawn   luce
+coords	400 250
+at 0
+
+spawn   luce
+coords	900 250
+at 0
+
+spawn   luce
+coords	1400 250
+at 0
+
+spawn   luce
+coords	1900 250
+at 0
+
+spawn   luce
+coords	2400 250
+at 0
+
+
+spawn orc
+coords	550 180
+health  66
+at 0
+
+spawn orc
+map   3
+coords	570 210
+health  66
+at 0
+
+
+
+
+
+wait
+at 0
+
+
+spawn   vanity
+coords	500 180
+at 150
+
+spawn orc
+map   2
+coords	600 180
+at 150
+
+
+wait
+at 160
+
+
+spawn Skeleton 
+map   2
+coords 200 220
+at 180
+
+
+
+spawn Skeleton 
+map   1
+coords 200 180
+at 180
+
+
+
+wait
+at 200
+
+
+
+spawn   lizard
+coords	520 200
+health  52
+at 350
+
+spawn   Moan
+alias Long-Moan
+map    3
+coords	520 240
+health  60
+at 350
+
+wait
+at 440
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 240
+at 780
+
+spawn   Poncho
+alias Pancho
+map    2
+coords	208 125
+health  66
+coords 500 175
+at 770
+
+spawn   wizard
+health 50
+coords 520 170
+at 770
+
+wait
+at 800
+
+
+
+spawn   lizard
+coords 580 180
+at 864
+
+spawn   Orc
+coords 500 180 
+at 864
+
+spawn Skeleton 
+map   3
+coords 220 220 
+health 90
+at 864
+
+
+wait
+at 1200
+
+
+
+spawn	Saxon
+aggression 23
+health 200
+coords	500 160
+at	1880
+
+
+
+spawn	Saxon
+aggression 33
+health 200
+map    2
+coords	520 180
+at	1880
+
+spawn Skeleton 
+map   3
+coords 200 222
+health 70
+at 1881
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

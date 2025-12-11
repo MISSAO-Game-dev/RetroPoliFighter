@@ -1,0 +1,155 @@
+#Rocca#
+
+bossmusic	data/music/boss.bor
+music		data/music/fiend.bor
+background	data/bgs/live6/normal.gif  
+panel		data/bgs/live6/normal.gif  
+frontpanel	data/bgs/live6/front.gif 
+
+
+spawn   piove
+coords	1000 250
+at 0
+
+
+spawn   piove
+coords	2273 250
+at 0
+
+
+
+order	a
+
+
+spawn1  64 40
+spawn2  64 45
+spawn3  64 40
+spawn4  64 45
+
+
+ 
+spawn   Soldier
+coords	45 144
+item    Gold
+at 0
+
+
+
+spawn   lizard
+coords	-208 125
+health  66
+at 0
+
+
+spawn   vanity
+coords	778 125
+health  66
+at 0
+
+
+spawn   Clawman
+alias Claw-Man
+map 1
+coords	700 160
+health  66
+at 0
+
+spawn   wizard
+alias Long-Moan
+health 50
+coords	600 180
+at 0
+
+wait
+at 0
+
+
+
+spawn   Hening
+alias Heninger
+health 50
+coords -111 175
+at 80
+
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 130 
+at 354
+
+
+
+
+wait
+at 80
+
+
+spawn   Clawman
+alias Claw-Man
+coords	520 200
+health  52
+at 90
+
+
+spawn   lizard
+coords	520 240
+health  50
+at 90
+
+
+wait
+at 120
+
+spawn   woman
+map     1
+item    bread
+coords	300 170 
+at 130
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 240
+at 330
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 240
+at 330
+
+spawn ThiefG
+alias Green-Thief
+item Meat
+health 10
+coords 500 175
+at 330
+
+wait
+at 510
+
+
+spawn   Bad
+alias Bad-Brother
+health 200
+coords 500 175
+at 580
+
+spawn   Bad
+alias Bad-Brother
+map   2
+health 250
+coords -100 175
+at 580
+
+
+wait
+at 600
+
+
+
+

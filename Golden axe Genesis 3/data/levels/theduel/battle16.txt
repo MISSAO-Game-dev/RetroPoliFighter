@@ -1,0 +1,40 @@
+#The Duel: The Adder's Family#
+
+
+music		data/music/showdown.bor
+background	data/bgs/live7d/back.gif  
+panel    	data/bgs/TheDuel/Battle16/normal.gif  
+water           data/bgs/TheDuel/Battle16/water.gif  
+
+
+
+
+
+
+
+order	a
+
+
+spawn1  60 40
+spawn2  55 45
+spawn3  50 50
+spawn4  45 55
+
+
+
+spawn    Bringer
+map      2
+Alias    Junior
+Aggression 40
+health   300
+coords	530 180
+at	0
+
+
+
+spawn    Bringer
+Alias    Death-Adder
+Aggression 40
+health   300
+coords	500 190
+at	0

@@ -1,0 +1,205 @@
+#Scoglio Oscuro#
+#Quarto Branch#
+
+bossmusic	data/music/boss.bor
+music		data/music/GATD_5.bor
+background	data/bgs/live8d/normal.gif
+panel		data/bgs/live8d/normal.gif  
+
+
+spawn1  64 60
+spawn2  64 80
+spawn3  64 80
+spawn4  64 60
+
+order	a
+
+
+
+
+
+
+spawn	fog
+map 1
+coords	480 251
+at	0
+
+spawn	fog
+flip 1
+map 1
+coords	510 251
+at	0
+
+spawn	fog
+map 1
+coords	1480 251
+at	0
+
+spawn	fog
+map 1
+flip 1
+coords	1510 251
+at	0
+
+spawn	fog
+map 1
+coords	2480 251
+at	0
+
+spawn	fog
+map 1
+flip 1
+coords	2510 251
+at	0
+
+spawn	fog
+map 1
+coords	3480 251
+at	0
+
+spawn	fog
+map 1
+flip 1
+coords	3510 251
+at	0
+
+
+
+spawn   moan
+alias Long-Moan
+coords	-206 165
+health  66
+at 0
+
+spawn  Clawman
+alias  Claw-man
+coords	533 155
+health  66
+at 0
+
+
+spawn   moan
+alias Long-Moan
+map    2
+coords	-200 160
+health  66
+at 0
+
+group   2 2
+at wait
+
+
+spawn   vanity
+coords	501 165
+health  66
+at 11
+
+
+spawn  Clawman
+alias  Claw-man
+coords	-201 165
+health  66
+at 11
+
+group   2 2
+at      0
+
+
+
+spawn   Poncho2
+alias Pancho
+health 50
+item pipe
+coords -200 152
+at 0
+
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords -520 140 
+at 0
+
+spawn  Clawman
+alias  Claw-man
+coords	-520 152
+health  16
+at 0
+
+group   2 2
+at      0
+
+
+spawn   Hening
+alias Heninger
+map 3
+coords	-520 140
+health  52
+at 0
+
+
+spawn   lizard
+coords	-520 142
+health  50
+at 0
+
+group   2 2
+at      0
+
+spawn Wizard
+map 3
+coords 500 162
+at 0
+
+spawn Wizard
+map  2
+coords -500 162
+at 0
+
+group   2 2
+at      0
+
+
+spawn amaz
+alias Storchinaya
+map  3
+health 60
+coords 520 170
+at 0
+
+
+group   2 2
+at      0
+
+
+
+spawn	Bad 
+alias Bad-Brother
+health 300
+aggression 33
+coords	-200 170
+at	0
+
+
+spawn	Bad
+alias Bad-Brother
+map  1
+health 350 
+aggression 33
+coords	520 175
+at	0
+
+
+group   2 2
+at      0
+
+
+
+
+
+
+
+
+
+

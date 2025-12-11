@@ -1,0 +1,175 @@
+name	Soldier
+health	1
+speed	3
+type	obstacle
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+icon	data/chars/Soldier/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+flash Flash2
+noatflash 1
+
+
+anim idle
+	loop	0
+	offset	92 172
+	bbox	72 111 41 67
+	delay	16
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif	
+        frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif	
+        frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif	
+        frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/idle0.gif
+delay 20
+	frame	data/chars/Soldier/dead1.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/dead1.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/dead1.gif
+	frame	data/chars/Soldier/idle0.gif
+	frame	data/chars/Soldier/dead1.gif
+	frame	data/chars/Soldier/idle0.gif
+	bbox	0 0 0 0
+damageonlanding 0 0
+	frame	data/chars/Soldier/dead2.gif
+	frame	data/chars/Soldier/dead3.gif
+	frame	data/chars/Soldier/dead4.gif
+	frame	data/chars/Soldier/dead3.gif
+	frame	data/chars/Soldier/dead4.gif
+	frame	data/chars/Soldier/dead3.gif
+	frame	data/chars/Soldier/dead4.gif
+	frame	data/chars/Soldier/dead3.gif
+	frame	data/chars/Soldier/dead4.gif
+	frame	data/chars/Soldier/dead3.gif
+	frame	data/chars/Soldier/dead4.gif
+
+
+
+
+anim walk
+	loop	0
+	offset	92 172
+	bbox	72 111 41 67
+	delay   5
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	72 111 41 67
+	frame	data/chars/Soldier/idle0.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/Soldier/idle0.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/Soldier/idle0.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/Soldier/idle0.gif
+
+
+
+anim death
+        sound       data/sounds/ThankM.wav
+                  loop	0
+	delay	10
+	offset	92 172
+	attack  0 0 0 0 0 0
+        move       11
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+	frame	data/chars/Soldier/wk1.gif
+	frame	data/chars/Soldier/wk2.gif
+	frame	data/chars/Soldier/wk3.gif
+	frame	data/chars/Soldier/wk4.gif
+
+	
+
+
+
+
+
+
+
+

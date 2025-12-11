@@ -1,0 +1,224 @@
+name	armor
+health	400
+speed	3
+type	enemy
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+running 23	3.9	2.80	1	1
+icon	data/chars/armor/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 62
+remap	data/chars/armor/idle.gif   data/chars/armor/alter1.gif
+remap	data/chars/armor/idle.gif   data/chars/armor/alter2.gif
+remap	data/chars/armor/idle.gif   data/chars/armor/alter3.gif
+blockodds 1
+flash Flash
+noatflash 1
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	69 107 49 69
+	delay	14
+	frame	data/chars/armor/idle.gif
+
+anim block
+	loop    0
+        delay  22
+	offset	92 172
+	bbox	73 112 55 64
+	frame	data/chars/armor/a202.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	69 107 49 69
+	delay   18
+	frame	data/chars/armor/wk0.gif
+	frame	data/chars/armor/wk1.gif
+	frame	data/chars/armor/wk2.gif
+	frame	data/chars/armor/wk3.gif
+
+anim RUN
+	loop	1
+	offset	92 172
+	bbox	69 107 49 69
+	delay   13
+                  frame	data/chars/armor/wk0.gif
+	frame	data/chars/armor/wk1.gif
+	frame	data/chars/armor/wk2.gif
+	frame	data/chars/armor/wk3.gif
+
+anim runattack
+	sound   data/sounds/punch.wav
+	loop	0
+	delay   3
+	offset	92 172
+	bbox	69 107 49 69
+        move   5
+	frame	data/chars/armor/spalla.gif
+        move   6
+	attack  94 115 26 55 9 1
+	frame	data/chars/armor/spalla.gif
+        move   7
+	frame	data/chars/armor/spalla.gif
+        move   8
+	frame	data/chars/armor/spalla.gif
+        move   8
+	frame	data/chars/armor/spalla.gif
+        move   8
+	frame	data/chars/armor/spalla.gif
+        move   7
+	frame	data/chars/armor/spalla.gif
+        move   6
+	frame	data/chars/armor/spalla.gif
+        move   5
+	frame	data/chars/armor/spalla.gif
+        move   4
+	frame	data/chars/armor/spalla.gif
+        move   4
+	frame	data/chars/armor/spalla.gif
+        move   3
+	frame	data/chars/armor/spalla.gif
+        delay  3
+	frame	data/chars/armor/spalla.gif
+        delay   6
+	frame	data/chars/armor/spalla.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	69 107 49 69
+	frame	data/chars/armor/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/armor/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/armor/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/armor/rise.gif
+
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	69 107 49 69
+	delay   22
+	frame	data/chars/armor/a101.gif
+	attack  69 144 80 36 10 1 
+	frame	data/chars/armor/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+	frame	data/chars/armor/a103.gif
+
+	
+
+anim attack2
+	sound   data/sounds/punch.wav
+        hitfx      data/sounds/GAmartel.wav
+	loop	0
+	delay   3
+	offset	92 172
+	bbox	0 0 0 0
+                 delay   22
+	frame	data/chars/armor/a201.gif
+	delay   19
+	blast  117 119 23 45 20 1 1 1
+	frame	data/chars/armor/a202.gif
+
+
+
+
+
+
+
+anim death
+        sound       data/sounds/GAgrido3.wav
+                  loop	0
+	delay	36
+	offset	92 172
+	frame	data/chars/armor/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/armor/fall2.gif
+	frame	data/chars/armor/fall3.gif
+	frame	data/chars/armor/fall2.gif
+	frame	data/chars/armor/fall3.gif
+	frame	data/chars/armor/fall2.gif
+	frame	data/chars/armor/fall3.gif
+	frame	data/chars/armor/fall2.gif
+	frame	data/chars/armor/fall3.gif
+
+
+
+anim bdie
+     sound       data/sounds/GAgrido7.wav
+	loop	0
+	offset	92 172
+	bbox	71 91 42 88
+	delay	14
+	frame	data/chars/armor/muti1.gif
+	frame	data/chars/armor/muti2.gif
+	frame	data/chars/armor/muti3.gif
+	frame	data/chars/armor/muti4.gif
+	frame	data/chars/armor/muti5.gif
+	frame	data/chars/armor/muti6.gif
+	frame	data/chars/armor/muti7.gif
+	frame	data/chars/armor/muti8.gif
+	frame	data/chars/armor/muti9.gif
+	frame	data/chars/armor/muti10.gif
+	frame	data/chars/armor/muti8.gif
+	frame	data/chars/armor/muti9.gif
+	frame	data/chars/armor/muti10.gif
+	frame	data/chars/armor/muti8.gif
+	frame	data/chars/armor/muti9.gif
+	frame	data/chars/armor/muti10.gif
+	frame	data/chars/armor/muti11.gif
+	frame	data/chars/armor/muti12.gif
+	frame	data/chars/armor/muti13.gif
+	frame	data/chars/armor/muti14.gif
+	frame	data/chars/armor/muti13.gif
+	frame	data/chars/armor/muti14.gif
+	frame	data/chars/armor/muti13.gif
+	frame	data/chars/armor/muti14.gif
+	frame	data/chars/armor/muti13.gif
+	frame	data/chars/armor/muti14.gif
+	frame	data/chars/armor/muti13.gif
+	frame	data/chars/armor/muti14.gif
+subentity gold
+summonframe  1 1 1 0
+
+
+
+
+
+
+
+
+

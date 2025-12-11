@@ -1,0 +1,156 @@
+#Scoglio Oscuro#
+#Quarto Branch#
+
+bossmusic	data/music/boss.bor
+music		data/music/GATD_2.bor
+background	data/bgs/live8c/normal.gif
+panel		data/bgs/live8c/normal.gif  
+
+
+spawn1  64 60
+spawn2  64 80
+spawn3  64 60
+spawn4  64 80
+
+order	a
+
+
+spawn   piove
+coords	1000 250
+at 0
+
+
+
+spawn moan
+alias Long-Moan
+coords	-206 135
+health  66
+at 0
+
+
+spawn   vanity
+coords	533 135
+health  66
+at 0
+
+
+spawn   moan
+alias Long-Moan
+map    2
+coords	-200 130
+health  66
+at 0
+
+group   2 2
+at wait
+
+spawn  Clawman
+alias  Claw-man
+map    1
+coords	551 135
+health  66
+at 11
+
+group   2 2
+at      0
+
+
+
+spawn   Hening
+alias Heninger
+health 50
+coords -200 135
+at 0
+
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 130 
+at 0
+
+spawn  Clawman
+alias  Claw-man
+coords	520 132
+health  16
+at 0
+
+group   2 2
+at      0
+
+
+
+spawn   Hening2
+alias Heninger
+item    Sword
+coords	-520 130
+health  52
+at 0
+
+
+spawn   lizard
+coords	520 133
+health  50
+at 0
+
+group   2 2
+at      0
+
+spawn Wizard
+map 3
+coords -500 132
+at 0
+
+
+spawn   vanity
+coords 500 132
+at 0
+
+group   2 2
+at      0
+
+
+spawn amaz
+alias Storchinaya
+map  3
+health 60
+coords -520 130
+at 0
+
+
+group   2 2
+at      0
+
+
+
+spawn	Bad 
+alias Bad-Brother
+map 2
+health 300
+aggression 33
+coords	-200 130
+at	0
+
+
+spawn	Armor
+alias Bitter-Knight
+map  3
+health 300 
+aggression 33
+coords	520 135
+at	0
+
+
+group   2 2
+at      0
+
+
+
+
+
+
+
+
+
+

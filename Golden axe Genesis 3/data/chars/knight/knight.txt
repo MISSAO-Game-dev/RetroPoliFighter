@@ -1,0 +1,163 @@
+name	knight
+health	300
+speed	3
+type	enemy
+
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+running 23	3.9	2.80	1	1
+icon	data/chars/knight/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 77
+remap	data/chars/knight/idle.gif   data/chars/knight/alter1.gif
+remap	data/chars/knight/idle.gif   data/chars/knight/alter2.gif
+remap	data/chars/knight/idle.gif   data/chars/knight/alter1.gif
+blockodds 1
+flash Flash
+noatflash 1
+
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	64 103 43 97
+	delay	14
+	frame	data/chars/knight/idle.gif
+
+anim block
+	loop    0
+	delay   2
+	offset	92 172
+	bbox	64 103 43 97
+        delay  22
+	frame	data/chars/knight/a202.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172
+	bbox	64 103 43 97
+	delay   18
+	frame	data/chars/knight/wk0.gif
+	frame	data/chars/knight/wk1.gif
+	frame	data/chars/knight/wk2.gif
+
+
+anim RUN
+	loop	1
+	offset	92 172
+	bbox	64 103 43 97
+	delay   13
+        frame	data/chars/knight/wk0.gif
+	frame	data/chars/knight/wk1.gif
+	frame	data/chars/knight/wk2.gif
+
+
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/knight/pain1.gif
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	64 103 43 97
+	frame	data/chars/knight/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/knight/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/knight/fall2.gif
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	range	0 60
+	loop	0
+	delay	18
+	offset	92 172
+	bbox	64 103 43 97
+	delay   22
+	frame	data/chars/knight/a101.gif
+	attack  106 117 37 53 10 1 
+	frame	data/chars/knight/a102.gif
+	attack  0 0 0 0 0 0 0 0 0 0 0
+
+
+anim death
+        sound       data/sounds/GAgrido3.wav
+                  loop	0
+	delay	36
+	offset	92 172
+	frame	data/chars/knight/pain1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/knight/fall2.gif
+	frame	data/chars/knight/fall3.gif
+	frame	data/chars/knight/fall2.gif
+	frame	data/chars/knight/fall3.gif
+	frame	data/chars/knight/fall2.gif
+	frame	data/chars/knight/fall3.gif
+	frame	data/chars/knight/fall2.gif
+	frame	data/chars/knight/fall3.gif
+
+
+
+anim bdie
+     sound       data/sounds/GAgrido6.wav
+     sound       data/sounds/clang.wav
+	loop	0
+	offset	92 172
+	bbox	64 103 43 97
+	delay	14
+	frame	data/chars/knight/muti1.gif
+	frame	data/chars/knight/muti2.gif
+	frame	data/chars/knight/muti3.gif
+	frame	data/chars/knight/muti4.gif
+	frame	data/chars/knight/muti5.gif
+	frame	data/chars/knight/muti6.gif
+	frame	data/chars/knight/muti7.gif
+	frame	data/chars/knight/muti8.gif
+	frame	data/chars/knight/muti9.gif
+	frame	data/chars/knight/muti10.gif
+	frame	data/chars/knight/muti11.gif
+	frame	data/chars/knight/muti12.gif
+	frame	data/chars/knight/muti12.gif
+	frame	data/chars/knight/muti13.gif
+	frame	data/chars/knight/muti12.gif
+	frame	data/chars/knight/muti13.gif
+	frame	data/chars/knight/muti12.gif
+	frame	data/chars/knight/muti13.gif
+	frame	data/chars/knight/muti12.gif
+	frame	data/chars/knight/muti13.gif
+	frame	data/chars/knight/muti12.gif
+	frame	data/chars/knight/muti13.gif
+subentity gold
+summonframe  1 1 1 0
+
+
+
+
+
+
+
+
+

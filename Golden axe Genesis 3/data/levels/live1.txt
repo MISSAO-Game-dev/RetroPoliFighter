@@ -1,0 +1,185 @@
+#Villaggio abbandonato#
+
+bossmusic	data/music/boss.bor
+music		data/music/GA3Field.bor
+water		data/bgs/live1/acqua.gif   1
+background	data/bgs/live1/inv.gif
+panel		data/bgs/live1/normal.gif  
+
+
+spawn1  64 60
+spawn2  64 80
+spawn3  64 60
+spawn4  64 80
+
+order	a
+
+ 
+wall    1164 90 0 0 1400 1400 80 400
+wall    664 112 0 0 512 498 44 400
+wall    726 160 0 28 394 364 64 50
+
+
+spawn   piove
+coords	1000 250
+at 0
+
+
+spawn   piove
+coords	2273 250
+at 0
+
+
+spawn   Select2
+coords	1508 220
+at      0
+
+spawn   Select3
+coords	1508 133
+at      0
+
+
+
+spawn   Moan
+alias Long-Moan
+coords	200 125
+health  66
+at 0
+
+
+spawn   hening2
+alias Heninger
+coords	708 125
+item    Sword
+health  66
+at 0
+
+
+
+spawn   vanity
+coords	-200 160
+health  66
+at 0
+
+wait
+at 0
+
+
+spawn   moan
+alias Long-Moan
+coords	191 125
+health  66
+at 11
+
+wait
+at 15
+
+
+
+spawn   Hening
+alias Heninger
+health 50
+coords -200 175
+at 80
+
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 130 
+at 354
+
+
+wait
+at 400
+
+
+spawn   Hening
+alias Heninger
+map 2
+coords	520 200
+health  52
+at 90
+
+spawn   Moan
+alias Long-Moan
+coords	520 240
+health  50
+at 90
+
+spawn   Soldier
+coords	450 160
+item    Bread
+at 501
+
+wait
+at 500
+
+
+
+
+spawn Thief
+alias Blue-Thief
+item Potion
+health 10
+coords 500 266
+at 780
+
+spawn ThiefG
+alias Green-Thief
+item Meat
+health 10
+coords -30 266
+at 770
+
+
+wait
+at 800
+
+
+
+
+
+spawn amaz
+alias Storchinaya
+health 60
+coords 520 130 80
+at 864
+
+
+wait
+at 890
+
+
+
+spawn	knight
+map     1
+aggression 33
+coords	500 160
+at	1043
+
+
+
+
+
+spawn	Knight
+aggression 33
+coords	520 180
+at	1043
+
+wait
+at 1051
+
+
+
+
+
+
+
+
+
+
+
+
+

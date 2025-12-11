@@ -1,0 +1,211 @@
+name	Prince
+health	700
+speed	3
+type	enemy
+shadow	0
+noquake 1
+nodieblink  3
+falldie 1
+dust    dust
+running 23	3.9	2.80	1	1
+icon	data/chars/Prince/icon.gif
+icondie    data/chars/misc/icond.gif
+gfxshadow 1
+aggression 88
+escapehits 2
+
+
+
+anim idle
+	loop	1
+	offset	92 172
+	bbox	74 84 54 92
+	delay	14
+	frame	data/chars/Prince/idle.gif
+
+
+
+anim walk
+	loop	1
+	offset	92 172	
+bbox	74 84 54 92
+	delay   18
+	frame	data/chars/Prince/wk0.gif
+	frame	data/chars/Prince/wk1.gif
+	frame	data/chars/Prince/wk2.gif
+	frame	data/chars/Prince/wk3.gif
+
+
+anim RUN
+	loop	1
+	offset	92 172
+	bbox	74 84 54 92
+	delay   13
+                  frame	data/chars/Prince/wk0.gif
+	frame	data/chars/Prince/wk1.gif
+	frame	data/chars/Prince/wk2.gif
+	frame	data/chars/Prince/wk3.gif
+
+
+
+
+anim pain
+	loop	0
+	delay	6
+	offset	92 172
+	bbox	74 84 54 92
+	frame	data/chars/Prince/pain1.gif
+	delay   35
+
+
+anim fall
+	loop	0
+	delay	18
+	offset	92 172
+	frame	data/chars/Prince/fall1.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/Prince/fall2.gif
+
+anim rise
+	loop	0
+	offset	92 172
+	delay	15
+	frame	data/chars/Prince/rise.gif
+
+
+
+anim attack1
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	range	0 60
+	loop	0
+	delay	9
+	offset	92 172
+	bbox	74 84 54 92
+	frame	data/chars/Prince/a101.gif
+	frame	data/chars/Prince/a102.gif
+	frame	data/chars/Prince/a103.gif
+	attack  139 53 51 90 10 1 
+	frame	data/chars/Prince/a104.gif
+
+	
+
+anim attack2
+	sound   data/sounds/punch.wav
+	hitflash Flash3
+	hitfx   data/sounds/kni2.wav
+	loop	0
+	delay   9
+	offset	88 172
+	bbox	74 84 54 92
+	frame	data/chars/Prince/a101.gif
+	frame	data/chars/Prince/a102.gif
+	frame	data/chars/Prince/a201.gif
+	attack 124 130 35 22 20 1 
+	frame	data/chars/Prince/a202.gif
+
+anim special
+             sound   data/sounds/tuono.wav
+	loop	0
+	delay   3
+	offset	88 172
+	bbox	0 0 0 0
+        delay   22
+	frame	data/chars/Prince/super01.gif
+	frame	data/chars/Prince/super02.gif
+        delay   8
+	attack 5 4 186 142 20 1 
+	frame	data/chars/Prince/super05.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super05.gif
+
+anim special2
+             sound   data/sounds/tuono.wav
+	loop	0
+	delay   3
+	offset	88 172
+	bbox	0 0 0 0
+        delay   22
+	frame	data/chars/Prince/super01.gif
+	frame	data/chars/Prince/super02.gif
+        delay   8
+	attack 5 4 186 142 20 1 
+	frame	data/chars/Prince/super05.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super05.gif
+
+
+anim freespecial
+             sound   data/sounds/tuono.wav
+	loop	0
+	delay   3
+	offset	88 172
+	bbox	0 0 0 0
+        delay   22
+	frame	data/chars/Prince/super01.gif
+	frame	data/chars/Prince/super02.gif
+        delay   8
+	attack 5 4 186 142 20 1 
+	frame	data/chars/Prince/super05.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super03.gif
+	frame	data/chars/Prince/super04.gif
+	frame	data/chars/Prince/super05.gif
+
+
+
+
+
+
+
+
+anim death	
+	sound   data/sounds/adder1.wav
+                  loop	0
+	delay	36
+	offset	92 172
+	frame	data/chars/Prince/rise.gif
+                  delay   20
+	attack  0 0 0 0 0 0
+	frame	data/chars/Prince/fall2.gif
+	frame	data/chars/Prince/fall3.gif
+	frame	data/chars/Prince/fall2.gif
+	frame	data/chars/Prince/fall3.gif
+	frame	data/chars/Prince/fall2.gif
+	frame	data/chars/Prince/fall3.gif
+	frame	data/chars/Prince/fall2.gif
+	frame	data/chars/Prince/fall3.gif
+
+
+
+
+
+
+
+
+
+
+
+
+

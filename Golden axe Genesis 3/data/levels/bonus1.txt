@@ -1,0 +1,52 @@
+# Accampamento 1 #
+
+type    1 0 0
+music		data/music/thief.bor
+
+background	data/bgs/bonus/normal.gif
+
+panel		data/bgs/bonus/normal.gif none none
+
+order	a
+
+settime 12
+notime  1
+
+# player1 spawn position
+spawn1  159 100
+spawn2  159 120
+spawn3  159 140
+spawn4  159 160
+
+
+spawn   luceb
+map 1
+coords  320 278
+at      0
+
+
+spawn   fire
+coords  155 153
+at      0
+
+spawn   Thief
+alias   Blue-Thief
+item    Potion
+health  10
+coords  480 228
+at      0
+
+
+spawn   Thief
+alias   Blue-Thief
+item    Potion
+health  10
+coords  -280 178
+at      0
+
+spawn   ThiefG
+alias  Green-Thief
+item    Meat
+health  10
+coords  520 200
+at      0

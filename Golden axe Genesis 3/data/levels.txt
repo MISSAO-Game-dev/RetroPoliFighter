@@ -1,0 +1,342 @@
+
+maxplayers 4
+noslowfx   1
+hiscorebg 1
+loadingbg 1
+
+#-------Selezione
+
+p1smenu  42 260  42 150
+p2smenu   276 260 276 150
+p3smenu  198 260 198 150
+p4smenu 120 260 120 150
+
+#-------barre p1namej     
+
+lbarsize  50 3 0 1
+mpbarsize 50 3 0 1  
+timeloc   -100 -500 21 20 1
+
+p1life      26   20
+p1mp        26   24
+p1namej     30   8  -10  -10  20  20
+p1icon       0    3
+p1lifen     68    3
+p1lifex    -50 -100
+p1score     27   8  -10  -10  28  31
+e1life      27   41
+e1icon      12   40
+e1name      28   48
+
+p2life      107   20
+p2mp        107   24
+p2namej     111   8  -10  -10  98  20
+p2icon       81    3
+p2lifen     149    3
+p2lifex    -50  -100
+p2score     108   8  -10  -10  106  31
+e2life      105   41
+e2icon       91   40
+e2name      107   48
+
+p3life      184   20
+p3mp        186   24
+p3namej     190   8  -10  -10  178  20
+p3icon      160    3
+p3lifen     226    3
+p3lifex    -50  -100
+p3score     189   8  -10  -10  186  31
+e3life      184   41
+e3icon      170   40
+e3name      186   48
+
+p4life      263   20
+p4mp        265   24
+p4namej     269   8  -10  -10  257  20
+p4icon      239    3
+p4lifen     305   3
+p4lifex    -50  -100
+p4score     268   8  -10  -10  265  31
+e4life      263   41
+e4icon      249   40
+e4name      265   48
+
+
+#-------Modalita'
+
+set	Story
+nosame  1
+custfade 100
+lives   3
+credits 5
+typemp 2
+maxplayers 4
+
+
+scene        data/scenes/branch1/stage1.txt
+z 135 240 331
+file	data/levels/live1.txt 
+z 130 240 331
+file	data/levels/bonus1.txt 
+scene        data/scenes/branch1/stage2.txt
+z 178 235 331
+file	data/levels/live2.txt
+z  130 232 331
+file	data/levels/live3.txt
+z 130 240 331
+file	data/levels/bonus2.txt 
+scene        data/scenes/branch1/stage3.txt
+z 185 220 331
+file	data/levels/live4.txt
+z 130 240 331
+file	data/levels/bonus2.txt 
+scene        data/scenes/branch1/stage4.txt
+z 135 232 331
+file	data/levels/live5.txt
+z 145 232 331
+file	data/levels/live6.txt
+z 130 240 331
+file	data/levels/bonus1.txt 
+scene        data/scenes/branch1/stage5.txt
+z 117 232 331
+file	data/levels/live7.txt
+z 185 210 331
+file	data/levels/live8.txt
+z 130 240 331
+file	data/levels/bonus2.txt 
+scene        data/scenes/branch1/stage6.txt
+z 210 232 331
+file	data/levels/live9.txt
+scene        data/scenes/branch1/stage7.txt
+z 180 232 331
+file	data/levels/live10.txt
+z 155 232 331
+file	data/levels/live11.txt
+scene        data/scenes/branch1/End1.txt
+scene        data/scenes/credits.txt
+scene        data/scenes/sito.txt
+end
+
+
+branch branch2
+
+scene        data/scenes/branch2/stage6b.txt
+z 185 220 331
+file	data/levels/Branch2/live8b.txt
+z 130 240 331
+file	data/levels/bonus1.txt 
+scene        data/scenes/branch2/stage7b.txt
+z 185 240 331
+file	data/levels/Branch2/live9b.txt
+z 190 240 331
+file	data/levels/Branch2/live10b.txt
+scene        data/scenes/branch2/stage8b.txt
+z 190 220 321
+file	data/levels/Branch2/live11b.txt
+z 140 244 321
+file	data/levels/Branch2/live12b.txt
+scene        data/scenes/branch2/End2.txt
+scene        data/scenes/credits.txt
+scene        data/scenes/sito.txt
+end
+
+
+branch branch3
+
+z 130 240 331
+file	data/levels/bonus2.txt 
+scene        data/scenes/branch3/stage2c.txt
+z 195 245 321
+file	data/levels/Branch3/live2c.txt
+z 130 240 331
+file	data/levels/bonus1.txt 
+scene        data/scenes/branch3/stage3c.txt
+z 178 235 331
+file	data/levels/Branch3/live3c.txt
+z 180 240 331
+file	data/levels/Branch3/live4c.txt
+z 130 240 331
+file	data/levels/bonus2.txt 
+scene        data/scenes/branch3/stage4c.txt
+z 150 242 331
+file	data/levels/Branch3/live5c.txt
+z 130 240 331
+file	data/levels/bonus2.txt 
+scene        data/scenes/branch3/stage5c.txt
+z 195 235 331
+file	data/levels/Branch3/live6c.txt
+z 130 240 331
+file	data/levels/bonus1.txt 
+scene        data/scenes/branch3/stage6c.txt
+z 145 200 331
+file	data/levels/Branch3/live7c.txt
+z 165 242 331
+file	data/levels/Branch3/live8c.txt
+z 130 240 331
+file	data/levels/bonus2.txt 
+scene        data/scenes/branch3/stage7c.txt
+z 185 220 331
+file	data/levels/Branch3/live9c.txt
+scene        data/scenes/branch3/stage8c.txt
+z 185 220 331
+file	data/levels/Branch3/live10c.txt
+z 183 232 331
+file	data/levels/Branch3/live11c.txt
+scene        data/scenes/branch3/End3.txt
+scene        data/scenes/credits.txt
+scene        data/scenes/cheat2.txt
+scene        data/scenes/sito.txt
+end
+
+branch branch4
+
+
+scene        data/scenes/branch4/stage6d.txt
+z 185 225 331
+file	data/levels/Branch4/live6d.txt
+z 130 240 331
+file	data/levels/bonus1.txt 
+scene        data/scenes/branch4/stage7d.txt
+z 175 233 331
+file	data/levels/Branch4/live7d.txt
+z 130 240 331
+file	data/levels/bonus2.txt 
+scene        data/scenes/branch4/stage8d.txt
+z 185 240 331
+file	data/levels/Branch4/live8d.txt
+z 185 240 331
+file	data/levels/Branch4/live9d.txt
+scene        data/scenes/branch4/stage9d.txt
+z 188 232 331
+file	data/levels/Branch4/live10d.txt
+z 140 220 321
+file	data/levels/Branch4/live11d.txt
+scene        data/scenes/branch4/End4.txt
+scene        data/scenes/credits.txt
+scene        data/scenes/sito.txt
+end
+
+
+
+
+
+
+set	TheDuel
+custfade 100
+nosame  1
+credits 5
+lives   3
+typemp 2
+maxplayers 2
+
+
+
+
+scene   data/scenes/TheDuel/Duel01.txt
+z 175 243 331
+file	data/levels/TheDuel/Battle01.txt
+scene   data/scenes/TheDuel/Duel02.txt
+z 133 243 331
+file	data/levels/TheDuel/Battle02.txt
+scene   data/scenes/TheDuel/Duel03.txt
+z 173 243 331
+file	data/levels/TheDuel/Battle03.txt
+scene   data/scenes/TheDuel/Duel04.txt
+z 190 243 331
+file	data/levels/TheDuel/Battle04.txt
+scene   data/scenes/TheDuel/Duel05.txt
+z 190 243 331
+file	data/levels/TheDuel/Battle05.txt
+scene   data/scenes/TheDuel/Duel06.txt
+z 210 243 331
+file	data/levels/TheDuel/Battle06.txt
+scene   data/scenes/TheDuel/Duel07.txt
+z 150 243 331
+file	data/levels/TheDuel/Battle07.txt
+scene   data/scenes/TheDuel/Duel08.txt
+z 148 243 331
+file	data/levels/TheDuel/Battle08.txt
+scene   data/scenes/TheDuel/Duel09.txt
+z 160 243 331
+file	data/levels/TheDuel/Battle09.txt
+scene   data/scenes/TheDuel/Duel10.txt
+z 160 243 331
+file	data/levels/TheDuel/Battle10.txt
+scene   data/scenes/TheDuel/Duel11.txt
+z 130 243 331
+file	data/levels/TheDuel/Battle11.txt
+scene   data/scenes/TheDuel/Duel12.txt
+z 187 243 331
+file	data/levels/TheDuel/Battle12.txt
+scene   data/scenes/TheDuel/Duel13.txt
+z 167 243 331
+file	data/levels/TheDuel/Battle13.txt
+scene   data/scenes/TheDuel/Duel14.txt
+z 175 243 331
+file	data/levels/TheDuel/Battle14.txt
+scene   data/scenes/TheDuel/Duel15.txt
+z 130 240 331
+file	data/levels/bonus2.txt 
+scene   data/scenes/TheDuel/Duel16.txt
+z 165 243 331
+file	data/levels/TheDuel/Battle16.txt
+scene   data/scenes/TheDuel/Duel17.txt
+z 140 244 321
+file	data/levels/TheDuel/Battle17.txt
+scene   data/scenes/TheDuel/Duel18.txt
+z 155 232 331
+file	data/levels/TheDuel/Battle18.txt
+scene   data/scenes/TheDuel/Duel19.txt
+z 140 220 321
+file	data/levels/TheDuel/Battle19.txt
+scene   data/scenes/TheDuel/Duel20.txt
+z 183 232 331
+file	data/levels/TheDuel/Battle20.txt
+scene   data/scenes/TheDuel/EndDuel.txt
+scene        data/scenes/credits.txt
+scene        data/scenes/cheat3.txt
+scene        data/scenes/sito.txt
+end
+
+
+
+
+set    Original
+custfade 100
+nosame  1
+credits 3
+lives   3
+typemp 2
+maxplayers 4
+
+
+z       88 230
+file	data/levels/original/stage1.txt
+z       88 230
+file	data/levels/original/bonus1.txt
+scene   data/scenes/original/1-2.txt
+z       142 448
+file	data/levels/original/stage2.txt
+z       142 240
+file	data/levels/original/bonus2.txt
+scene   data/scenes/original/2-3.txt
+z       134 448
+file	data/levels/original/stage3.txt
+z       116 240
+file	data/levels/original/bonus3.txt
+scene   data/scenes/original/3-4.txt
+z       218 384
+file	data/levels/original/stage4.txt
+z       160 260
+file	data/levels/original/bonus4.txt
+scene   data/scenes/original/4-5.txt
+z       224 360
+file	data/levels/original/stage5.txt
+scene   data/scenes/original/end.txt
+scene   data/scenes/original/fin.txt
+scene   data/scenes/credits.txt
+scene        data/scenes/cheat1.txt
+scene        data/scenes/sito.txt
+end
+
+

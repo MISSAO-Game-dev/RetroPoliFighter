@@ -1,0 +1,19 @@
+name	Silver
+health	0
+score	3000
+type	item
+shadow	0
+gfxshadow 1
+
+
+
+anim idle
+	loop	1
+	offset	85 172
+	bbox	76 157 35 24
+	delay	10
+	frame	data/chars/misc/silver1.gif
+	frame	data/chars/misc/silver2.gif
+	frame	data/chars/misc/silver3.gif
+	frame	data/chars/misc/silver4.gif
+
