@@ -1,2 +1,2 @@
 # RetroPoliFighter
-Destaca o estilo retro Street Fighter + política. 
+Destaca o estilo retro Golden Axe + política. 
