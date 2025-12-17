@@ -31,9 +31,9 @@ O foco é zoera responsável: rir da política, criticar hipocrisias de todos os
 
 ## Screenshots
 *(Adicione imagens aqui quando disponíveis)*
-- ![Screenshot 1](https://via.placeholder.com/600x400?text=Personagem+dando+Hadouken)
-- ![Screenshot 2](https://via.placeholder.com/600x400?text=Fase+no+Congresso)
-- ![Screenshot 3](https://via.placeholder.com/600x400?text=Combo+no+Sistema)
+- ![Screenshot 1](https://github.com/user-attachments/assets/d4dfae43-7757-4cc1-afa4-56a98227f1b0)
+- ![Screenshot 2](https://github.com/user-attachments/assets/e5de248a-3655-465c-ad95-698daf918dc7)
+- ![Screenshot 3](https://github.com/user-attachments/assets/c8eced7b-4689-474e-9244-858879db891d)
 
 ## Como Contribuir
 Adoramos contribuições! Se você manja de pixel art, programação (scripts OpenBOR), dublagem, design de níveis, ideias de personagens/golpes ou testes de bugs, junte-se a nós!
