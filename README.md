@@ -70,6 +70,70 @@ Adoramos contribuições! Se você manja de pixel art, programação (scripts Op
 - Level designers.
 - Testers para balanceamento de combos e dificuldades.
 
+# FAQ – MVP Beat’n’Up (OpenBOR)
+
+## 🎮 Por que o MVP está sendo feito em um beat’n’up?
+O gênero **beat’n’up** permite criar uma demonstração jogável e divertida com **menos esforço de produção**.  
+Como os personagens têm menos animações e movimentos que um jogo de luta, conseguimos entregar algo funcional rapidamente sem abrir mão de qualidade e impacto visual.
+
+---
+
+## ⚙️ Por que usar o OpenBOR?
+O **OpenBOR** é uma engine **aberta e acessível**, ideal para projetos colaborativos e protótipos rápidos.
+
+- **No-code:** Não é necessário saber programar para contribuir.  
+- **Compatibilidade ampla:** Roda em Windows, Linux, Android, TV Box e outros.  
+- **Portabilidade:** É só baixar e jogar — sem complicações de instalação.  
+- **Comunidade ativa:** Fácil de encontrar suporte, exemplos e recursos prontos.
+
+---
+
+## 🐉 Por que o MVP é inspirado em *Golden Axe*?
+O **Golden Axe 3** já traz um universo **Dark Fantasy** que combina perfeitamente com o conceito do nosso jogo.  
+Além disso:
+- É visualmente familiar e fácil de adaptar.  
+- Reduz drasticamente o tempo de criação de assets e sprites.  
+- Permite comunicar rapidamente o estilo e o tom do projeto.  
+
+---
+
+## 🧩 Por que não usar Unreal, Unity ou MUGEN?
+Vamos chegar lá — mas **não no MVP**.  
+Essas plataformas serão usadas **em fases seguintes**, quando já tivermos:
+- Uma equipe estruturada.  
+- Uma base visual validada.  
+- Um conceito testado e aprovado.  
+
+O OpenBOR é o caminho mais eficiente agora porque foca no **menor esforço com o maior impacto possível**.
+
+---
+
+## 🤝 Como posso ajudar no desenvolvimento?
+Quer contribuir? É simples!  
+1. Acesse a **[lista de personagens](#)** (adicione o link quando disponível).  
+2. Escolha o personagem que deseja converter.  
+3. Crie uma **issue** com o nome do personagem e o tipo de conversão.  
+4. Faça uma **branch** com o nome do personagem.  
+5. Converta os sprites na pasta `char/`.  
+6. Envie os arquivos via **pull request** ou diretamente à equipe.
+
+---
+
+## 🚀 Qual o objetivo principal do MVP?
+O MVP serve para **testar o processo, reunir pessoas engajadas e montar a equipe principal**.  
+Com ele, identificamos quem realmente quer colocar a mão na massa para, depois, construir jogos mais complexos com base sólida.
+
+---
+
+## 🌍 E depois do MVP?
+Após o MVP, surgem **novas histórias, jogos e possibilidades de expansão**.  
+A proposta é manter o projeto aberto, experimental e colaborativo — incentivando a comunidade a criar, adaptar e inovar junto.
+
+---
+
+> 💡 **Resumo:** o OpenBOR é nossa porta de entrada — leve, acessível e ideal para prototipagem rápida.  
+> Este projeto é o primeiro passo para algo maior, construído por todos que realmente querem fazer parte da criação.
+
 Juntos, vamos dar um **Shoryuken no sistema**!
 
 **HADOUKEN NA CORRUPÇÃO!** ⚔️🇧🇷
