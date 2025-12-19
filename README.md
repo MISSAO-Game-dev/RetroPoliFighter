@@ -1,7 +1,6 @@
-# Missão - O Jogo de Luta Político Brasileiro
+# Missão - O Beat 'em up Político Brasileiro
 
-![Banner do Jogo](https://via.placeholder.com/800x400.png?text=Missao+-+Hadouken+no+Sistema)  
-*(Substitua pelo banner real do jogo ou uma arte conceitual quando disponível)*
+<img width="2752" height="1536" alt="VIC_Renan e Arthur (5)" src="https://github.com/user-attachments/assets/0188480e-c876-4f51-90f3-abb70f2d1d12" />
 
 ## Bem-vindo ao Missão!
 
